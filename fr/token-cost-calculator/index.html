@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Compter les tokens et le coût API – Gratuit et privé | Tools</title>
+    <meta name="description" content="Compte les tokens ChatGPT et estime Claude/Gemini." />
+    <link rel="canonical" href="https://tools.example.com/fr/token-cost-calculator/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Compter les tokens et le coût API – Gratuit et privé | Tools" />
+    <meta property="og:description" content="Compte les tokens ChatGPT et estime Claude/Gemini." />
+    <meta property="og:url" content="https://tools.example.com/fr/token-cost-calculator/" />
+    <meta property="og:image" content="https://tools.example.com/og-default.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://tools.example.com/og-default.png" />
+    <link rel="alternate" hreflang="en" href="https://tools.example.com/token-cost-calculator/" />
+    <link rel="alternate" hreflang="de" href="https://tools.example.com/de/token-cost-calculator/" />
+    <link rel="alternate" hreflang="ja" href="https://tools.example.com/ja/token-cost-calculator/" />
+    <link rel="alternate" hreflang="es" href="https://tools.example.com/es/token-cost-calculator/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://tools.example.com/pt-br/token-cost-calculator/" />
+    <link rel="alternate" hreflang="fr" href="https://tools.example.com/fr/token-cost-calculator/" />
+    <link rel="alternate" hreflang="x-default" href="https://tools.example.com/token-cost-calculator/" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Compter les tokens et le coût API",
+      "description": "Compte les tokens ChatGPT et estime Claude/Gemini.",
+      "url": "https://tools.example.com/fr/token-cost-calculator/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Comment utiliser Compter les tokens et le coût API ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mon contenu est-il envoyé ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Tout s’exécute dans votre navigateur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mes données sont-elles privées ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="Sidebar">
+        <a class="nav-brand" href="/fr/">Tools</a>
+        <nav class="tool-nav" aria-label="Tools">
+          <a href="/fr/ai-output-cleaner/">AI Output Nettoyeur</a>
+          <a href="/fr/ai-to-docs-cleaner/">AI-to-Docs Nettoyeur</a>
+          <a href="/fr/hidden-char-inspector/">Hidden Char Inspector</a>
+          <a href="/fr/token-cost-calculator/" aria-current="page">Token Cost Calculateur</a>
+          <a href="/fr/ai-json-fixer/">JSON Correcteur</a>
+          <a href="/fr/citation-stripper/">Citation Stripper</a>
+          <a href="/fr/social-post-packager/">Post Packager</a>
+          <a href="/fr/ai-table-csv/">Table CSV</a>
+          <a href="/fr/prompt-diff/">Prompt Diff</a>
+          <a href="/fr/meeting-actions/">Action Items</a>
+          <a href="/fr/email-reply-packager/">Email Packager</a>
+          <a href="/fr/pdf-line-break-fixer/">PDF Line-Break Correcteur</a>
+          <a href="/fr/csv-sanitizer/">CSV Sanitizer</a>
+          <a href="/fr/image-converter/">Image Convertisseur</a>
+          <a href="/fr/size-compressor/">Size Compresseur</a>
+          <a href="/fr/subtitle-formatter/">Subtitle Formateur</a>
+          <a href="/fr/safe-zone-preview/">Safe-Zone Aperçu</a>
+          <a href="/fr/grid-splitter/">Grid Découpeur</a>
+          <a href="/fr/timezone-overlap/">Time-Zone Chevauchement</a>
+          <a href="/fr/receipt-splitter/">Receipt Découpeur</a>
+          <a href="/fr/column-list/">Column List</a>
+          <a href="/fr/dedupe-sort/">Dedupe &amp; Sort</a>
+          <a href="/fr/line-wrap/">Line Wrap</a>
+          <a href="/fr/email-phone-extract/">Email &amp; Phone Extraire</a>
+          <a href="/fr/url-extract/">URL Extraire</a>
+          <a href="/fr/number-extract/">Number Extraire</a>
+          <a href="/privacy/">Confidentialité</a>
+        </nav>
+        <div class="ad-slot" aria-hidden="true">Ad slot</div>
+      </aside>
+
+      <main>
+        <div class="mobile-nav">
+          <a class="nav-brand" href="/fr/">Tools</a>
+          <details class="mobile-nav-group" open>
+            <summary>Collage IA</summary>
+            <a href="/fr/ai-output-cleaner/">AI Nettoyeur</a>
+            <a href="/fr/ai-to-docs-cleaner/">Docs Paste</a>
+            <a href="/fr/hidden-char-inspector/">Hidden</a>
+            <a href="/fr/token-cost-calculator/" aria-current="page">Tokens</a>
+            <a href="/fr/ai-json-fixer/">JSON</a>
+            <a href="/fr/citation-stripper/">Citations</a>
+            <a href="/fr/social-post-packager/">Posts</a>
+            <a href="/fr/ai-table-csv/">Tables</a>
+            <a href="/fr/prompt-diff/">Diff</a>
+            <a href="/fr/meeting-actions/">Actions</a>
+            <a href="/fr/email-reply-packager/">Reply</a>
+          </details>
+          <details class="mobile-nav-group">
+            <summary>Texte et listes</summary>
+            <a href="/fr/pdf-line-break-fixer/">PDF Breaks</a>
+            <a href="/fr/csv-sanitizer/">CSV</a>
+            <a href="/fr/column-list/">Cols</a>
+            <a href="/fr/dedupe-sort/">Dedupe</a>
+            <a href="/fr/line-wrap/">Wrap</a>
+            <a href="/fr/email-phone-extract/">Emails</a>
+            <a href="/fr/url-extract/">URLs</a>
+            <a href="/fr/number-extract/">Numbers</a>
+          </details>
+          <details class="mobile-nav-group">
+            <summary>Médias</summary>
+            <a href="/fr/image-converter/">Images</a>
+            <a href="/fr/size-compressor/">Size</a>
+            <a href="/fr/subtitle-formatter/">Subs</a>
+            <a href="/fr/safe-zone-preview/">Safe Zone</a>
+            <a href="/fr/grid-splitter/">Grid</a>
+          </details>
+          <details class="mobile-nav-group">
+            <summary>Utilitaires</summary>
+            <a href="/fr/timezone-overlap/">Zones</a>
+            <a href="/fr/receipt-splitter/">Bill</a>
+          </details>
+          <a href="/privacy/">Confidentialité</a>
+        </div>
+
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <header class="hero">
+          <nav class="lang-switcher" aria-label="Language"><a href="/token-cost-calculator/" hreflang="en">EN</a><a href="/de/token-cost-calculator/" hreflang="de">DE</a><a href="/ja/token-cost-calculator/" hreflang="ja">JA</a><a href="/es/token-cost-calculator/" hreflang="es">ES</a><a href="/pt-br/token-cost-calculator/" hreflang="pt-BR">PT</a><a href="/fr/token-cost-calculator/" class="lang-switcher__current" aria-current="true" hreflang="fr">FR</a></nav>
+
+          <p class="hero-brand">Tools</p>
+          <h1 class="hero-title" id="main-content">Compter les tokens et le coût API</h1>
+          <p class="hero-copy">Compte les tokens ChatGPT et estime Claude/Gemini.</p>
+        </header>
+
+        <section class="tool-stage" aria-label="Calculateur de tokens et coût API">
+          <label class="field-label" for="input">Coller un prompt ou une completion</label>
+          <textarea
+            id="input"
+            rows="12"
+            placeholder="Collez un system prompt, un message ou un brouillon…"
+            spellcheck="false"
+          ></textarea>
+
+          <div class="options-block">
+            <label class="field-label" for="output-tokens">Tokens de completion attendus</label>
+            <div class="token-output-row">
+              <input
+                type="number"
+                id="output-tokens"
+                min="0"
+                step="1"
+                value="0"
+                inputmode="numeric"
+              />
+              <div class="token-quick" role="group" aria-label="Définir la completion depuis les tokens d’entrée">
+                <button type="button" class="btn-secondary" id="out-25" disabled>25%</button>
+                <button type="button" class="btn-secondary" id="out-50" disabled>50%</button>
+                <button type="button" class="btn-secondary" id="out-100" disabled>100%</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn-secondary" id="clear">Effacer</button>
+            <button type="button" class="btn-primary" id="copy-summary" disabled>Copier le résumé</button>
+          </div>
+
+          <p class="meta" id="meta" aria-live="polite"></p>
+
+          <div class="inventory-panel cost-panel" id="cost-panel" hidden>
+            <h2 class="inventory-title">Model comparison</h2>
+            <table class="inventory-table cost-table" id="cost-table">
+              <thead>
+                <tr>
+                  <th scope="col">Provider</th>
+                  <th scope="col">Model</th>
+                  <th scope="col">Tokens</th>
+                  <th scope="col">Input $</th>
+                  <th scope="col">Output $</th>
+                  <th scope="col">Total $</th>
+                  <th scope="col">Precision</th>
+                </tr>
+              </thead>
+              <tbody id="cost-body"></tbody>
+            </table>
+          </div>
+
+          <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
+          <p class="trust">S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil. <a href="/privacy/">Confidentialité</a>.</p>
+        </section>
+
+                <section class="guide" aria-labelledby="guide-title">
+          <h2 id="guide-title">Fonctionnement</h2>
+          <p>Compte les tokens ChatGPT et estime Claude/Gemini.</p>
+          <h3>Confidentialité</h3>
+          <p>Le contenu reste sur votre appareil. Rien n’est envoyé.</p>
+          <h3>Comment utiliser Compter les tokens et le coût API ?</h3>
+          <p>Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez.</p>
+          <h3>Mon contenu est-il envoyé ?</h3>
+          <p>Non. Tout s’exécute dans votre navigateur.</p>
+          <h3>Mes données sont-elles privées ?</h3>
+          <p>Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil.</p>
+          <div class="related-tools"><h3>Outils connexes</h3><ul>
+<li><a href="/fr/ai-output-cleaner/">AI Output Nettoyeur</a></li>
+<li><a href="/fr/ai-json-fixer/">JSON Correcteur</a></li>
+</ul></div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/token-cost-calculator.ts"></script>
+  </body>
+</html>

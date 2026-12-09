@@ -1,0 +1,152 @@
+{
+  "clear": "Clear",
+  "copy": "Copy",
+  "copied": "Copied",
+  "copyFailed": "Copy failed",
+  "clipboardDenied": "Clipboard permission denied or unavailable. Select the result and copy manually.",
+  "softPaste": "Large paste ({n} characters). Processing may be slow on this device.",
+  "aiTableCsv": {
+    "empty": "Paste AI text that contains a markdown or CSV table.",
+    "noTable": "No table found.",
+    "ofTables": "{used} of {total} tables",
+    "tableOne": "1 table",
+    "tableMany": "{n} tables",
+    "fromFence": "from fence",
+    "fromGfm": "from GFM"
+  },
+  "promptDiff": {
+    "empty": "Paste two prompts or replies to compare.",
+    "bothSides": "Paste both sides.",
+    "unchanged": "{n} unchanged"
+  },
+  "emailReply": {
+    "empty": "Paste an email draft to format.",
+    "chars": "{n} chars",
+    "subject": "subject {n}",
+    "subjectOver": "subject over by {n}"
+  },
+  "paste": {
+    "aiOutputCleaner": {
+      "noneRemoved": "No invisible characters removed.",
+      "removedOne": "Removed 1 invisible character.",
+      "removedMany": "Removed {n} invisible characters."
+    },
+    "citationStripper": {
+      "empty": "Paste AI text that contains citation markers or source lists.",
+      "none": "No citations found."
+    },
+    "aiJsonFixer": {
+      "noJson": "No JSON found.",
+      "empty": "Paste AI chat output that contains JSON."
+    },
+    "meetingActions": {
+      "none": "No action items found.",
+      "empty": "Paste meeting notes that contain action items."
+    },
+    "hiddenCharInspector": {
+      "none": "No hidden or special Unicode characters found.",
+      "empty": "Paste text to scan for invisible Unicode."
+    },
+    "aiToDocs": {
+      "clipboardDenied": "Clipboard permission denied or unavailable. Select the preview and copy manually."
+    }
+  },
+  "privacyNav": "Privacy",
+  "relatedTitle": "Related tools",
+  "socialPost": {
+    "empty": "Paste a social draft to format."
+  },
+  "tokenCost": {
+    "empty": "Paste prompt or completion text to count tokens.",
+    "loading": "Loading tokenizer…"
+  },
+  "text": {
+    "pdf": {
+      "empty": "Paste PDF text with mid-sentence wraps.",
+      "none": "No mid-sentence line breaks joined."
+    },
+    "csv": {
+      "empty": "Paste CSV or spreadsheet text to sanitize.",
+      "none": "No tabular data to sanitize.",
+      "readFailed": "Could not read that file."
+    },
+    "columnList": {
+      "empty": "Paste a column of values.",
+      "none": "No lines to convert."
+    },
+    "dedupe": {
+      "empty": "Paste lines to dedupe or sort.",
+      "none": "No lines to process."
+    },
+    "lineWrap": {
+      "empty": "Paste lines to wrap.",
+      "none": "No lines to wrap."
+    },
+    "emailPhone": {
+      "empty": "Paste text with emails or phone numbers.",
+      "none": "No emails or phones found."
+    },
+    "url": {
+      "empty": "Paste text with URLs.",
+      "none": "No URLs found."
+    },
+    "number": {
+      "empty": "Paste text with numbers or prices.",
+      "none": "No numbers found."
+    }
+  },
+  "util": {
+    "timezone": {
+      "empty": "Add cities to find overlapping hours.",
+      "maxPeople": "Maximum 8 people.",
+      "clipboardDenied": "Clipboard permission denied or unavailable. Select the invite text and copy manually.",
+      "copyInvite": "Copy invite text"
+    },
+    "receipt": {
+      "empty": "Add people and amounts to split the bill.",
+      "maxPeople": "Maximum 12 people.",
+      "noParsable": "No parsable lines. Try “12.50 Pizza”.",
+      "copySummary": "Copy summary"
+    }
+  },
+  "media": {
+    "imageConverter": {
+      "dropHint": "Drop HEIC / WebP / AVIF here, or click to choose files",
+      "cancelled": "Conversion cancelled.",
+      "converting": "Converting…",
+      "failed": "Conversion failed.",
+      "decodeError": "Could not decode this image. AVIF/WebP may be unsupported in this browser."
+    },
+    "sizeCompressor": {
+      "dropHint": "Drop JPEG / PNG / WebP / AVIF / HEIC here, or click to choose",
+      "invalidTarget": "Enter a valid target size, e.g. 1.9 MB or 500 KB.",
+      "cancelled": "Compression cancelled.",
+      "compressing": "Compressing to under {size}…",
+      "failed": "Compression failed.",
+      "decodeError": "Could not decode this image. AVIF/WebP may be unsupported in this browser."
+    },
+    "subtitle": {
+      "empty": "Nothing to output for this input and mode.",
+      "noTranscript": "Audio/video files aren’t transcribed here. Paste a transcript or open an .srt / .vtt / .txt file.",
+      "readFailed": "Could not read that file."
+    },
+    "grid": {
+      "ready": "Ready to split.",
+      "cancelled": "Split cancelled.",
+      "splitting": "Splitting…",
+      "tilesReady": "{n} tiles ready",
+      "tileReadyOne": "1 tile ready",
+      "failed": "Split failed.",
+      "canvasError": "Could not create canvas context.",
+      "readyLarge": "Ready to split · large image ({n} MP); preview is downscaled."
+    },
+    "safeZone": {
+      "readFailed": "Could not read that file.",
+      "exportFailed": "Could not export preview.",
+      "pngFailed": "PNG export failed.",
+      "svgUnsupported": "SVG is not supported (scriptable). Export a PNG/JPG/WebP first.",
+      "unsupported": "Unsupported file. Drop an image (JPG/PNG/WebP/GIF) or video (MP4/WebM/MOV)."
+    }
+  },
+  "download": "Download"
+}

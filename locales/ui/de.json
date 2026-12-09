@@ -1,0 +1,152 @@
+{
+  "clear": "Leeren",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "clipboardDenied": "Zwischenablage nicht verfügbar. Bitte das Ergebnis manuell markieren und kopieren.",
+  "softPaste": "Große Einfügung ({n} Zeichen). Die Verarbeitung kann auf diesem Gerät langsam sein.",
+  "aiTableCsv": {
+    "empty": "Fügen Sie KI-Text mit einer Markdown- oder CSV-Tabelle ein.",
+    "noTable": "Keine Tabelle gefunden.",
+    "ofTables": "{used} von {total} Tabellen",
+    "tableOne": "1 Tabelle",
+    "tableMany": "{n} Tabellen",
+    "fromFence": "aus Fence",
+    "fromGfm": "aus GFM"
+  },
+  "promptDiff": {
+    "empty": "Fügen Sie zwei Prompts oder Antworten zum Vergleichen ein.",
+    "bothSides": "Bitte beide Seiten einfügen.",
+    "unchanged": "{n} unverändert"
+  },
+  "emailReply": {
+    "empty": "Fügen Sie einen E-Mail-Entwurf zum Formatieren ein.",
+    "chars": "{n} Zeichen",
+    "subject": "Betreff {n}",
+    "subjectOver": "Betreff zu lang um {n}"
+  },
+  "paste": {
+    "aiOutputCleaner": {
+      "noneRemoved": "Keine unsichtbaren Zeichen entfernt.",
+      "removedOne": "1 unsichtbares Zeichen entfernt.",
+      "removedMany": "{n} unsichtbare Zeichen entfernt."
+    },
+    "citationStripper": {
+      "empty": "KI-Text mit Zitationsmarkern oder Quellenlisten einfügen.",
+      "none": "Keine Zitate gefunden."
+    },
+    "aiJsonFixer": {
+      "noJson": "Kein JSON gefunden.",
+      "empty": "KI-Chat-Ausgabe mit JSON einfügen."
+    },
+    "meetingActions": {
+      "none": "Keine Action Items gefunden.",
+      "empty": "Meeting-Notizen mit Action Items einfügen."
+    },
+    "hiddenCharInspector": {
+      "none": "Keine versteckten oder besonderen Unicode-Zeichen gefunden.",
+      "empty": "Text zum Scannen unsichtbarer Unicode-Zeichen einfügen."
+    },
+    "aiToDocs": {
+      "clipboardDenied": "Zwischenablage-Berechtigung verweigert oder nicht verfügbar. Markieren Sie die Vorschau und kopieren Sie manuell."
+    }
+  },
+  "privacyNav": "Datenschutz",
+  "relatedTitle": "Verwandte Tools",
+  "socialPost": {
+    "empty": "Social-Draft zum Formatieren einfügen."
+  },
+  "tokenCost": {
+    "empty": "Prompt- oder Completion-Text zum Zählen einfügen.",
+    "loading": "Tokenizer wird geladen…"
+  },
+  "text": {
+    "pdf": {
+      "empty": "PDF-Text mit Zeilenumbrüchen einfügen.",
+      "none": "Keine Satzumbrüche verbunden."
+    },
+    "csv": {
+      "empty": "CSV- oder Tabellentext zum Bereinigen einfügen.",
+      "none": "Keine Tabellendaten zum Bereinigen.",
+      "readFailed": "Datei konnte nicht gelesen werden."
+    },
+    "columnList": {
+      "empty": "Eine Spalte mit Werten einfügen.",
+      "none": "Keine Zeilen zum Konvertieren."
+    },
+    "dedupe": {
+      "empty": "Zeilen zum Deduplizieren oder Sortieren einfügen.",
+      "none": "Keine Zeilen zu verarbeiten."
+    },
+    "lineWrap": {
+      "empty": "Zeilen zum Umschließen einfügen.",
+      "none": "Keine Zeilen zum Umschließen."
+    },
+    "emailPhone": {
+      "empty": "Text mit E-Mails oder Telefonnummern einfügen.",
+      "none": "Keine E-Mails oder Telefone gefunden."
+    },
+    "url": {
+      "empty": "Text mit URLs einfügen.",
+      "none": "Keine URLs gefunden."
+    },
+    "number": {
+      "empty": "Text mit Zahlen oder Preisen einfügen.",
+      "none": "Keine Zahlen gefunden."
+    }
+  },
+  "util": {
+    "timezone": {
+      "empty": "Städte hinzufügen, um überlappende Stunden zu finden.",
+      "maxPeople": "Maximal 8 Personen.",
+      "clipboardDenied": "Zwischenablage-Berechtigung verweigert oder nicht verfügbar. Einladungstext manuell kopieren.",
+      "copyInvite": "Einladungstext kopieren"
+    },
+    "receipt": {
+      "empty": "Personen und Beträge hinzufügen, um die Rechnung zu teilen.",
+      "maxPeople": "Maximal 12 Personen.",
+      "noParsable": "Keine lesbaren Zeilen. Versuch „12.50 Pizza“.",
+      "copySummary": "Zusammenfassung kopieren"
+    }
+  },
+  "media": {
+    "imageConverter": {
+      "dropHint": "HEIC / WebP / AVIF hier ablegen oder klicken zum Auswählen",
+      "cancelled": "Konvertierung abgebrochen.",
+      "converting": "Konvertiere…",
+      "failed": "Konvertierung fehlgeschlagen.",
+      "decodeError": "Bild konnte nicht dekodiert werden. AVIF/WebP ggf. nicht unterstützt."
+    },
+    "sizeCompressor": {
+      "dropHint": "JPEG / PNG / WebP / AVIF / HEIC hier ablegen oder klicken",
+      "invalidTarget": "Gültige Zielgröße eingeben, z. B. 1.9 MB oder 500 KB.",
+      "cancelled": "Komprimierung abgebrochen.",
+      "compressing": "Komprimiere auf unter {size}…",
+      "failed": "Komprimierung fehlgeschlagen.",
+      "decodeError": "Bild konnte nicht dekodiert werden. AVIF/WebP ggf. nicht unterstützt."
+    },
+    "subtitle": {
+      "empty": "Nichts auszugeben für diese Eingabe und diesen Modus.",
+      "noTranscript": "Audio/Video wird hier nicht transkribiert. Transkript einfügen oder .srt / .vtt / .txt öffnen.",
+      "readFailed": "Datei konnte nicht gelesen werden."
+    },
+    "grid": {
+      "ready": "Bereit zum Teilen.",
+      "cancelled": "Teilung abgebrochen.",
+      "splitting": "Teile…",
+      "tilesReady": "{n} Kacheln bereit",
+      "tileReadyOne": "1 Kachel bereit",
+      "failed": "Teilung fehlgeschlagen.",
+      "canvasError": "Canvas-Kontext konnte nicht erstellt werden.",
+      "readyLarge": "Bereit zum Teilen · großes Bild ({n} MP); Vorschau verkleinert."
+    },
+    "safeZone": {
+      "readFailed": "Datei konnte nicht gelesen werden.",
+      "exportFailed": "Vorschau konnte nicht exportiert werden.",
+      "pngFailed": "PNG-Export fehlgeschlagen.",
+      "svgUnsupported": "SVG wird nicht unterstützt (skriptfähig). Zuerst als PNG/JPG/WebP exportieren.",
+      "unsupported": "Nicht unterstützte Datei. Bild (JPG/PNG/WebP/GIF) oder Video (MP4/WebM/MOV) ablegen."
+    }
+  },
+  "download": "Herunterladen"
+}

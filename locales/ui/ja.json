@@ -1,0 +1,152 @@
+{
+  "clear": "クリア",
+  "copy": "コピー",
+  "copied": "コピーしました",
+  "copyFailed": "コピー失敗",
+  "clipboardDenied": "クリップボードを利用できません。結果を選択して手動でコピーしてください。",
+  "softPaste": "大きな貼り付け（{n} 文字）。この端末では処理が遅くなる場合があります。",
+  "aiTableCsv": {
+    "empty": "Markdown または CSV の表を含む AI テキストを貼り付けてください。",
+    "noTable": "表が見つかりません。",
+    "ofTables": "{total} 件中 {used} 件の表",
+    "tableOne": "1 件の表",
+    "tableMany": "{n} 件の表",
+    "fromFence": "フェンスから",
+    "fromGfm": "GFM から"
+  },
+  "promptDiff": {
+    "empty": "比較するプロンプトまたは返信を2つ貼り付けてください。",
+    "bothSides": "両方を貼り付けてください。",
+    "unchanged": "変更なし {n}"
+  },
+  "emailReply": {
+    "empty": "整形するメール下書きを貼り付けてください。",
+    "chars": "{n} 文字",
+    "subject": "件名 {n}",
+    "subjectOver": "件名が {n} 文字超過"
+  },
+  "paste": {
+    "aiOutputCleaner": {
+      "noneRemoved": "不可視文字は削除されませんでした。",
+      "removedOne": "不可視文字を1個削除しました。",
+      "removedMany": "不可視文字を{n}個削除しました。"
+    },
+    "citationStripper": {
+      "empty": "引用マーカーや出典リストを含むAIテキストを貼り付けてください。",
+      "none": "引用は見つかりませんでした。"
+    },
+    "aiJsonFixer": {
+      "noJson": "JSONが見つかりません。",
+      "empty": "JSONを含むAIチャット出力を貼り付けてください。"
+    },
+    "meetingActions": {
+      "none": "アクションアイテムは見つかりませんでした。",
+      "empty": "アクションを含む会議メモを貼り付けてください。"
+    },
+    "hiddenCharInspector": {
+      "none": "隠し文字や特殊なUnicodeは見つかりませんでした。",
+      "empty": "不可視Unicodeを検査するテキストを貼り付けてください。"
+    },
+    "aiToDocs": {
+      "clipboardDenied": "クリップボード権限がないか利用できません。プレビューを選択して手動でコピーしてください。"
+    }
+  },
+  "privacyNav": "プライバシー",
+  "relatedTitle": "関連ツール",
+  "socialPost": {
+    "empty": "整形するSNS下書きを貼り付けてください。"
+  },
+  "tokenCost": {
+    "empty": "トークン数を数えるプロンプトまたは完了文を貼り付けてください。",
+    "loading": "トークナイザーを読み込み中…"
+  },
+  "text": {
+    "pdf": {
+      "empty": "文中改行のあるPDFテキストを貼り付けてください。",
+      "none": "結合する文中改行はありません。"
+    },
+    "csv": {
+      "empty": "整形するCSVまたは表テキストを貼り付けてください。",
+      "none": "整形する表データがありません。",
+      "readFailed": "ファイルを読めませんでした。"
+    },
+    "columnList": {
+      "empty": "値の列を貼り付けてください。",
+      "none": "変換する行がありません。"
+    },
+    "dedupe": {
+      "empty": "重複削除または並べ替えする行を貼り付けてください。",
+      "none": "処理する行がありません。"
+    },
+    "lineWrap": {
+      "empty": "ラップする行を貼り付けてください。",
+      "none": "ラップする行がありません。"
+    },
+    "emailPhone": {
+      "empty": "メールや電話番号を含むテキストを貼り付けてください。",
+      "none": "メールや電話は見つかりませんでした。"
+    },
+    "url": {
+      "empty": "URLを含むテキストを貼り付けてください。",
+      "none": "URLが見つかりません。"
+    },
+    "number": {
+      "empty": "数値や価格を含むテキストを貼り付けてください。",
+      "none": "数値が見つかりません。"
+    }
+  },
+  "util": {
+    "timezone": {
+      "empty": "重複する時間帯を見つける都市を追加してください。",
+      "maxPeople": "最大8人まで。",
+      "clipboardDenied": "クリップボード権限がないか利用できません。招待文を手動でコピーしてください。",
+      "copyInvite": "招待文をコピー"
+    },
+    "receipt": {
+      "empty": "割り勘する人と金額を追加してください。",
+      "maxPeople": "最大12人まで。",
+      "noParsable": "解析できる行がありません。「12.50 Pizza」を試してください。",
+      "copySummary": "要約をコピー"
+    }
+  },
+  "media": {
+    "imageConverter": {
+      "dropHint": "HEIC / WebP / AVIFをドロップ、またはクリックして選択",
+      "cancelled": "変換をキャンセルしました。",
+      "converting": "変換中…",
+      "failed": "変換に失敗しました。",
+      "decodeError": "画像をデコードできません。このブラウザではAVIF/WebP非対応の可能性があります。"
+    },
+    "sizeCompressor": {
+      "dropHint": "JPEG / PNG / WebP / AVIF / HEICをドロップ、またはクリック",
+      "invalidTarget": "有効な目標サイズを入力（例: 1.9 MB または 500 KB）。",
+      "cancelled": "圧縮をキャンセルしました。",
+      "compressing": "{size}未満に圧縮中…",
+      "failed": "圧縮に失敗しました。",
+      "decodeError": "画像をデコードできません。このブラウザではAVIF/WebP非対応の可能性があります。"
+    },
+    "subtitle": {
+      "empty": "この入力とモードでは出力がありません。",
+      "noTranscript": "音声/動画の文字起こしはしません。書き起こしを貼るか .srt / .vtt / .txt を開いてください。",
+      "readFailed": "ファイルを読めませんでした。"
+    },
+    "grid": {
+      "ready": "分割の準備完了。",
+      "cancelled": "分割をキャンセルしました。",
+      "splitting": "分割中…",
+      "tilesReady": "{n}枚のタイル準備完了",
+      "tileReadyOne": "1枚のタイル準備完了",
+      "failed": "分割に失敗しました。",
+      "canvasError": "キャンバスコンテキストを作成できません。",
+      "readyLarge": "分割準備完了 · 大きな画像（{n} MP）。プレビューは縮小表示。"
+    },
+    "safeZone": {
+      "readFailed": "ファイルを読めませんでした。",
+      "exportFailed": "プレビューを書き出せません。",
+      "pngFailed": "PNG書き出しに失敗しました。",
+      "svgUnsupported": "SVGはサポートされません（スクリプト可能）。先にPNG/JPG/WebPへ書き出してください。",
+      "unsupported": "未対応のファイルです。画像（JPG/PNG/WebP/GIF）または動画（MP4/WebM/MOV）をドロップしてください。"
+    }
+  },
+  "download": "ダウンロード"
+}

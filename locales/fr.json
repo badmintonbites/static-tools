@@ -1,0 +1,1206 @@
+{
+  "id": "fr",
+  "htmlLang": "fr",
+  "hreflang": "fr",
+  "pathPrefix": "fr",
+  "titleSuffix": "Gratuit et privé | Tools",
+  "brand": "Tools",
+  "hub": {
+    "title": "Outils locaux gratuits – Gratuit et privé | Tools",
+    "description": "Outils localisés et privés sur l’appareil pour collage IA, texte, médias et utilitaires—sans envoi.",
+    "h1": "Outils localisés",
+    "intro": "Tous les outils ci-dessous s’exécutent dans le navigateur. Changez de langue à tout moment ; le catalogue anglais reste la référence.",
+    "englishHub": "Tous les outils (anglais)",
+    "cards": {
+      "ai-output-cleaner": {
+        "title": "Nettoyer le texte ChatGPT",
+        "blurb": "Supprime l’Unicode invisible et le markdown parasite—en local."
+      },
+      "ai-to-docs-cleaner": {
+        "title": "Copier ChatGPT proprement vers Docs",
+        "blurb": "Colle le Markdown en texte enrichi propre dans Docs/Word."
+      },
+      "hidden-char-inspector": {
+        "title": "Trouver les caractères cachés",
+        "blurb": "Surligne les espaces de largeur nulle et l’Unicode invisible."
+      },
+      "token-cost-calculator": {
+        "title": "Compter les tokens et le coût API",
+        "blurb": "Compte les tokens ChatGPT et estime Claude/Gemini."
+      },
+      "ai-json-fixer": {
+        "title": "Extraire le JSON de ChatGPT",
+        "blurb": "Récupère le JSON clôturé, corrige virgules/guillemets, valide."
+      },
+      "citation-stripper": {
+        "title": "Retirer citations et notes IA",
+        "blurb": "Supprime les marqueurs [1], notes et listes Sources."
+      },
+      "social-post-packager": {
+        "title": "Formater posts LinkedIn et X",
+        "blurb": "Retire le markdown, joint soft breaks, compte les caractères."
+      },
+      "ai-table-csv": {
+        "title": "Convertir les tableaux Markdown IA en CSV",
+        "blurb": "Extrayez les tableaux GFM et fences csv/tsv d’un collage ChatGPT en CSV propre à virgules—en local, sans envoi."
+      },
+      "prompt-diff": {
+        "title": "Diff de deux prompts – Ce qui a changé",
+        "blurb": "Comparez deux prompts ou réponses IA ligne à ligne—en local, sans envoi."
+      },
+      "meeting-actions": {
+        "title": "Extraire les action items",
+        "blurb": "Checklists et Action:/TODO: par motifs (anglais)."
+      },
+      "email-reply-packager": {
+        "title": "Formater les brouillons IA pour l’e-mail",
+        "blurb": "Retirez le markdown, joignez les soft breaks et optionnellement les citations d’historique des brouillons e-mail IA—en local, sans envoi."
+      },
+      "pdf-line-break-fixer": {
+        "title": "Retirer les sauts de PDF",
+        "blurb": "Joint les coupures en milieu de phrase ; garde les paragraphes."
+      },
+      "csv-sanitizer": {
+        "title": "Nettoyer un CSV en ligne",
+        "blurb": "Corrige délimiteurs, guillemets, doublons et dates."
+      },
+      "image-converter": {
+        "title": "Convertir WebP/HEIC en JPG",
+        "blurb": "Convertit HEIC/WebP/AVIF en JPG ou PNG en local."
+      },
+      "size-compressor": {
+        "title": "Compresser une image en Ko exacts",
+        "blurb": "Compresse sous une limite exacte octets/Ko/Mo."
+      },
+      "subtitle-formatter": {
+        "title": "Nettoyer des sous-titres SRT",
+        "blurb": "Nettoie, décale ou convertit SRT/VTT."
+      },
+      "safe-zone-preview": {
+        "title": "Vérifier la safe zone TikTok",
+        "blurb": "Overlays de zone sûre sur média local."
+      },
+      "grid-splitter": {
+        "title": "Découper un carrousel Instagram",
+        "blurb": "Découpe une image en slides ou ZIP grille."
+      },
+      "timezone-overlap": {
+        "title": "Chevauchement de fuseaux",
+        "blurb": "Heures de travail communes entre villes."
+      },
+      "receipt-splitter": {
+        "title": "Partager l’addition taxes/pourboire",
+        "blurb": "Répartit taxes/pourboire et résume pour le chat."
+      },
+      "column-list": {
+        "title": "Colonne vers liste à virgules",
+        "blurb": "Colle une colonne en liste SQL/CC/formulaire."
+      },
+      "dedupe-sort": {
+        "title": "Supprimer les lignes en double",
+        "blurb": "Fusionne, déduplique et trie."
+      },
+      "line-wrap": {
+        "title": "Ajouter préfixe/suffixe par ligne",
+        "blurb": "Entoure les lignes de guillemets ou balises."
+      },
+      "email-phone-extract": {
+        "title": "Extraire les e-mails du texte",
+        "blurb": "Récupère e-mails et téléphones d’un texte brouillon."
+      },
+      "url-extract": {
+        "title": "Extraire les URL du texte",
+        "blurb": "Collecte les URL, retire le tracking ou liste les domaines."
+      },
+      "number-extract": {
+        "title": "Extraire les nombres du texte",
+        "blurb": "Extrait montants et totaux par devise."
+      }
+    }
+  },
+  "navLocalized": {
+    "ai-output-cleaner": {
+      "side": "AI Output Nettoyeur",
+      "mobile": "AI Nettoyeur"
+    },
+    "ai-to-docs-cleaner": {
+      "side": "AI-to-Docs Nettoyeur",
+      "mobile": "Docs Paste"
+    },
+    "hidden-char-inspector": {
+      "side": "Hidden Char Inspector",
+      "mobile": "Hidden"
+    },
+    "token-cost-calculator": {
+      "side": "Token Cost Calculateur",
+      "mobile": "Tokens"
+    },
+    "ai-json-fixer": {
+      "side": "JSON Correcteur",
+      "mobile": "JSON"
+    },
+    "citation-stripper": {
+      "side": "Citation Stripper",
+      "mobile": "Citations"
+    },
+    "social-post-packager": {
+      "side": "Post Packager",
+      "mobile": "Posts"
+    },
+    "ai-table-csv": {
+      "side": "Table CSV",
+      "mobile": "Tables"
+    },
+    "prompt-diff": {
+      "side": "Prompt Diff",
+      "mobile": "Diff"
+    },
+    "meeting-actions": {
+      "side": "Action Items",
+      "mobile": "Actions"
+    },
+    "email-reply-packager": {
+      "side": "Email Packager",
+      "mobile": "Reply"
+    },
+    "pdf-line-break-fixer": {
+      "side": "PDF Line-Break Correcteur",
+      "mobile": "PDF Breaks"
+    },
+    "csv-sanitizer": {
+      "side": "CSV Sanitizer",
+      "mobile": "CSV"
+    },
+    "image-converter": {
+      "side": "Image Convertisseur",
+      "mobile": "Images"
+    },
+    "size-compressor": {
+      "side": "Size Compresseur",
+      "mobile": "Size"
+    },
+    "subtitle-formatter": {
+      "side": "Subtitle Formateur",
+      "mobile": "Subs"
+    },
+    "safe-zone-preview": {
+      "side": "Safe-Zone Aperçu",
+      "mobile": "Safe Zone"
+    },
+    "grid-splitter": {
+      "side": "Grid Découpeur",
+      "mobile": "Grid"
+    },
+    "timezone-overlap": {
+      "side": "Time-Zone Chevauchement",
+      "mobile": "Zones"
+    },
+    "receipt-splitter": {
+      "side": "Receipt Découpeur",
+      "mobile": "Bill"
+    },
+    "column-list": {
+      "side": "Column List",
+      "mobile": "Cols"
+    },
+    "dedupe-sort": {
+      "side": "Dedupe & Sort",
+      "mobile": "Dedupe"
+    },
+    "line-wrap": {
+      "side": "Line Wrap",
+      "mobile": "Wrap"
+    },
+    "email-phone-extract": {
+      "side": "Email & Phone Extraire",
+      "mobile": "Emails"
+    },
+    "url-extract": {
+      "side": "URL Extraire",
+      "mobile": "URLs"
+    },
+    "number-extract": {
+      "side": "Number Extraire",
+      "mobile": "Numbers"
+    }
+  },
+  "tools": {
+    "ai-table-csv": {
+      "h1": "Convertir les tableaux Markdown IA en CSV",
+      "description": "Extrayez les tableaux GFM et fences csv/tsv d’un collage ChatGPT en CSV propre à virgules—en local, sans envoi.",
+      "hero": "Transformez les tableaux GFM ou fences <code>```csv</code> des réponses IA en CSV à virgules—entièrement sur votre appareil.",
+      "inputLabel": "Collez du texte IA avec des tableaux",
+      "placeholder": "| Nom | Âge |\n| --- | --- |\n| Ada | 36 |",
+      "modeGroup": "Mode d’extraction",
+      "modeFirst": "Premier tableau",
+      "modeAll": "Tous les tableaux",
+      "trust": "S’exécute entièrement dans votre navigateur. Le texte collé ne quitte pas cet appareil. Pas de réécriture IA—uniquement un traitement déterministe.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Collez une réponse ChatGPT ou Claude avec des tableaux pipe GitHub ou des blocs <code>csv</code>/<code>tsv</code>. Premier tableau (défaut) exporte un CSV ; Tous les tableaux joint chaque tableau avec une ligne vide. Les cellules sont tronquées, <code>\\|</code> déséchappé, et les marqueurs légers <code>**</code>/<code>`</code> retirés. La sortie est toujours un CSV à virgules comme le sanitizer—sans dédoublonnage ni correction de dates.",
+      "howExtra": "Besoin de guillemets, dates ou dédoublonnage ? Ouvrez <a href=\"/csv-sanitizer/\">CSV Sanitizer</a> avec le résultat.",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le collage reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment convertir un tableau markdown ChatGPT en CSV ?",
+          "a": "Collez la réponse, gardez Premier tableau, et copiez le CSV. Les lignes séparatrices sont retirées automatiquement."
+        },
+        {
+          "q": "Puis-je exporter tous les tableaux du collage ?",
+          "a": "Oui. Choisissez Tous les tableaux pour des blocs CSV séparés par des lignes vides."
+        },
+        {
+          "q": "Mon collage est-il envoyé ?",
+          "a": "Non. L’extraction s’exécute entièrement dans votre navigateur."
+        }
+      ],
+      "script": "/src/ai-table-csv.ts"
+    },
+    "prompt-diff": {
+      "h1": "Diff de deux prompts – Ce qui a changé",
+      "description": "Comparez deux prompts ou réponses IA ligne à ligne—en local, sans envoi.",
+      "hero": "Collez deux prompts ou réponses et voyez un diff unifié ligne à ligne—ajouté, supprimé ou inchangé.",
+      "beforeLabel": "Avant",
+      "afterLabel": "Après",
+      "beforePlaceholder": "Prompt ou réponse précédente",
+      "afterPlaceholder": "Prompt ou réponse plus récente",
+      "trust": "S’exécute entièrement dans votre navigateur. Le texte collé ne quitte pas cet appareil. Pas de réécriture IA—uniquement un traitement déterministe.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Collez le prompt précédent dans Avant et le nouveau dans Après. L’outil calcule un diff LCS ligne à ligne avec les préfixes <code> </code>, <code>+</code> et <code>-</code>. Les espaces de fin sont ignorés par défaut. Ce n’est pas un diff de mots ni sémantique.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Les deux côtés restent sur votre appareil.",
+      "faqs": [
+        {
+          "q": "Comment comparer deux prompts ChatGPT ?",
+          "a": "Collez l’ancien à gauche et le nouveau à droite. Le diff unifié se met à jour en direct."
+        },
+        {
+          "q": "Est-ce un diff de mots ou sémantique ?",
+          "a": "Non. Uniquement ligne à ligne. Les espaces de fin sont ignorés par défaut."
+        },
+        {
+          "q": "Mon texte est-il envoyé ?",
+          "a": "Non. Le diff s’exécute entièrement dans votre navigateur."
+        }
+      ],
+      "script": "/src/prompt-diff.ts"
+    },
+    "email-reply-packager": {
+      "h1": "Formater les brouillons IA pour l’e-mail",
+      "description": "Retirez le markdown, joignez les soft breaks et optionnellement les citations d’historique des brouillons e-mail IA—en local, sans envoi.",
+      "hero": "Retirez le markdown, joignez les soft breaks et optionnellement l’historique cité—prêt pour Gmail.",
+      "subjectLabel": "Objet (optionnel)",
+      "subjectPlaceholder": "Ligne d’objet",
+      "inputLabel": "Collez le brouillon d’e-mail",
+      "placeholder": "**Merci** pour la mise à jour.\nRavi d’échanger la semaine prochaine.",
+      "presetGroup": "Préréglage e-mail",
+      "presetBody": "Corps",
+      "presetReply": "Réponse",
+      "keepUrls": "Conserver les URL des liens plutôt que les libellés",
+      "trust": "S’exécute entièrement dans votre navigateur. Le texte collé ne quitte pas cet appareil. Pas de réécriture IA—uniquement un traitement déterministe.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Collez un brouillon e-mail IA. Le mode Corps retire le markdown léger et joint les soft breaks. Le mode Réponse retire aussi les blocs <code>&gt;</code> et les en-têtes du type « On … wrote: » (EN/DE/JA/ES/PT/FR). L’objet est optionnel : au-delà de 78 caractères, avertissement sans troncature. Pas de plafond dur pour le corps.",
+      "howExtra": "Pour les limites des réseaux voir <a href=\"/social-post-packager/\">Post Packager</a>. Pour un markdown plus lourd ou des invisibles voir <a href=\"/ai-output-cleaner/\">AI Output Cleaner</a>.",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Les brouillons restent sur votre appareil.",
+      "faqs": [
+        {
+          "q": "Comment nettoyer un brouillon e-mail ChatGPT ?",
+          "a": "Collez le brouillon, gardez le mode Corps, et copiez. Les soft breaks sont joints ; l’emphase markdown est retirée."
+        },
+        {
+          "q": "Que retire le mode Réponse ?",
+          "a": "Les blocs > en tête et les en-têtes courants comme On … wrote:, Am … schrieb …: et équivalents JA/ES/PT/FR."
+        },
+        {
+          "q": "Mon brouillon est-il envoyé ?",
+          "a": "Non. Le formatage s’exécute entièrement dans votre navigateur."
+        }
+      ],
+      "script": "/src/email-reply-packager.ts"
+    },
+    "ai-output-cleaner": {
+      "h1": "Nettoyer le texte ChatGPT",
+      "description": "Supprime l’Unicode invisible et le markdown parasite—en local.",
+      "hero": "Supprime l’Unicode invisible et le markdown parasite—en local.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Supprime l’Unicode invisible et le markdown parasite—en local.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Nettoyer le texte ChatGPT ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/ai-output-cleaner.ts",
+      "labels": {
+        "label:Paste messy AI text": "Coller le texte IA brouillon",
+        "span:Plain text": "Texte brut",
+        "span:HTML": "HTML",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "btn:Clean": "Nettoyer",
+        "ph:Paste ChatGPT or Claude output here…": "Collez ici la sortie ChatGPT ou Claude…",
+        "aria:Cleaner": "Nettoyeur",
+        "aria:Output mode": "Mode de sortie"
+      }
+    },
+    "ai-to-docs-cleaner": {
+      "h1": "Copier ChatGPT proprement vers Docs",
+      "description": "Colle le Markdown en texte enrichi propre dans Docs/Word.",
+      "hero": "Colle le Markdown en texte enrichi propre dans Docs/Word.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Colle le Markdown en texte enrichi propre dans Docs/Word.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Copier ChatGPT proprement vers Docs ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/ai-to-docs-cleaner.ts",
+      "labels": {
+        "label:Paste Markdown or AI text": "Coller du Markdown ou du texte IA",
+        "btn:Clear": "Effacer",
+        "btn:Copy Clean HTML": "Copier le HTML propre",
+        "btn:Copy for Docs / Word": "Copier pour Docs / Word",
+        "ph:Paste ChatGPT, Claude, or Gemini Markdown here…": "Collez ici du Markdown ChatGPT, Claude ou Gemini…",
+        "aria:AI to Docs rich-text cleaner": "Nettoyeur rich-text IA vers Docs",
+        "aria:Cleanup options": "Options de nettoyage"
+      }
+    },
+    "hidden-char-inspector": {
+      "h1": "Trouver les caractères cachés",
+      "description": "Surligne les espaces de largeur nulle et l’Unicode invisible.",
+      "hero": "Surligne les espaces de largeur nulle et l’Unicode invisible.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Surligne les espaces de largeur nulle et l’Unicode invisible.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Trouver les caractères cachés ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/hidden-char-inspector.ts",
+      "labels": {
+        "label:Paste text to inspect": "Coller le texte à inspecter",
+        "btn:Clear": "Effacer",
+        "btn:Copy Report": "Copier le rapport",
+        "btn:Strip &amp; Copy": "Retirer et copier",
+        "ph:Paste ChatGPT output, essay text, or any clipboard paste…": "Collez une sortie ChatGPT, un texte ou le presse-papiers…",
+        "aria:Hidden character inspector": "Inspecteur de caractères cachés"
+      }
+    },
+    "token-cost-calculator": {
+      "h1": "Compter les tokens et le coût API",
+      "description": "Compte les tokens ChatGPT et estime Claude/Gemini.",
+      "hero": "Compte les tokens ChatGPT et estime Claude/Gemini.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Compte les tokens ChatGPT et estime Claude/Gemini.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Compter les tokens et le coût API ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/token-cost-calculator.ts",
+      "labels": {
+        "label:Paste prompt or completion text": "Coller un prompt ou une completion",
+        "label:Expected completion tokens": "Tokens de completion attendus",
+        "btn:25%": "25%",
+        "btn:50%": "50%",
+        "btn:100%": "100%",
+        "btn:Clear": "Effacer",
+        "btn:Copy Summary": "Copier le résumé",
+        "ph:Paste a system prompt, user message, or draft completion…": "Collez un system prompt, un message ou un brouillon…",
+        "aria:Token and API cost calculator": "Calculateur de tokens et coût API",
+        "aria:Set completion from input tokens": "Définir la completion depuis les tokens d’entrée"
+      }
+    },
+    "ai-json-fixer": {
+      "h1": "Extraire le JSON de ChatGPT",
+      "description": "Récupère le JSON clôturé, corrige virgules/guillemets, valide.",
+      "hero": "Récupère le JSON clôturé, corrige virgules/guillemets, valide.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Récupère le JSON clôturé, corrige virgules/guillemets, valide.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Extraire le JSON de ChatGPT ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/ai-json-fixer.ts",
+      "labels": {
+        "label:Paste AI chat output": "Coller AI chat output",
+        "span:First JSON": "Premier JSON",
+        "span:All fences": "Tous les fences",
+        "span:Whole paste": "Collage entier",
+        "span:Pretty-print": "Pretty-print",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:Sure! Here is the data:&#10;```json&#10;{&#10;  “name”: “Ada”,&#10;}&#10;```": "Sure! Here is the data:&#10;```json&#10;{&#10;  “name”: “Ada”,&#10;}&#10;```",
+        "aria:AI JSON extractor and fixer": "Extracteur et correcteur JSON IA",
+        "aria:JSON extract mode": "Mode d’extraction JSON"
+      }
+    },
+    "citation-stripper": {
+      "h1": "Retirer citations et notes IA",
+      "description": "Supprime les marqueurs [1], notes et listes Sources.",
+      "hero": "Supprime les marqueurs [1], notes et listes Sources.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Supprime les marqueurs [1], notes et listes Sources.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Retirer citations et notes IA ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/citation-stripper.ts",
+      "labels": {
+        "label:Paste AI text": "Coller le texte IA",
+        "span:Markers + sources": "Marqueurs + sources",
+        "span:Markers only": "Marqueurs seuls",
+        "span:Sources only": "Sources seules",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:The sky is blue[1] and wide[2].&#10;&#10;Sources:&#10;1. https://example.com/a&#10;2. https://example.com/b": "The sky is blue[1] and wide[2].&#10;&#10;Sources:&#10;1. https://example.com/a&#10;2. https://example.com/b",
+        "aria:Citation and footnote stripper": "Suppression de citations et notes",
+        "aria:Citation strip mode": "Mode citations"
+      }
+    },
+    "social-post-packager": {
+      "h1": "Formater posts LinkedIn et X",
+      "description": "Retire le markdown, joint soft breaks, compte les caractères.",
+      "hero": "Retire le markdown, joint soft breaks, compte les caractères.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Retire le markdown, joint soft breaks, compte les caractères.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Formater posts LinkedIn et X ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/social-post-packager.ts",
+      "labels": {
+        "label:Paste draft post": "Coller draft post",
+        "span:LinkedIn (3000)": "LinkedIn (3000)",
+        "span:X (280)": "X (280)",
+        "span:Keep link URLs instead of labels": "Garder les URL au lieu des libellés",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:**Big idea**&#10;wrapped across&#10;soft breaks&#10;&#10;Second paragraph with a [link](https://example.com).": "**Big idea**&#10;wrapped across&#10;soft breaks&#10;&#10;Second paragraph with a [link](https://example.com).",
+        "aria:Social post packager": "Packager de posts",
+        "aria:Platform preset": "Préréglage plateforme"
+      }
+    },
+    "meeting-actions": {
+      "h1": "Extraire les action items",
+      "description": "Checklists et Action:/TODO: par motifs (anglais).",
+      "hero": "Checklists et Action:/TODO: par motifs (anglais).",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Checklists et Action:/TODO: par motifs (anglais). Les motifs (Action:, TODO:, Next steps) restent en anglais.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Extraire les action items ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Utilise-t-il un LLM ?",
+          "a": "Non. Uniquement des motifs (Action:, TODO:, Next steps)—toujours en anglais."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        }
+      ],
+      "script": "/src/meeting-actions.ts",
+      "labels": {
+        "label:Paste meeting notes": "Coller des notes de réunion",
+        "span:Bullets": "Puces",
+        "span:Checklist": "Checklist",
+        "span:TSV": "TSV",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:## Next steps&#10;- [ ] Follow up with Ada&#10;Action: Send deck": "## Next steps&#10;- [ ] Follow up with Ada&#10;Action: Send deck",
+        "aria:Extract Action Items from Meeting Notes": "Extract Action Items from Meeting Notes",
+        "aria:Output mode": "Mode de sortie"
+      }
+    },
+    "pdf-line-break-fixer": {
+      "h1": "Retirer les sauts de PDF",
+      "description": "Joint les coupures en milieu de phrase ; garde les paragraphes.",
+      "hero": "Joint les coupures en milieu de phrase ; garde les paragraphes.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Joint les coupures en milieu de phrase ; garde les paragraphes.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Retirer les sauts de PDF ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/pdf-line-break-fixer.ts",
+      "labels": {
+        "label:Paste PDF text": "Coller PDF text",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "btn:Fix": "Corriger",
+        "ph:Paste broken PDF text here…": "Coller broken PDF text here…",
+        "aria:PDF line-break fixer": "PDF line-break fixer"
+      }
+    },
+    "csv-sanitizer": {
+      "h1": "Nettoyer un CSV en ligne",
+      "description": "Corrige délimiteurs, guillemets, doublons et dates.",
+      "hero": "Corrige délimiteurs, guillemets, doublons et dates.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Corrige délimiteurs, guillemets, doublons et dates.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Nettoyer un CSV en ligne ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/csv-sanitizer.ts",
+      "labels": {
+        "label:Paste CSV text": "Coller CSV text",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "btn:Download": "Télécharger",
+        "btn:Sanitize": "Assainir",
+        "ph:Paste CSV or TSV here…": "Coller CSV or TSV here…",
+        "aria:CSV sanitizer": "CSV sanitizer"
+      }
+    },
+    "image-converter": {
+      "h1": "Convertir WebP/HEIC en JPG",
+      "description": "Convertit HEIC/WebP/AVIF en JPG ou PNG en local.",
+      "hero": "Convertit HEIC/WebP/AVIF en JPG ou PNG en local.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Convertit HEIC/WebP/AVIF en JPG ou PNG en local.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Convertir WebP/HEIC en JPG ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/image-converter.ts",
+      "labels": {
+        "label:Add images": "Ajouter des images",
+        "span:JPG": "JPG",
+        "span:PNG": "PNG",
+        "btn:Clear": "Effacer",
+        "btn:Download": "Télécharger",
+        "btn:Convert": "Convertir",
+        "aria:Image converter": "Image converter",
+        "aria:Drop HEIC, WebP, or AVIF files here": "Déposez des fichiers HEIC, WebP ou AVIF ici",
+        "aria:Output format": "Sortie format"
+      }
+    },
+    "size-compressor": {
+      "h1": "Compresser une image en Ko exacts",
+      "description": "Compresse sous une limite exacte octets/Ko/Mo.",
+      "hero": "Compresse sous une limite exacte octets/Ko/Mo.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Compresse sous une limite exacte octets/Ko/Mo.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Compresser une image en Ko exacts ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/size-compressor.ts",
+      "labels": {
+        "label:Compress to under": "Compresser sous",
+        "label:Add images": "Ajouter des images",
+        "btn:Clear": "Effacer",
+        "btn:Download": "Télécharger",
+        "btn:Compress": "Compresser",
+        "ph:1.9 MB": "1.9 MB",
+        "aria:Size compressor": "Size compressor",
+        "aria:Drop images here": "Déposez des images ici"
+      }
+    },
+    "subtitle-formatter": {
+      "h1": "Nettoyer des sous-titres SRT",
+      "description": "Nettoie, décale ou convertit SRT/VTT.",
+      "hero": "Nettoie, décale ou convertit SRT/VTT.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Nettoie, décale ou convertit SRT/VTT.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Nettoyer des sous-titres SRT ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/subtitle-formatter.ts",
+      "labels": {
+        "label:Paste subtitles or transcript": "Coller subtitles or transcript",
+        "label:Offset": "Décalage",
+        "label:Reading speed": "Vitesse de lecture",
+        "span:Strip": "Nettoyer",
+        "span:Shift": "Décaler",
+        "span:Convert": "Convertir",
+        "span:Time transcript": "Minuter la transcription",
+        "span:SRT": "SRT",
+        "span:VTT": "VTT",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "btn:Download": "Télécharger",
+        "btn:Apply": "Appliquer",
+        "ph:Paste SRT, VTT, or plain transcript here…": "Coller SRT, VTT, or plain transcript here…",
+        "ph:+1.5s": "+1.5s",
+        "aria:Subtitle formatter": "Subtitle formatter",
+        "aria:Mode": "Mode"
+      }
+    },
+    "safe-zone-preview": {
+      "h1": "Vérifier la safe zone TikTok",
+      "description": "Overlays de zone sûre sur média local.",
+      "hero": "Overlays de zone sûre sur média local.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Overlays de zone sûre sur média local.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Vérifier la safe zone TikTok ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/safe-zone-preview.ts",
+      "labels": {
+        "label:Add image or video": "Ajouter une image ou une vidéo",
+        "span:TikTok": "TikTok",
+        "span:Reels": "Reels",
+        "span:Shorts": "Shorts",
+        "btn:Clear": "Effacer",
+        "btn:Download preview PNG": "Télécharger preview PNG",
+        "aria:Safe-zone preview": "Safe-zone preview",
+        "aria:Drop image or video here": "Déposez une image ou une vidéo ici",
+        "aria:Platform": "Plateforme"
+      }
+    },
+    "grid-splitter": {
+      "h1": "Découper un carrousel Instagram",
+      "description": "Découpe une image en slides ou ZIP grille.",
+      "hero": "Découpe une image en slides ou ZIP grille.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Découpe une image en slides ou ZIP grille.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Découper un carrousel Instagram ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/grid-splitter.ts",
+      "labels": {
+        "label:Add image": "Ajouter une image",
+        "label:Slides": "Diapositives",
+        "label:Rows": "Lignes",
+        "label:Columns": "Colonnes",
+        "span:Carousel": "Carousel",
+        "span:Grid": "Grid",
+        "span:Original": "Original",
+        "span:1:1": "1:1",
+        "span:4:5": "4:5",
+        "span:JPG": "JPG",
+        "span:PNG": "PNG",
+        "btn:Clear": "Effacer",
+        "btn:Download": "Télécharger",
+        "btn:Split": "Découper",
+        "aria:Grid splitter": "Grid splitter",
+        "aria:Drop image here": "Déposez l’image ici",
+        "aria:Split mode": "Split mode",
+        "aria:Tile aspect": "Ratio des tuiles",
+        "aria:Output format": "Sortie format"
+      }
+    },
+    "timezone-overlap": {
+      "h1": "Chevauchement de fuseaux",
+      "description": "Heures de travail communes entre villes.",
+      "hero": "Heures de travail communes entre villes.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Heures de travail communes entre villes.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Chevauchement de fuseaux ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/timezone-overlap.ts",
+      "labels": {
+        "label:Meeting date": "Date de réunion",
+        "label:Meeting start (UTC scrub)": "Début de réunion (UTC)",
+        "span:Work hours": "Heures de travail",
+        "span:Awake hours": "Heures d’éveil",
+        "span:15m": "15m",
+        "span:30m": "30m",
+        "span:60m": "60m",
+        "btn:Clear": "Effacer",
+        "btn:Add person": "Ajouter une personne",
+        "btn:Copy invite text": "Copier le texte d’invitation",
+        "aria:Time-zone overlap": "Chevauchement de fuseaux",
+        "aria:Overlap mode": "Overlap mode",
+        "aria:Duration": "Durée"
+      }
+    },
+    "receipt-splitter": {
+      "h1": "Partager l’addition taxes/pourboire",
+      "description": "Répartit taxes/pourboire et résume pour le chat.",
+      "hero": "Répartit taxes/pourboire et résume pour le chat.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Répartit taxes/pourboire et résume pour le chat.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Partager l’addition taxes/pourboire ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/receipt-splitter.ts",
+      "labels": {
+        "label:Paste lines (optional)": "Coller lines (optional)",
+        "span:%": "%",
+        "span:$": "$",
+        "btn:Add person": "Ajouter une personne",
+        "btn:Add item": "Ajouter un élément",
+        "btn:Import pasted lines": "Importer les lignes collées",
+        "btn:Clear": "Effacer",
+        "btn:Copy summary": "Copier le résumé",
+        "btn:Split": "Découper",
+        "ph:12.50 Pizza&#10;Salad 9.00": "12.50 Pizza&#10;Salad 9.00",
+        "aria:Receipt splitter": "Receipt splitter",
+        "aria:Tax mode": "Tax mode",
+        "aria:Tip mode": "Tip mode"
+      }
+    },
+    "column-list": {
+      "h1": "Colonne vers liste à virgules",
+      "description": "Colle une colonne en liste SQL/CC/formulaire.",
+      "hero": "Colle une colonne en liste SQL/CC/formulaire.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Colle une colonne en liste SQL/CC/formulaire.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Colonne vers liste à virgules ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/column-list.ts",
+      "labels": {
+        "label:Paste column": "Coller column",
+        "span:Single quotes": "Guillemets simples",
+        "span:Double quotes": "Guillemets doubles",
+        "span:No quotes": "Sans guillemets",
+        "span:Comma": "Virgule",
+        "span:Semicolon": "Point-virgule",
+        "span:Newlines": "Sauts de ligne",
+        "span:Spaces": "Espaces",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:id1&#10;id2&#10;id3": "id1&#10;id2&#10;id3",
+        "aria:Column list converter": "Convertisseur colonne → liste",
+        "aria:Quote style": "Style de guillemets",
+        "aria:Delimiter": "Délimiteur"
+      }
+    },
+    "dedupe-sort": {
+      "h1": "Supprimer les lignes en double",
+      "description": "Fusionne, déduplique et trie.",
+      "hero": "Fusionne, déduplique et trie.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Fusionne, déduplique et trie.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Supprimer les lignes en double ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/dedupe-sort.ts",
+      "labels": {
+        "label:List A": "Liste A",
+        "label:List B (optional)": "Liste B (optionnel)",
+        "span:Keep order": "Garder l’ordre",
+        "span:A→Z": "A→Z",
+        "span:Z→A": "Z→A",
+        "span:Short→long": "Court→long",
+        "span:Long→short": "Long→court",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:Paste first list…": "Coller first list…",
+        "ph:Paste second list to merge…": "Coller second list to merge…",
+        "aria:Dedupe and sort": "Dédupliquer et trier",
+        "aria:Sort": "Trier"
+      }
+    },
+    "line-wrap": {
+      "h1": "Ajouter préfixe/suffixe par ligne",
+      "description": "Entoure les lignes de guillemets ou balises.",
+      "hero": "Entoure les lignes de guillemets ou balises.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Entoure les lignes de guillemets ou balises.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Ajouter préfixe/suffixe par ligne ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/line-wrap.ts",
+      "labels": {
+        "label:Paste lines": "Coller lines",
+        "label:Prefix": "Préfixe",
+        "label:Suffix": "Suffixe",
+        "btn:\"quotes\"": "\"quotes\"",
+        "btn:'quotes'": "'quotes'",
+        "btn:&lt;li&gt;…&lt;/li&gt;": "&lt;li&gt;…&lt;/li&gt;",
+        "btn:/path": "/chemin",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:Home&#10;About&#10;Contact": "Home&#10;About&#10;Contact",
+        "ph:e.g. &lt;/li&gt;": "e.g. &lt;/li&gt;",
+        "aria:Line wrap": "Line wrap"
+      }
+    },
+    "email-phone-extract": {
+      "h1": "Extraire les e-mails du texte",
+      "description": "Récupère e-mails et téléphones d’un texte brouillon.",
+      "hero": "Récupère e-mails et téléphones d’un texte brouillon.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Récupère e-mails et téléphones d’un texte brouillon.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Extraire les e-mails du texte ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/email-phone-extract.ts",
+      "labels": {
+        "label:Paste text": "Coller le texte",
+        "span:Emails": "E-mails",
+        "span:Phones": "Téléphones",
+        "span:Both": "Les deux",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:Hi Ada &lt;mailto:ada@example.com&gt; — call (415) 555-0100": "Hi Ada &lt;mailto:ada@example.com&gt; — call (415) 555-0100",
+        "aria:Email and phone extractor": "Extracteur e-mail et téléphone",
+        "aria:Extract mode": "Extract mode"
+      }
+    },
+    "url-extract": {
+      "h1": "Extraire les URL du texte",
+      "description": "Collecte les URL, retire le tracking ou liste les domaines.",
+      "hero": "Collecte les URL, retire le tracking ou liste les domaines.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Collecte les URL, retire le tracking ou liste les domaines.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Extraire les URL du texte ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/url-extract.ts",
+      "labels": {
+        "label:Paste text": "Coller le texte",
+        "span:Full URLs": "URL complètes",
+        "span:Strip tracking": "Retirer le tracking",
+        "span:Domains only": "Domains seulement",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:See https://shop.example.com/path?utm_source=x and www.other.com/page": "See https://shop.example.com/path?utm_source=x and www.other.com/page",
+        "aria:URL and domain extractor": "Extracteur d’URL et de domaines",
+        "aria:URL output mode": "URL output mode"
+      }
+    },
+    "number-extract": {
+      "h1": "Extraire les nombres du texte",
+      "description": "Extrait montants et totaux par devise.",
+      "hero": "Extrait montants et totaux par devise.",
+      "trust": "S’exécute entièrement dans votre navigateur. Le contenu ne quitte pas cet appareil.",
+      "howTitle": "Fonctionnement",
+      "howBody": "Extrait montants et totaux par devise.",
+      "howExtra": "",
+      "privacyTitle": "Confidentialité",
+      "privacyBody": "Le contenu reste sur votre appareil. Rien n’est envoyé.",
+      "faqs": [
+        {
+          "q": "Comment utiliser Extraire les nombres du texte ?",
+          "a": "Collez ou ouvrez le fichier en local, choisissez les options, puis copiez ou téléchargez."
+        },
+        {
+          "q": "Mon contenu est-il envoyé ?",
+          "a": "Non. Tout s’exécute dans votre navigateur."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Oui. La fonction principale ne nécessite aucun envoi ; tout reste sur l’appareil."
+        }
+      ],
+      "script": "/src/number-extract.ts",
+      "labels": {
+        "label:Paste text": "Coller le texte",
+        "btn:Clear": "Effacer",
+        "btn:Copy": "Copier",
+        "ph:Subtotal $10.00 tax $1.50 tip $2.00 · also €3.00": "Subtotal $10.00 tax $1.50 tip $2.00 · also €3.00",
+        "aria:Number and price extractor": "Extracteur de nombres et prix"
+      }
+    }
+  },
+  "uiCategories": {
+    "ai": "Collage IA",
+    "text": "Texte et listes",
+    "media": "Médias",
+    "util": "Utilitaires"
+  }
+}

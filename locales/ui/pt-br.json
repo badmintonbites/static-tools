@@ -1,0 +1,152 @@
+{
+  "clear": "Limpar",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar",
+  "clipboardDenied": "Área de transferência indisponível. Selecione o resultado e copie manualmente.",
+  "softPaste": "Colagem grande ({n} caracteres). O processamento pode ficar lento neste dispositivo.",
+  "aiTableCsv": {
+    "empty": "Cole texto de IA com uma tabela markdown ou CSV.",
+    "noTable": "Nenhuma tabela encontrada.",
+    "ofTables": "{used} de {total} tabelas",
+    "tableOne": "1 tabela",
+    "tableMany": "{n} tabelas",
+    "fromFence": "da fence",
+    "fromGfm": "do GFM"
+  },
+  "promptDiff": {
+    "empty": "Cole dois prompts ou respostas para comparar.",
+    "bothSides": "Cole os dois lados.",
+    "unchanged": "{n} inalterados"
+  },
+  "emailReply": {
+    "empty": "Cole um rascunho de e-mail para formatar.",
+    "chars": "{n} caracteres",
+    "subject": "assunto {n}",
+    "subjectOver": "assunto excede em {n}"
+  },
+  "paste": {
+    "aiOutputCleaner": {
+      "noneRemoved": "Nenhum caractere invisível removido.",
+      "removedOne": "1 caractere invisível removido.",
+      "removedMany": "{n} caracteres invisíveis removidos."
+    },
+    "citationStripper": {
+      "empty": "Cole texto de IA com marcadores de citação ou listas de fontes.",
+      "none": "Nenhuma citação encontrada."
+    },
+    "aiJsonFixer": {
+      "noJson": "Nenhum JSON encontrado.",
+      "empty": "Cole saída de chat de IA que contenha JSON."
+    },
+    "meetingActions": {
+      "none": "Nenhum action item encontrado.",
+      "empty": "Cole notas de reunião com action items."
+    },
+    "hiddenCharInspector": {
+      "none": "Nenhum caractere Unicode oculto ou especial encontrado.",
+      "empty": "Cole texto para procurar Unicode invisível."
+    },
+    "aiToDocs": {
+      "clipboardDenied": "Permissão da área de transferência negada ou indisponível. Selecione a prévia e copie manualmente."
+    }
+  },
+  "privacyNav": "Privacidade",
+  "relatedTitle": "Ferramentas relacionadas",
+  "socialPost": {
+    "empty": "Cole um rascunho social para formatar."
+  },
+  "tokenCost": {
+    "empty": "Cole um prompt ou completion para contar tokens.",
+    "loading": "Carregando tokenizer…"
+  },
+  "text": {
+    "pdf": {
+      "empty": "Cole texto de PDF com quebras no meio da frase.",
+      "none": "Nenhuma quebra no meio da frase unida."
+    },
+    "csv": {
+      "empty": "Cole CSV ou texto de planilha para sanitizar.",
+      "none": "Nenhum dado tabular para sanitizar.",
+      "readFailed": "Não foi possível ler o arquivo."
+    },
+    "columnList": {
+      "empty": "Cole uma coluna de valores.",
+      "none": "Nenhuma linha para converter."
+    },
+    "dedupe": {
+      "empty": "Cole linhas para deduplicar ou ordenar.",
+      "none": "Nenhuma linha para processar."
+    },
+    "lineWrap": {
+      "empty": "Cole linhas para envolver.",
+      "none": "Nenhuma linha para envolver."
+    },
+    "emailPhone": {
+      "empty": "Cole texto com e-mails ou telefones.",
+      "none": "Nenhum e-mail ou telefone encontrado."
+    },
+    "url": {
+      "empty": "Cole texto com URLs.",
+      "none": "Nenhuma URL encontrada."
+    },
+    "number": {
+      "empty": "Cole texto com números ou preços.",
+      "none": "Nenhum número encontrado."
+    }
+  },
+  "util": {
+    "timezone": {
+      "empty": "Adicione cidades para achar horas sobrepostas.",
+      "maxPeople": "Máximo de 8 pessoas.",
+      "clipboardDenied": "Permissão da área de transferência negada ou indisponível. Copie o convite manualmente.",
+      "copyInvite": "Copiar texto do convite"
+    },
+    "receipt": {
+      "empty": "Adicione pessoas e valores para dividir a conta.",
+      "maxPeople": "Máximo de 12 pessoas.",
+      "noParsable": "Nenhuma linha válida. Tente “12.50 Pizza”.",
+      "copySummary": "Copiar resumo"
+    }
+  },
+  "media": {
+    "imageConverter": {
+      "dropHint": "Solte HEIC / WebP / AVIF aqui, ou clique para escolher",
+      "cancelled": "Conversão cancelada.",
+      "converting": "Convertendo…",
+      "failed": "Falha na conversão.",
+      "decodeError": "Não foi possível decodificar a imagem. AVIF/WebP pode não ser suportado."
+    },
+    "sizeCompressor": {
+      "dropHint": "Solte JPEG / PNG / WebP / AVIF / HEIC aqui, ou clique",
+      "invalidTarget": "Informe um tamanho válido, ex.: 1.9 MB ou 500 KB.",
+      "cancelled": "Compressão cancelada.",
+      "compressing": "Comprimindo para menos de {size}…",
+      "failed": "Falha na compressão.",
+      "decodeError": "Não foi possível decodificar a imagem. AVIF/WebP pode não ser suportado."
+    },
+    "subtitle": {
+      "empty": "Nada para gerar com esta entrada e modo.",
+      "noTranscript": "Áudio/vídeo não são transcritos aqui. Cole uma transcrição ou abra .srt / .vtt / .txt.",
+      "readFailed": "Não foi possível ler o arquivo."
+    },
+    "grid": {
+      "ready": "Pronto para dividir.",
+      "cancelled": "Divisão cancelada.",
+      "splitting": "Dividindo…",
+      "tilesReady": "{n} mosaicos prontos",
+      "tileReadyOne": "1 mosaico pronto",
+      "failed": "Falha ao dividir.",
+      "canvasError": "Não foi possível criar o contexto do canvas.",
+      "readyLarge": "Pronto para dividir · imagem grande ({n} MP); prévia reduzida."
+    },
+    "safeZone": {
+      "readFailed": "Não foi possível ler o arquivo.",
+      "exportFailed": "Não foi possível exportar a prévia.",
+      "pngFailed": "Falha ao exportar PNG.",
+      "svgUnsupported": "SVG não é suportado (executável). Exporte antes para PNG/JPG/WebP.",
+      "unsupported": "Arquivo não suportado. Solte uma imagem (JPG/PNG/WebP/GIF) ou vídeo (MP4/WebM/MOV)."
+    }
+  },
+  "download": "Baixar"
+}

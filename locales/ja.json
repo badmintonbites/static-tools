@@ -1,0 +1,1206 @@
+{
+  "id": "ja",
+  "htmlLang": "ja",
+  "hreflang": "ja",
+  "pathPrefix": "ja",
+  "titleSuffix": "無料・プライベート | Tools",
+  "brand": "Tools",
+  "hub": {
+    "title": "無料のローカルブラウザツール – 無料・プライベート | Tools",
+    "description": "AIペースト、テキスト、メディア、ユーティリティ向けのローカライズされたオンデバイスツール。アップロードなし。",
+    "h1": "ローカライズ済みツール",
+    "intro": "以下のツールはすべてブラウザ内で動作します。言語はいつでも切り替え可能。英語版が既定のカタログです。",
+    "englishHub": "すべてのツール（英語）",
+    "cards": {
+      "ai-output-cleaner": {
+        "title": "ChatGPTテキストをクリーン",
+        "blurb": "不可視UnicodeやMarkdownの残骸をローカルで除去。"
+      },
+      "ai-to-docs-cleaner": {
+        "title": "ChatGPTをGoogleドキュメントへきれいに",
+        "blurb": "Markdownをクリーンなリッチテキストとして貼り付け。"
+      },
+      "hidden-char-inspector": {
+        "title": "隠し文字を検出",
+        "blurb": "ゼロ幅スペースなど不可視文字をハイライト。"
+      },
+      "token-cost-calculator": {
+        "title": "LLMトークン数とAPI料金",
+        "blurb": "ChatGPTトークンをローカル計測しClaude/Gemini料金を概算。"
+      },
+      "ai-json-fixer": {
+        "title": "ChatGPTからJSONを抽出",
+        "blurb": "フェンスJSONを取り出し、カンマ/引用符を修正して検証。"
+      },
+      "citation-stripper": {
+        "title": "AI引用・脚注を削除",
+        "blurb": "[1]マーカーやSourcesリストを除去。"
+      },
+      "social-post-packager": {
+        "title": "LinkedIn / X投稿を整形",
+        "blurb": "Markdown除去、ソフト改行結合、文字数カウント。"
+      },
+      "ai-table-csv": {
+        "title": "AI Markdown 表を CSV に変換",
+        "blurb": "ChatGPT の貼り付けから GFM パイプ表や csv/tsv フェンスを抽出し、クリーンなカンマ CSV に—ローカル、アップロードなし。"
+      },
+      "prompt-diff": {
+        "title": "2つのプロンプト差分 – 何が変わったか",
+        "blurb": "2つのプロンプトまたは AI 返信を行単位で比較—ローカル、アップロードなし。"
+      },
+      "meeting-actions": {
+        "title": "議事録からアクション抽出",
+        "blurb": "チェックリストやAction:/TODO:をパターン抽出（英語パターン）。"
+      },
+      "email-reply-packager": {
+        "title": "AI 下書きをメール返信用に整形",
+        "blurb": "Markdown 除去、ソフト改行の結合、引用返信の削除を AI メール下書きに—ローカル、アップロードなし。"
+      },
+      "pdf-line-break-fixer": {
+        "title": "PDFの改行を修正",
+        "blurb": "文中改行を結合し段落は維持。"
+      },
+      "csv-sanitizer": {
+        "title": "CSVをオンラインで整える",
+        "blurb": "区切り・スマート引用・重複・日付をローカル修正。"
+      },
+      "image-converter": {
+        "title": "WebP/HEICを一括JPG変換",
+        "blurb": "HEIC/WebP/AVIFをJPG/PNGへローカル変換。"
+      },
+      "size-compressor": {
+        "title": "画像を指定KBに圧縮",
+        "blurb": "バイト/KB/MB上限へ正確に圧縮。"
+      },
+      "subtitle-formatter": {
+        "title": "SRT字幕をクリーン",
+        "blurb": "SRT/VTTの整理・シフト・変換。"
+      },
+      "safe-zone-preview": {
+        "title": "TikTokセーフゾーン確認",
+        "blurb": "Reels/Shorts用オーバーレイをローカルメディアに。"
+      },
+      "grid-splitter": {
+        "title": "カルーセル分割",
+        "blurb": "1枚をスライドやグリッドZIPに分割。"
+      },
+      "timezone-overlap": {
+        "title": "タイムゾーン重複を検索",
+        "blurb": "都市間の勤務重複時間を算出。"
+      },
+      "receipt-splitter": {
+        "title": "税・チップ込みで割り勘",
+        "blurb": "比例分割とチャット要約。"
+      },
+      "column-list": {
+        "title": "列をカンマリストへ",
+        "blurb": "SQL/CC/フォーム用に引用付きリスト化。"
+      },
+      "dedupe-sort": {
+        "title": "重複行を削除して並べ替え",
+        "blurb": "結合・重複除去・ソート。"
+      },
+      "line-wrap": {
+        "title": "各行に接頭・接尾を追加",
+        "blurb": "引用符やHTMLタグでラップ。"
+      },
+      "email-phone-extract": {
+        "title": "テキストからメール抽出",
+        "blurb": "メールと電話番号を抽出。"
+      },
+      "url-extract": {
+        "title": "テキストからURL抽出",
+        "blurb": "URL収集、トラッキング除去、ドメイン一覧。"
+      },
+      "number-extract": {
+        "title": "テキストから数値抽出",
+        "blurb": "金額を抽出し通貨別に合計。"
+      }
+    }
+  },
+  "navLocalized": {
+    "ai-output-cleaner": {
+      "side": "AI出力クリーナー",
+      "mobile": "クリーナー"
+    },
+    "ai-to-docs-cleaner": {
+      "side": "AI→Docsクリーナー",
+      "mobile": "Docs"
+    },
+    "hidden-char-inspector": {
+      "side": "隠し文字検査",
+      "mobile": "隠し文字"
+    },
+    "token-cost-calculator": {
+      "side": "トークン料金",
+      "mobile": "トークン"
+    },
+    "ai-json-fixer": {
+      "side": "JSON Fixer",
+      "mobile": "JSON"
+    },
+    "citation-stripper": {
+      "side": "引用リムーバー",
+      "mobile": "引用"
+    },
+    "social-post-packager": {
+      "side": "投稿パッケージャ",
+      "mobile": "投稿"
+    },
+    "ai-table-csv": {
+      "side": "テーブルCSV",
+      "mobile": "表"
+    },
+    "prompt-diff": {
+      "side": "プロンプト差分",
+      "mobile": "差分"
+    },
+    "meeting-actions": {
+      "side": "アクション抽出",
+      "mobile": "アクション"
+    },
+    "email-reply-packager": {
+      "side": "メールパッケージャ",
+      "mobile": "返信"
+    },
+    "pdf-line-break-fixer": {
+      "side": "PDF改行修正",
+      "mobile": "PDF"
+    },
+    "csv-sanitizer": {
+      "side": "CSVサニタイザ",
+      "mobile": "CSV"
+    },
+    "image-converter": {
+      "side": "画像変換",
+      "mobile": "画像"
+    },
+    "size-compressor": {
+      "side": "サイズ圧縮",
+      "mobile": "サイズ"
+    },
+    "subtitle-formatter": {
+      "side": "字幕フォーマッタ",
+      "mobile": "字幕"
+    },
+    "safe-zone-preview": {
+      "side": "セーフゾーン",
+      "mobile": "セーフ"
+    },
+    "grid-splitter": {
+      "side": "グリッド分割",
+      "mobile": "グリッド"
+    },
+    "timezone-overlap": {
+      "side": "タイムゾーン重複",
+      "mobile": "ゾーン"
+    },
+    "receipt-splitter": {
+      "side": "領収書割り勘",
+      "mobile": "領収書"
+    },
+    "column-list": {
+      "side": "列リスト",
+      "mobile": "列"
+    },
+    "dedupe-sort": {
+      "side": "重複削除＆並べ替え",
+      "mobile": "重複"
+    },
+    "line-wrap": {
+      "side": "行ラップ",
+      "mobile": "ラップ"
+    },
+    "email-phone-extract": {
+      "side": "メール＆電話",
+      "mobile": "連絡先"
+    },
+    "url-extract": {
+      "side": "URL抽出",
+      "mobile": "URL"
+    },
+    "number-extract": {
+      "side": "数値抽出",
+      "mobile": "数値"
+    }
+  },
+  "tools": {
+    "ai-table-csv": {
+      "h1": "AI Markdown 表を CSV に変換",
+      "description": "ChatGPT の貼り付けから GFM パイプ表や csv/tsv フェンスを抽出し、クリーンなカンマ CSV に—ローカル、アップロードなし。",
+      "hero": "AI の返信から GFM パイプ表や <code>```csv</code> フェンスをカンマ CSV に—すべて端末内で処理。",
+      "inputLabel": "表を含む AI テキストを貼り付け",
+      "placeholder": "| 名前 | 年齢 |\n| --- | --- |\n| Ada | 36 |",
+      "modeGroup": "表の抽出モード",
+      "modeFirst": "最初の表",
+      "modeAll": "すべての表",
+      "trust": "すべてブラウザ内で動作します。貼り付けた文字はこの端末から出ません。AI による書き換えはなく、決定的な処理のみです。",
+      "howTitle": "使い方",
+      "howBody": "GitHub 風パイプ表または <code>csv</code>/<code>tsv</code> フェンスを含む返信を貼り付けます。最初の表（既定）は1つの CSV、すべての表は空行区切りの CSV ブロックになります。セルはトリムされ、<code>\\|</code> は復元、軽い <code>**</code>/<code>`</code> は除去されます。出力は常にカンマ CSV（サニタイザーと同じシリアライズ、重複除去や日付修正なし）。",
+      "howExtra": "引用符・日付・重複除去が必要なら結果を <a href=\"/csv-sanitizer/\">CSV Sanitizer</a> へ。",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "貼り付けは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "ChatGPT の Markdown 表を CSV にするには？",
+          "a": "返信を貼り付け、最初の表モードのまま CSV をコピーします。区切り行は自動で除かれます。"
+        },
+        {
+          "q": "貼り付け内のすべての表を出力できますか？",
+          "a": "はい。「すべての表」で空行区切りの CSV ブロックになります。"
+        },
+        {
+          "q": "貼り付けはアップロードされますか？",
+          "a": "いいえ。抽出はすべてブラウザ内で行われます。"
+        }
+      ],
+      "script": "/src/ai-table-csv.ts"
+    },
+    "prompt-diff": {
+      "h1": "2つのプロンプト差分 – 何が変わったか",
+      "description": "2つのプロンプトまたは AI 返信を行単位で比較—ローカル、アップロードなし。",
+      "hero": "2つのプロンプトまたは AI 返信を貼り付け、追加・削除・変更なしを行単位のユニファイド diff で表示します。",
+      "beforeLabel": "変更前",
+      "afterLabel": "変更後",
+      "beforePlaceholder": "以前のプロンプトまたは返信",
+      "afterPlaceholder": "新しいプロンプトまたは返信",
+      "trust": "すべてブラウザ内で動作します。貼り付けた文字はこの端末から出ません。AI による書き換えはなく、決定的な処理のみです。",
+      "howTitle": "使い方",
+      "howBody": "変更前に以前の文、変更後に新しい文を貼り付けます。行単位 LCS diff を <code> </code> / <code>+</code> / <code>-</code> で表示します。末尾空白は既定で無視。単語単位や意味の diff ではありません。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "両側とも端末内に留まります。",
+      "faqs": [
+        {
+          "q": "2つの ChatGPT プロンプトを比べるには？",
+          "a": "左に以前、右に新しいプロンプトを貼り付けます。ユニファイド diff がライブ更新されます。"
+        },
+        {
+          "q": "単語単位や意味の diff ですか？",
+          "a": "いいえ。行単位のみです。末尾スペースは既定で無視されます。"
+        },
+        {
+          "q": "テキストはアップロードされますか？",
+          "a": "いいえ。差分はすべてブラウザ内で計算されます。"
+        }
+      ],
+      "script": "/src/prompt-diff.ts"
+    },
+    "email-reply-packager": {
+      "h1": "AI 下書きをメール返信用に整形",
+      "description": "Markdown 除去、ソフト改行の結合、引用返信の削除を AI メール下書きに—ローカル、アップロードなし。",
+      "hero": "Markdown を除き、ソフト改行を結合し、必要なら引用履歴も削除—Gmail に貼れる形へ。",
+      "subjectLabel": "件名（任意）",
+      "subjectPlaceholder": "件名",
+      "inputLabel": "メール下書きを貼り付け",
+      "placeholder": "**ありがとう**、更新ありがとうございます。\n来週お話しできれば幸いです。",
+      "presetGroup": "メールプリセット",
+      "presetBody": "本文",
+      "presetReply": "返信",
+      "keepUrls": "ラベルではなくリンク URL を残す",
+      "trust": "すべてブラウザ内で動作します。貼り付けた文字はこの端末から出ません。AI による書き換えはなく、決定的な処理のみです。",
+      "howTitle": "使い方",
+      "howBody": "AI のメール下書きを貼り付けます。本文モードは軽い Markdown 除去とソフト改行結合。返信モードはさらに <code>&gt;</code> 引用と「On … wrote:」系ヘッダー（英・独・日・西・葡・仏）を削除します。件名は任意で、78 文字超は警告のみ。本文にハード上限はありません。",
+      "howExtra": "SNS の文字数制限は <a href=\"/social-post-packager/\">Post Packager</a>。より強い Markdown / 不可視文字は <a href=\"/ai-output-cleaner/\">AI Output Cleaner</a>。",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "下書きは端末内に留まります。",
+      "faqs": [
+        {
+          "q": "ChatGPT のメール下書きを整えるには？",
+          "a": "下書きを貼り付け、本文モードのままコピーします。ソフト改行は結合され、強調 Markdown は除去されます。"
+        },
+        {
+          "q": "返信モードは何を削除しますか？",
+          "a": "先頭の > 引用と、On … wrote: / Am … schrieb …: など JA/ES/PT/FR を含む一般的な返信ヘッダーです。"
+        },
+        {
+          "q": "下書きはアップロードされますか？",
+          "a": "いいえ。整形はすべてブラウザ内です。"
+        }
+      ],
+      "script": "/src/email-reply-packager.ts"
+    },
+    "ai-output-cleaner": {
+      "h1": "ChatGPTテキストをクリーン",
+      "description": "不可視UnicodeやMarkdownの残骸をローカルで除去。",
+      "hero": "不可視UnicodeやMarkdownの残骸をローカルで除去。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "不可視UnicodeやMarkdownの残骸をローカルで除去。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "ChatGPTテキストをクリーンの使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/ai-output-cleaner.ts",
+      "labels": {
+        "label:Paste messy AI text": "乱れたAIテキストを貼り付け",
+        "span:Plain text": "プレーンテキスト",
+        "span:HTML": "HTML",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "btn:Clean": "クリーン",
+        "ph:Paste ChatGPT or Claude output here…": "ChatGPTやClaudeの出力をここに貼り付け…",
+        "aria:Cleaner": "クリーナー",
+        "aria:Output mode": "出力モード"
+      }
+    },
+    "ai-to-docs-cleaner": {
+      "h1": "ChatGPTをGoogleドキュメントへきれいに",
+      "description": "Markdownをクリーンなリッチテキストとして貼り付け。",
+      "hero": "Markdownをクリーンなリッチテキストとして貼り付け。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "Markdownをクリーンなリッチテキストとして貼り付け。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "ChatGPTをGoogleドキュメントへきれいにの使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/ai-to-docs-cleaner.ts",
+      "labels": {
+        "label:Paste Markdown or AI text": "MarkdownまたはAIテキストを貼り付け",
+        "btn:Clear": "クリア",
+        "btn:Copy Clean HTML": "きれいなHTMLをコピー",
+        "btn:Copy for Docs / Word": "Docs / Word用にコピー",
+        "ph:Paste ChatGPT, Claude, or Gemini Markdown here…": "ChatGPT / Claude / GeminiのMarkdownをここに貼り付け…",
+        "aria:AI to Docs rich-text cleaner": "AI→Docsリッチテキストクリーナー",
+        "aria:Cleanup options": "クリーンアップオプション"
+      }
+    },
+    "hidden-char-inspector": {
+      "h1": "隠し文字を検出",
+      "description": "ゼロ幅スペースなど不可視文字をハイライト。",
+      "hero": "ゼロ幅スペースなど不可視文字をハイライト。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "ゼロ幅スペースなど不可視文字をハイライト。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "隠し文字を検出の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/hidden-char-inspector.ts",
+      "labels": {
+        "label:Paste text to inspect": "検査するテキストを貼り付け",
+        "btn:Clear": "クリア",
+        "btn:Copy Report": "レポートをコピー",
+        "btn:Strip &amp; Copy": "除去してコピー",
+        "ph:Paste ChatGPT output, essay text, or any clipboard paste…": "ChatGPTの出力やクリップボードのテキストを貼り付け…",
+        "aria:Hidden character inspector": "隠し文字インスペクター"
+      }
+    },
+    "token-cost-calculator": {
+      "h1": "LLMトークン数とAPI料金",
+      "description": "ChatGPTトークンをローカル計測しClaude/Gemini料金を概算。",
+      "hero": "ChatGPTトークンをローカル計測しClaude/Gemini料金を概算。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "ChatGPTトークンをローカル計測しClaude/Gemini料金を概算。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "LLMトークン数とAPI料金の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/token-cost-calculator.ts",
+      "labels": {
+        "label:Paste prompt or completion text": "プロンプトまたは完了テキストを貼り付け",
+        "label:Expected completion tokens": "想定完了トークン数",
+        "btn:25%": "25%",
+        "btn:50%": "50%",
+        "btn:100%": "100%",
+        "btn:Clear": "クリア",
+        "btn:Copy Summary": "要約をコピー",
+        "ph:Paste a system prompt, user message, or draft completion…": "システムプロンプト、ユーザーメッセージ、下書きを貼り付け…",
+        "aria:Token and API cost calculator": "トークン／APIコスト計算機",
+        "aria:Set completion from input tokens": "入力トークンから完了数を設定"
+      }
+    },
+    "ai-json-fixer": {
+      "h1": "ChatGPTからJSONを抽出",
+      "description": "フェンスJSONを取り出し、カンマ/引用符を修正して検証。",
+      "hero": "フェンスJSONを取り出し、カンマ/引用符を修正して検証。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "フェンスJSONを取り出し、カンマ/引用符を修正して検証。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "ChatGPTからJSONを抽出の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/ai-json-fixer.ts",
+      "labels": {
+        "label:Paste AI chat output": "AI chat outputを貼り付け",
+        "span:First JSON": "最初 JSON",
+        "span:All fences": "すべてのフェンス",
+        "span:Whole paste": "全体を貼り付け",
+        "span:Pretty-print": "整形表示",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:Sure! Here is the data:&#10;```json&#10;{&#10;  “name”: “Ada”,&#10;}&#10;```": "Sure! Here is the data:&#10;```json&#10;{&#10;  “name”: “Ada”,&#10;}&#10;```",
+        "aria:AI JSON extractor and fixer": "AI JSON抽出・修正",
+        "aria:JSON extract mode": "JSON抽出モード"
+      }
+    },
+    "citation-stripper": {
+      "h1": "AI引用・脚注を削除",
+      "description": "[1]マーカーやSourcesリストを除去。",
+      "hero": "[1]マーカーやSourcesリストを除去。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "[1]マーカーやSourcesリストを除去。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "AI引用・脚注を削除の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/citation-stripper.ts",
+      "labels": {
+        "label:Paste AI text": "AIテキストを貼り付け",
+        "span:Markers + sources": "マーカー＋出典",
+        "span:Markers only": "マーカーのみ",
+        "span:Sources only": "出典のみ",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:The sky is blue[1] and wide[2].&#10;&#10;Sources:&#10;1. https://example.com/a&#10;2. https://example.com/b": "The sky is blue[1] and wide[2].&#10;&#10;ソース:&#10;1. https://example.com/a&#10;2. https://example.com/b",
+        "aria:Citation and footnote stripper": "引用・脚注リムーバー",
+        "aria:Citation strip mode": "引用除去モード"
+      }
+    },
+    "social-post-packager": {
+      "h1": "LinkedIn / X投稿を整形",
+      "description": "Markdown除去、ソフト改行結合、文字数カウント。",
+      "hero": "Markdown除去、ソフト改行結合、文字数カウント。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "Markdown除去、ソフト改行結合、文字数カウント。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "LinkedIn / X投稿を整形の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/social-post-packager.ts",
+      "labels": {
+        "label:Paste draft post": "draft postを貼り付け",
+        "span:LinkedIn (3000)": "LinkedIn (3000)",
+        "span:X (280)": "X (280)",
+        "span:Keep link URLs instead of labels": "ラベルの代わりにURLを保持",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:**Big idea**&#10;wrapped across&#10;soft breaks&#10;&#10;Second paragraph with a [link](https://example.com).": "**Big idea**&#10;wrapped across&#10;soft breaks&#10;&#10;Second paragraph with a [link](https://example.com).",
+        "aria:Social post packager": "ソーシャル投稿パッケージャ",
+        "aria:Platform preset": "プラットフォームプリセット"
+      }
+    },
+    "meeting-actions": {
+      "h1": "議事録からアクション抽出",
+      "description": "チェックリストやAction:/TODO:をパターン抽出（英語パターン）。",
+      "hero": "チェックリストやAction:/TODO:をパターン抽出（英語パターン）。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "チェックリストやAction:/TODO:をパターン抽出（英語パターン）。 マッチパターン（Action:, TODO:, Next steps）は英語のままです。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "議事録からアクション抽出の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "LLMで要約しますか？",
+          "a": "いいえ。Action:/TODO:/Next steps などの英語パターンのみです。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        }
+      ],
+      "script": "/src/meeting-actions.ts",
+      "labels": {
+        "label:Paste meeting notes": "会議メモを貼り付け",
+        "span:Bullets": "箇条書き",
+        "span:Checklist": "チェックリスト",
+        "span:TSV": "TSV",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:## Next steps&#10;- [ ] Follow up with Ada&#10;Action: Send deck": "## Next steps&#10;- [ ] Follow up with Ada&#10;Action: Send deck",
+        "aria:Extract Action Items from Meeting Notes": "会議メモからアクションを抽出",
+        "aria:Output mode": "出力モード"
+      }
+    },
+    "pdf-line-break-fixer": {
+      "h1": "PDFの改行を修正",
+      "description": "文中改行を結合し段落は維持。",
+      "hero": "文中改行を結合し段落は維持。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "文中改行を結合し段落は維持。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "PDFの改行を修正の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/pdf-line-break-fixer.ts",
+      "labels": {
+        "label:Paste PDF text": "PDF textを貼り付け",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "btn:Fix": "修正",
+        "ph:Paste broken PDF text here…": "broken PDF text here…を貼り付け",
+        "aria:PDF line-break fixer": "PDF改行フィクサー"
+      }
+    },
+    "csv-sanitizer": {
+      "h1": "CSVをオンラインで整える",
+      "description": "区切り・スマート引用・重複・日付をローカル修正。",
+      "hero": "区切り・スマート引用・重複・日付をローカル修正。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "区切り・スマート引用・重複・日付をローカル修正。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "CSVをオンラインで整えるの使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/csv-sanitizer.ts",
+      "labels": {
+        "label:Paste CSV text": "CSV textを貼り付け",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "btn:Download": "ダウンロード",
+        "btn:Sanitize": "サニタイズ",
+        "ph:Paste CSV or TSV here…": "CSV or TSV here…を貼り付け",
+        "aria:CSV sanitizer": "CSVサニタイザ"
+      }
+    },
+    "image-converter": {
+      "h1": "WebP/HEICを一括JPG変換",
+      "description": "HEIC/WebP/AVIFをJPG/PNGへローカル変換。",
+      "hero": "HEIC/WebP/AVIFをJPG/PNGへローカル変換。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "HEIC/WebP/AVIFをJPG/PNGへローカル変換。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "WebP/HEICを一括JPG変換の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/image-converter.ts",
+      "labels": {
+        "label:Add images": "画像を追加",
+        "span:JPG": "JPG",
+        "span:PNG": "PNG",
+        "btn:Clear": "クリア",
+        "btn:Download": "ダウンロード",
+        "btn:Convert": "変換",
+        "aria:Image converter": "画像コンバーター",
+        "aria:Drop HEIC, WebP, or AVIF files here": "HEIC / WebP / AVIFをここにドロップ",
+        "aria:Output format": "出力 format"
+      }
+    },
+    "size-compressor": {
+      "h1": "画像を指定KBに圧縮",
+      "description": "バイト/KB/MB上限へ正確に圧縮。",
+      "hero": "バイト/KB/MB上限へ正確に圧縮。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "バイト/KB/MB上限へ正確に圧縮。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "画像を指定KBに圧縮の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/size-compressor.ts",
+      "labels": {
+        "label:Compress to under": "以下に圧縮",
+        "label:Add images": "画像を追加",
+        "btn:Clear": "クリア",
+        "btn:Download": "ダウンロード",
+        "btn:Compress": "圧縮",
+        "ph:1.9 MB": "1.9 MB",
+        "aria:Size compressor": "サイズ圧縮",
+        "aria:Drop images here": "画像をここにドロップ"
+      }
+    },
+    "subtitle-formatter": {
+      "h1": "SRT字幕をクリーン",
+      "description": "SRT/VTTの整理・シフト・変換。",
+      "hero": "SRT/VTTの整理・シフト・変換。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "SRT/VTTの整理・シフト・変換。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "SRT字幕をクリーンの使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/subtitle-formatter.ts",
+      "labels": {
+        "label:Paste subtitles or transcript": "subtitles or transcriptを貼り付け",
+        "label:Offset": "オフセット",
+        "label:Reading speed": "読み上げ速度",
+        "span:Strip": "除去",
+        "span:Shift": "シフト",
+        "span:Convert": "変換",
+        "span:Time transcript": "書き起こしを時間付け",
+        "span:SRT": "SRT",
+        "span:VTT": "VTT",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "btn:Download": "ダウンロード",
+        "btn:Apply": "適用",
+        "ph:Paste SRT, VTT, or plain transcript here…": "SRT, VTT, or plain transcript here…を貼り付け",
+        "ph:+1.5s": "+1.5s",
+        "aria:Subtitle formatter": "字幕フォーマッタ",
+        "aria:Mode": "モード"
+      }
+    },
+    "safe-zone-preview": {
+      "h1": "TikTokセーフゾーン確認",
+      "description": "Reels/Shorts用オーバーレイをローカルメディアに。",
+      "hero": "Reels/Shorts用オーバーレイをローカルメディアに。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "Reels/Shorts用オーバーレイをローカルメディアに。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "TikTokセーフゾーン確認の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/safe-zone-preview.ts",
+      "labels": {
+        "label:Add image or video": "画像または動画を追加",
+        "span:TikTok": "TikTok",
+        "span:Reels": "Reels",
+        "span:Shorts": "Shorts",
+        "btn:Clear": "クリア",
+        "btn:Download preview PNG": "ダウンロード preview PNG",
+        "aria:Safe-zone preview": "セーフゾーンプレビュー",
+        "aria:Drop image or video here": "画像または動画をここにドロップ",
+        "aria:Platform": "プラットフォーム"
+      }
+    },
+    "grid-splitter": {
+      "h1": "カルーセル分割",
+      "description": "1枚をスライドやグリッドZIPに分割。",
+      "hero": "1枚をスライドやグリッドZIPに分割。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "1枚をスライドやグリッドZIPに分割。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "カルーセル分割の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/grid-splitter.ts",
+      "labels": {
+        "label:Add image": "画像を追加",
+        "label:Slides": "スライド",
+        "label:Rows": "行",
+        "label:Columns": "列",
+        "span:Carousel": "Carousel",
+        "span:Grid": "Grid",
+        "span:Original": "Original",
+        "span:1:1": "1:1",
+        "span:4:5": "4:5",
+        "span:JPG": "JPG",
+        "span:PNG": "PNG",
+        "btn:Clear": "クリア",
+        "btn:Download": "ダウンロード",
+        "btn:Split": "分割",
+        "aria:Grid splitter": "Grid splitter",
+        "aria:Drop image here": "画像をここにドロップ",
+        "aria:Split mode": "Splitモード",
+        "aria:Tile aspect": "タイル比率",
+        "aria:Output format": "出力 format"
+      }
+    },
+    "timezone-overlap": {
+      "h1": "タイムゾーン重複を検索",
+      "description": "都市間の勤務重複時間を算出。",
+      "hero": "都市間の勤務重複時間を算出。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "都市間の勤務重複時間を算出。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "タイムゾーン重複を検索の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/timezone-overlap.ts",
+      "labels": {
+        "label:Meeting date": "会議日",
+        "label:Meeting start (UTC scrub)": "会議開始（UTCスクラブ）",
+        "span:Work hours": "勤務時間",
+        "span:Awake hours": "起床時間帯",
+        "span:15m": "15m",
+        "span:30m": "30m",
+        "span:60m": "60m",
+        "btn:Clear": "クリア",
+        "btn:Add person": "人を追加",
+        "btn:Copy invite text": "招待文をコピー",
+        "aria:Time-zone overlap": "タイムゾーン重複",
+        "aria:Overlap mode": "Overlapモード",
+        "aria:Duration": "時間"
+      }
+    },
+    "receipt-splitter": {
+      "h1": "税・チップ込みで割り勘",
+      "description": "比例分割とチャット要約。",
+      "hero": "比例分割とチャット要約。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "比例分割とチャット要約。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "税・チップ込みで割り勘の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/receipt-splitter.ts",
+      "labels": {
+        "label:Paste lines (optional)": "lines (optional)を貼り付け",
+        "span:%": "%",
+        "span:$": "$",
+        "btn:Add person": "人を追加",
+        "btn:Add item": "項目を追加",
+        "btn:Import pasted lines": "貼り付け行を取り込む",
+        "btn:Clear": "クリア",
+        "btn:Copy summary": "要約をコピー",
+        "btn:Split": "分割",
+        "ph:12.50 Pizza&#10;Salad 9.00": "12.50 ピザ&#10;サラダ 9.00",
+        "aria:Receipt splitter": "Receipt splitter",
+        "aria:Tax mode": "Taxモード",
+        "aria:Tip mode": "Tipモード"
+      }
+    },
+    "column-list": {
+      "h1": "列をカンマリストへ",
+      "description": "SQL/CC/フォーム用に引用付きリスト化。",
+      "hero": "SQL/CC/フォーム用に引用付きリスト化。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "SQL/CC/フォーム用に引用付きリスト化。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "列をカンマリストへの使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/column-list.ts",
+      "labels": {
+        "label:Paste column": "columnを貼り付け",
+        "span:Single quotes": "単一引用符",
+        "span:Double quotes": "二重引用符",
+        "span:No quotes": "引用符なし",
+        "span:Comma": "カンマ",
+        "span:Semicolon": "セミコロン",
+        "span:Newlines": "改行",
+        "span:Spaces": "スペース",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:id1&#10;id2&#10;id3": "id1&#10;id2&#10;id3",
+        "aria:Column list converter": "列リスト変換",
+        "aria:Quote style": "引用符スタイル",
+        "aria:Delimiter": "区切り"
+      }
+    },
+    "dedupe-sort": {
+      "h1": "重複行を削除して並べ替え",
+      "description": "結合・重複除去・ソート。",
+      "hero": "結合・重複除去・ソート。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "結合・重複除去・ソート。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "重複行を削除して並べ替えの使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/dedupe-sort.ts",
+      "labels": {
+        "label:List A": "リストA",
+        "label:List B (optional)": "リストB（任意）",
+        "span:Keep order": "順序を維持",
+        "span:A→Z": "A→Z",
+        "span:Z→A": "Z→A",
+        "span:Short→long": "短→長",
+        "span:Long→short": "長→短",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:Paste first list…": "first list…を貼り付け",
+        "ph:Paste second list to merge…": "second list to merge…を貼り付け",
+        "aria:Dedupe and sort": "重複削除と並べ替え",
+        "aria:Sort": "並べ替え"
+      }
+    },
+    "line-wrap": {
+      "h1": "各行に接頭・接尾を追加",
+      "description": "引用符やHTMLタグでラップ。",
+      "hero": "引用符やHTMLタグでラップ。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "引用符やHTMLタグでラップ。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "各行に接頭・接尾を追加の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/line-wrap.ts",
+      "labels": {
+        "label:Paste lines": "linesを貼り付け",
+        "label:Prefix": "接頭辞",
+        "label:Suffix": "接尾辞",
+        "btn:\"quotes\"": "\"引用符\"",
+        "btn:'quotes'": "'引用符'",
+        "btn:&lt;li&gt;…&lt;/li&gt;": "&lt;li&gt;…&lt;/li&gt;",
+        "btn:/path": "/パス",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:Home&#10;About&#10;Contact": "ホーム&#10;概要&#10;連絡先",
+        "ph:e.g. &lt;/li&gt;": "例: &lt;/li&gt;",
+        "aria:Line wrap": "Line wrap"
+      }
+    },
+    "email-phone-extract": {
+      "h1": "テキストからメール抽出",
+      "description": "メールと電話番号を抽出。",
+      "hero": "メールと電話番号を抽出。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "メールと電話番号を抽出。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "テキストからメール抽出の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/email-phone-extract.ts",
+      "labels": {
+        "label:Paste text": "テキストを貼り付け",
+        "span:Emails": "メール",
+        "span:Phones": "電話",
+        "span:Both": "両方",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:Hi Ada &lt;mailto:ada@example.com&gt; — call (415) 555-0100": "Hi Ada &lt;mailto:ada@example.com&gt; — call (415) 555-0100",
+        "aria:Email and phone extractor": "メール＆電話抽出",
+        "aria:Extract mode": "Extractモード"
+      }
+    },
+    "url-extract": {
+      "h1": "テキストからURL抽出",
+      "description": "URL収集、トラッキング除去、ドメイン一覧。",
+      "hero": "URL収集、トラッキング除去、ドメイン一覧。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "URL収集、トラッキング除去、ドメイン一覧。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "テキストからURL抽出の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/url-extract.ts",
+      "labels": {
+        "label:Paste text": "テキストを貼り付け",
+        "span:Full URLs": "完全なURL",
+        "span:Strip tracking": "トラッキング除去",
+        "span:Domains only": "Domains のみ",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:See https://shop.example.com/path?utm_source=x and www.other.com/page": "See https://shop.example.com/path?utm_source=x and www.other.com/page",
+        "aria:URL and domain extractor": "URL／ドメイン抽出",
+        "aria:URL output mode": "URL outputモード"
+      }
+    },
+    "number-extract": {
+      "h1": "テキストから数値抽出",
+      "description": "金額を抽出し通貨別に合計。",
+      "hero": "金額を抽出し通貨別に合計。",
+      "trust": "すべてブラウザ内で動作します。入力内容はこの端末から出ません。",
+      "howTitle": "使い方",
+      "howBody": "金額を抽出し通貨別に合計。",
+      "howExtra": "",
+      "privacyTitle": "プライバシー",
+      "privacyBody": "データは端末内に留まり、アップロードされません。",
+      "faqs": [
+        {
+          "q": "テキストから数値抽出の使い方は？",
+          "a": "ローカルで貼り付けまたは開き、オプションを選んで結果をコピー／ダウンロードします。"
+        },
+        {
+          "q": "アップロードされますか？",
+          "a": "いいえ。処理はすべてブラウザ内です。"
+        },
+        {
+          "q": "データはプライベートですか？",
+          "a": "はい。コア機能にアップロードは不要で、端末内で完結します。"
+        }
+      ],
+      "script": "/src/number-extract.ts",
+      "labels": {
+        "label:Paste text": "テキストを貼り付け",
+        "btn:Clear": "クリア",
+        "btn:Copy": "コピー",
+        "ph:Subtotal $10.00 tax $1.50 tip $2.00 · also €3.00": "Subtotal $10.00 tax $1.50 tip $2.00 · also €3.00",
+        "aria:Number and price extractor": "数値／価格抽出"
+      }
+    }
+  },
+  "uiCategories": {
+    "ai": "AIペースト",
+    "text": "テキスト＆リスト",
+    "media": "メディア",
+    "util": "ユーティリティ"
+  }
+}

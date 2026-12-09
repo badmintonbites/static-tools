@@ -1,0 +1,1206 @@
+{
+  "id": "en",
+  "htmlLang": "en",
+  "hreflang": "en",
+  "pathPrefix": "",
+  "titleSuffix": "Free & Private | Tools",
+  "brand": "Tools",
+  "hub": {
+    "title": "Free local browser tools – Free & Private | Tools",
+    "description": "Localized private on-device tools for AI paste, text lists, media helpers, and utilities—no upload.",
+    "h1": "Localized tools",
+    "intro": "Every tool below runs in your browser. Switch language anytime; English pages remain the default catalog.",
+    "englishHub": "All tools (English)",
+    "cards": {
+      "ai-output-cleaner": {
+        "title": "Clean ChatGPT Text",
+        "blurb": "Clean ChatGPT Text"
+      },
+      "ai-to-docs-cleaner": {
+        "title": "Copy ChatGPT to Google Docs Cleanly",
+        "blurb": "Copy ChatGPT to Google Docs Cleanly"
+      },
+      "hidden-char-inspector": {
+        "title": "Find Hidden Characters in Text",
+        "blurb": "Find Hidden Characters in Text"
+      },
+      "token-cost-calculator": {
+        "title": "Count LLM Tokens & Estimate API Cost",
+        "blurb": "Count LLM Tokens & Estimate API Cost"
+      },
+      "ai-json-fixer": {
+        "title": "Extract JSON from ChatGPT",
+        "blurb": "Extract JSON from ChatGPT"
+      },
+      "citation-stripper": {
+        "title": "Strip AI Citations & Footnotes",
+        "blurb": "Strip AI Citations & Footnotes"
+      },
+      "social-post-packager": {
+        "title": "Format LinkedIn & X Posts",
+        "blurb": "Format LinkedIn & X Posts"
+      },
+      "ai-table-csv": {
+        "title": "Convert AI Markdown Tables to CSV",
+        "blurb": "Extract GFM pipe tables and csv/tsv fences from ChatGPT paste into clean comma CSV—locally, no upload."
+      },
+      "prompt-diff": {
+        "title": "Diff Two Prompts – What Changed",
+        "blurb": "Compare two prompts or AI replies line by line and see what changed—locally, no upload."
+      },
+      "meeting-actions": {
+        "title": "Extract Action Items from Meeting Notes",
+        "blurb": "Pull checklist lines, Action:/TODO: prefixes, and Next steps bullets from AI meeting notes—locally, pattern-based only."
+      },
+      "email-reply-packager": {
+        "title": "Format AI Drafts for Email Replies",
+        "blurb": "Strip markdown, join soft breaks, and optionally drop quoted reply history from AI email drafts—locally, no upload."
+      },
+      "pdf-line-break-fixer": {
+        "title": "Remove Line Breaks from PDF Text",
+        "blurb": "Remove Line Breaks from PDF Text"
+      },
+      "csv-sanitizer": {
+        "title": "Clean CSV File Online",
+        "blurb": "Clean CSV File Online"
+      },
+      "image-converter": {
+        "title": "Bulk Convert WebP to JPG",
+        "blurb": "Bulk Convert WebP to JPG"
+      },
+      "size-compressor": {
+        "title": "Compress Image to Exact KB",
+        "blurb": "Compress Image to Exact KB"
+      },
+      "subtitle-formatter": {
+        "title": "Clean SRT Subtitle File",
+        "blurb": "Clean SRT Subtitle File"
+      },
+      "safe-zone-preview": {
+        "title": "TikTok Safe Zone Checker",
+        "blurb": "TikTok Safe Zone Checker"
+      },
+      "grid-splitter": {
+        "title": "Instagram Carousel Splitter Online",
+        "blurb": "Instagram Carousel Splitter Online"
+      },
+      "timezone-overlap": {
+        "title": "Meeting Time Zone Overlap Finder",
+        "blurb": "Meeting Time Zone Overlap Finder"
+      },
+      "receipt-splitter": {
+        "title": "Split Restaurant Receipt with Tax and Tip",
+        "blurb": "Split Restaurant Receipt with Tax and Tip"
+      },
+      "column-list": {
+        "title": "Column to Comma-Separated List",
+        "blurb": "Column to Comma-Separated List"
+      },
+      "dedupe-sort": {
+        "title": "Remove Duplicate Lines Online",
+        "blurb": "Remove Duplicate Lines Online"
+      },
+      "line-wrap": {
+        "title": "Add Prefix and Suffix to Each Line",
+        "blurb": "Add Prefix and Suffix to Each Line"
+      },
+      "email-phone-extract": {
+        "title": "Extract Email Addresses from Text",
+        "blurb": "Extract Email Addresses from Text"
+      },
+      "url-extract": {
+        "title": "Extract URLs from Text",
+        "blurb": "Extract URLs from Text"
+      },
+      "number-extract": {
+        "title": "Extract Numbers from Text",
+        "blurb": "Extract Numbers from Text"
+      }
+    }
+  },
+  "navLocalized": {
+    "ai-output-cleaner": {
+      "side": "AI Output Cleaner",
+      "mobile": "AI Cleaner"
+    },
+    "ai-to-docs-cleaner": {
+      "side": "AI-to-Docs Cleaner",
+      "mobile": "Docs Paste"
+    },
+    "hidden-char-inspector": {
+      "side": "Hidden Char Inspector",
+      "mobile": "Hidden"
+    },
+    "token-cost-calculator": {
+      "side": "Token Cost Calculator",
+      "mobile": "Tokens"
+    },
+    "ai-json-fixer": {
+      "side": "JSON Fixer",
+      "mobile": "JSON"
+    },
+    "citation-stripper": {
+      "side": "Citation Stripper",
+      "mobile": "Citations"
+    },
+    "social-post-packager": {
+      "side": "Post Packager",
+      "mobile": "Posts"
+    },
+    "ai-table-csv": {
+      "side": "Table CSV",
+      "mobile": "Tables"
+    },
+    "prompt-diff": {
+      "side": "Prompt Diff",
+      "mobile": "Diff"
+    },
+    "meeting-actions": {
+      "side": "Action Items",
+      "mobile": "Actions"
+    },
+    "email-reply-packager": {
+      "side": "Email Packager",
+      "mobile": "Reply"
+    },
+    "pdf-line-break-fixer": {
+      "side": "PDF Line-Break Fixer",
+      "mobile": "PDF Breaks"
+    },
+    "csv-sanitizer": {
+      "side": "CSV Sanitizer",
+      "mobile": "CSV"
+    },
+    "image-converter": {
+      "side": "Image Converter",
+      "mobile": "Images"
+    },
+    "size-compressor": {
+      "side": "Size Compressor",
+      "mobile": "Size"
+    },
+    "subtitle-formatter": {
+      "side": "Subtitle Formatter",
+      "mobile": "Subs"
+    },
+    "safe-zone-preview": {
+      "side": "Safe-Zone Preview",
+      "mobile": "Safe Zone"
+    },
+    "grid-splitter": {
+      "side": "Grid Splitter",
+      "mobile": "Grid"
+    },
+    "timezone-overlap": {
+      "side": "Time-Zone Overlap",
+      "mobile": "Zones"
+    },
+    "receipt-splitter": {
+      "side": "Receipt Splitter",
+      "mobile": "Bill"
+    },
+    "column-list": {
+      "side": "Column List",
+      "mobile": "Cols"
+    },
+    "dedupe-sort": {
+      "side": "Dedupe & Sort",
+      "mobile": "Dedupe"
+    },
+    "line-wrap": {
+      "side": "Line Wrap",
+      "mobile": "Wrap"
+    },
+    "email-phone-extract": {
+      "side": "Email & Phone Extract",
+      "mobile": "Emails"
+    },
+    "url-extract": {
+      "side": "URL Extract",
+      "mobile": "URLs"
+    },
+    "number-extract": {
+      "side": "Number Extract",
+      "mobile": "Numbers"
+    }
+  },
+  "tools": {
+    "ai-table-csv": {
+      "h1": "Convert AI Markdown Tables to CSV",
+      "description": "Extract GFM pipe tables and csv/tsv fences from ChatGPT paste into clean comma CSV—locally, no upload.",
+      "hero": "Pull GFM pipe tables or <code>```csv</code> fences out of AI replies into comma CSV—entirely on your device.",
+      "inputLabel": "Paste AI text with tables",
+      "placeholder": "| Name | Age |\n| --- | --- |\n| Ada | 36 |",
+      "modeGroup": "Table extract mode",
+      "modeFirst": "First table",
+      "modeAll": "All tables",
+      "trust": "Runs entirely in your browser. Pasted text never leaves this device. No AI rewrite—only deterministic processing.",
+      "howTitle": "How it works",
+      "howBody": "Paste a ChatGPT or Claude reply that includes GitHub-flavored pipe tables or fenced <code>csv</code>/<code>tsv</code> blocks. First table (default) exports one CSV; All tables joins each table as a blank-line-separated CSV block. Cells are trimmed, <code>\\|</code> unescaped, and light <code>**</code>/<code>`</code> markers removed. Output is always comma CSV via the same serializer as CSV Sanitizer—without running dedupe or date fixes.",
+      "howExtra": "Need quotes, dates, or dedupe? Open <a href=\"/csv-sanitizer/\">CSV Sanitizer</a> on the result.",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Paste stays on your device. Nothing is uploaded.",
+      "faqs": [
+        {
+          "q": "How do I convert a ChatGPT markdown table to CSV?",
+          "a": "Paste the reply, keep First table mode, and copy the CSV. Separator rows are dropped automatically."
+        },
+        {
+          "q": "Can I export every table in the paste?",
+          "a": "Yes. Choose All tables to get blank-line-separated CSV blocks."
+        },
+        {
+          "q": "Is my paste uploaded?",
+          "a": "No. Extraction runs entirely in your browser."
+        }
+      ],
+      "script": "/src/ai-table-csv.ts"
+    },
+    "prompt-diff": {
+      "h1": "Diff Two Prompts – What Changed",
+      "description": "Compare two prompts or AI replies line by line and see what changed—locally, no upload.",
+      "hero": "Paste two prompts or AI replies and see a line-based unified diff—what was added, removed, or unchanged.",
+      "beforeLabel": "Before",
+      "afterLabel": "After",
+      "beforePlaceholder": "Earlier prompt or reply",
+      "afterPlaceholder": "Newer prompt or reply",
+      "trust": "Runs entirely in your browser. Pasted text never leaves this device. No AI rewrite—only deterministic processing.",
+      "howTitle": "How it works",
+      "howBody": "Paste an earlier prompt or reply in Before and the newer version in After. The tool runs a line-based LCS diff and shows a unified view with <code> </code>, <code>+</code>, and <code>-</code> prefixes. Trailing whitespace is ignored by default. This is not a word-level or semantic “meaning” diff.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Both sides stay on your device.",
+      "faqs": [
+        {
+          "q": "How do I compare two ChatGPT prompts?",
+          "a": "Paste the earlier prompt on the left and the newer one on the right. The unified diff updates live."
+        },
+        {
+          "q": "Is this a word-level or semantic diff?",
+          "a": "No. It is line-based only. Trailing spaces are ignored by default."
+        },
+        {
+          "q": "Is my text uploaded?",
+          "a": "No. Diffing runs entirely in your browser."
+        }
+      ],
+      "script": "/src/prompt-diff.ts"
+    },
+    "email-reply-packager": {
+      "h1": "Format AI Drafts for Email Replies",
+      "description": "Strip markdown, join soft breaks, and optionally drop quoted reply history from AI email drafts—locally, no upload.",
+      "hero": "Strip markdown, join soft breaks, and optionally drop quoted reply history—ready to paste into Gmail.",
+      "subjectLabel": "Subject (optional)",
+      "subjectPlaceholder": "Subject line",
+      "inputLabel": "Paste email draft",
+      "placeholder": "**Thanks** for the update.\nHappy to chat next week.",
+      "presetGroup": "Email preset",
+      "presetBody": "Body",
+      "presetReply": "Reply",
+      "keepUrls": "Keep link URLs instead of labels",
+      "trust": "Runs entirely in your browser. Pasted text never leaves this device. No AI rewrite—only deterministic processing.",
+      "howTitle": "How it works",
+      "howBody": "Paste an AI email draft. Body mode strips light markdown and joins soft line wraps (single newlines become spaces; blank lines keep paragraphs). Reply mode also removes leading <code>&gt;</code> quote blocks and common “On … wrote:” style headers (English plus German, Japanese, Spanish, Portuguese, and French). Subject is optional: lengths over 78 characters warn but are never truncated. There is no hard body character cap (unlike LinkedIn/X).",
+      "howExtra": "For social post limits see <a href=\"/social-post-packager/\">Post Packager</a>. For heavier markdown or invisible characters see <a href=\"/ai-output-cleaner/\">AI Output Cleaner</a>.",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Drafts stay on your device.",
+      "faqs": [
+        {
+          "q": "How do I clean a ChatGPT email draft?",
+          "a": "Paste the draft, keep Body mode, and copy. Soft line wraps are joined; markdown emphasis is stripped."
+        },
+        {
+          "q": "What does Reply mode remove?",
+          "a": "Leading > quote blocks and common reply headers such as On … wrote:, Am … schrieb …:, and equivalents in JA/ES/PT/FR."
+        },
+        {
+          "q": "Is my draft uploaded?",
+          "a": "No. Formatting runs entirely in your browser."
+        }
+      ],
+      "script": "/src/email-reply-packager.ts"
+    },
+    "ai-output-cleaner": {
+      "h1": "Clean ChatGPT Text",
+      "description": "Clean ChatGPT Text",
+      "hero": "Remove invisible characters from AI text and strip messy markdown from ChatGPT or Claude paste—instantly, privately, with nothing uploaded.",
+      "trust": "Runs entirely in your browser. Your text never leaves this device.",
+      "howTitle": "How it works",
+      "howBody": "Paste text from ChatGPT, Claude, or another assistant, then choose Clean. The tool strips invisible Unicode such as zero-width spaces, BOM, and bidi marks; normalizes non-breaking spaces; trims trailing spaces; and removes common markdown artifacts that break plain-text paste into docs, email, WordPress, or Google Docs.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Everything runs in your browser. There is no upload step and no account gate, so client notes and unpublished replies never leave this device.",
+      "faqs": [
+        {
+          "q": "How do I remove invisible zero-width spaces from ChatGPT text?",
+          "a": "Paste the AI output and click Clean. Zero-width spaces, BOM, and related format marks are stripped automatically while ordinary letters and emoji joiners you still need are left alone."
+        },
+        {
+          "q": "How do I strip markdown formatting from ChatGPT paste?",
+          "a": "Use Plain text mode to drop headings, list markers, and emphasis markers into readable copy. Use HTML mode if you want light structure without uploading the paste."
+        },
+        {
+          "q": "Will cleaning change the meaning of my text?",
+          "a": "No. It targets formatting junk and invisible characters, not rewriting content. Spot-check long pastes if you rely on special script characters."
+        }
+      ],
+      "script": "/src/ai-output-cleaner.ts",
+      "labels": {
+        "label:Paste messy AI text": "Paste messy AI text",
+        "span:Plain text": "Plain text",
+        "span:HTML": "HTML",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "btn:Clean": "Clean",
+        "ph:Paste ChatGPT or Claude output here…": "Paste ChatGPT or Claude output here…",
+        "aria:Cleaner": "Cleaner",
+        "aria:Output mode": "Output mode"
+      }
+    },
+    "ai-to-docs-cleaner": {
+      "h1": "Copy ChatGPT to Google Docs Cleanly",
+      "description": "Copy ChatGPT to Google Docs Cleanly",
+      "hero": "Turn AI Markdown into style-free rich text for Docs, Word, Notion, and WordPress—no gray background, no leftover asterisks.",
+      "trust": "Runs entirely in your browser. Your draft never leaves this device.",
+      "howTitle": "How it works",
+      "howBody": "Paste Markdown or formatted AI text on the left. The right pane shows clean semantic HTML—headings, lists, bold, and links—without background colors or inline CSS, so paste into Google Docs, Microsoft Word, Notion, or WordPress inherits the destination font.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Conversion stays in your browser. There is no upload step and no account gate.",
+      "faqs": [
+        {
+          "q": "Why does ChatGPT paste into Google Docs have a gray background?",
+          "a": "ChatGPT and similar UIs often put HTML on the clipboard with background colors and inline styles. This tool converts Markdown to semantic HTML without style attributes, so Docs and Word inherit their own fonts and colors."
+        },
+        {
+          "q": "What is the difference between Copy for Docs / Word and Copy Clean HTML?",
+          "a": "Copy for Docs / Word puts both text/html and text/plain on the clipboard so rich paste keeps headings and lists. Copy Clean HTML puts the HTML source string on the clipboard for WordPress or CMS editors."
+        },
+        {
+          "q": "Does my AI text leave this device?",
+          "a": "No. Conversion and clipboard writes run entirely in your browser. Nothing is uploaded or stored remotely."
+        }
+      ],
+      "script": "/src/ai-to-docs-cleaner.ts",
+      "labels": {
+        "label:Paste Markdown or AI text": "Paste Markdown or AI text",
+        "btn:Clear": "Clear",
+        "btn:Copy Clean HTML": "Copy Clean HTML",
+        "btn:Copy for Docs / Word": "Copy for Docs / Word",
+        "ph:Paste ChatGPT, Claude, or Gemini Markdown here…": "Paste ChatGPT, Claude, or Gemini Markdown here…",
+        "aria:AI to Docs rich-text cleaner": "AI to Docs rich-text cleaner",
+        "aria:Cleanup options": "Cleanup options"
+      }
+    },
+    "hidden-char-inspector": {
+      "h1": "Find Hidden Characters in Text",
+      "description": "Find Hidden Characters in Text",
+      "hero": "Reveal zero-width spaces, bidi marks, and other invisible Unicode before you strip them—locally, with nothing uploaded.",
+      "trust": "Runs entirely in your browser. Pasted text never leaves this device.",
+      "howTitle": "How it works",
+      "howBody": "Paste any text on the left. Invisible and special Unicode—zero-width spaces, word joiners, soft hyphens, bidi marks, BOM, and non-breaking spaces—appear as labeled badges in the preview so you can see exactly where they hide.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Scanning stays in your browser. There is no upload step and no account gate.",
+      "faqs": [
+        {
+          "q": "How do I find zero-width spaces in text?",
+          "a": "Paste the text. Zero-width spaces and related marks appear as labeled badges in the preview, and the inventory lists each code point with a count."
+        },
+        {
+          "q": "Does this find invisible Unicode used as watermarks?",
+          "a": "It finds invisible and special Unicode characters in pasted text (zero-width spaces, bidi marks, NBSP, and related format marks). It does not decode proprietary binary model watermarks outside Unicode."
+        },
+        {
+          "q": "Will stripping remove emoji joiners I need?",
+          "a": "No. Strip &amp; Copy removes ZWSP, bidi marks, BOM, and soft hyphens, and normalizes NBSP to regular spaces. ZWJ, ZWNJ, and other non-stripped format marks stay so emoji sequences and some scripts remain intact."
+        }
+      ],
+      "script": "/src/hidden-char-inspector.ts",
+      "labels": {
+        "label:Paste text to inspect": "Paste text to inspect",
+        "btn:Clear": "Clear",
+        "btn:Copy Report": "Copy Report",
+        "btn:Strip &amp; Copy": "Strip &amp; Copy",
+        "ph:Paste ChatGPT output, essay text, or any clipboard paste…": "Paste ChatGPT output, essay text, or any clipboard paste…",
+        "aria:Hidden character inspector": "Hidden character inspector"
+      }
+    },
+    "token-cost-calculator": {
+      "h1": "Count LLM Tokens & Estimate API Cost",
+      "description": "Count LLM Tokens & Estimate API Cost",
+      "hero": "Paste a prompt, count ChatGPT tokens locally, and compare Claude and Gemini API cost estimates—no upload, no API key.",
+      "trust": "Runs entirely in your browser. Prompt text never leaves this device.",
+      "howTitle": "How it works",
+      "howBody": "Paste prompt text and optionally set expected completion tokens. OpenAI GPT-4o-family counts use the local o200k tokenizer. Claude and Gemini rows use character-based estimates and are labeled Estimate in the table.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Tokenization and cost math stay in your browser. There is no upload and no provider API call.",
+      "faqs": [
+        {
+          "q": "How are ChatGPT tokens counted?",
+          "a": "OpenAI GPT-4o and GPT-4.1 style models use the o200k_base tokenizer locally via gpt-tokenizer. Counts are exact for those encodings and never leave your browser."
+        },
+        {
+          "q": "Why are Claude and Gemini token counts estimates?",
+          "a": "Official Anthropic and Google tokenizers are not shipped in this page. Claude uses about 3.5 characters per token and Gemini about 4 characters per token as English-biased estimates, clearly labeled in the table."
+        },
+        {
+          "q": "Do the API prices update automatically?",
+          "a": "No. Prices are a dated illustrative snapshot in code (see the as-of date in the status line). Provider list prices change; treat totals as planning estimates, not invoices."
+        }
+      ],
+      "script": "/src/token-cost-calculator.ts",
+      "labels": {
+        "label:Paste prompt or completion text": "Paste prompt or completion text",
+        "label:Expected completion tokens": "Expected completion tokens",
+        "btn:25%": "25%",
+        "btn:50%": "50%",
+        "btn:100%": "100%",
+        "btn:Clear": "Clear",
+        "btn:Copy Summary": "Copy Summary",
+        "ph:Paste a system prompt, user message, or draft completion…": "Paste a system prompt, user message, or draft completion…",
+        "aria:Token and API cost calculator": "Token and API cost calculator",
+        "aria:Set completion from input tokens": "Set completion from input tokens"
+      }
+    },
+    "ai-json-fixer": {
+      "h1": "Extract JSON from ChatGPT",
+      "description": "Extract JSON from ChatGPT",
+      "hero": "Pull fenced JSON out of AI replies, fix trailing commas and smart quotes, then validate—entirely in your browser.",
+      "trust": "Runs entirely in your browser. Pasted JSON never leaves this device. No AI rewrite—only deterministic fixes.",
+      "howTitle": "How it works",
+      "howBody": "Paste a ChatGPT, Claude, or Gemini reply that contains a ```json fence (or a bare ``` block that starts with { or [ ). First JSON mode takes the first fence; if none exist, it scans the paste for the first top-level object or array while ignoring braces inside strings. All fences joins every fence into one JSON array when all parse; if some fail, it shows only the first valid fence and the status says “1 of N fences”. Whole paste treats the entire input as the candidate.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Paste stays on your device. Nothing is uploaded, logged, or sent to an\n            API for “AI rewrite.”",
+      "faqs": [
+        {
+          "q": "How do I extract JSON from a ChatGPT reply?",
+          "a": "Paste the whole reply. First JSON mode pulls the first\n            ```json fence (or the first {…}/[…]\n            if there is no fence)."
+        },
+        {
+          "q": "What broken JSON can this fix?",
+          "a": "Trailing commas, curly/smart quotes, and // or\n            /* */ comments outside strings. Single-quoted JSON5 is\n            out of scope."
+        },
+        {
+          "q": "Does my paste get uploaded?",
+          "a": "No. Extraction, fixes, and JSON.parse all run in your\n            browser. Nothing is sent to a server."
+        }
+      ],
+      "script": "/src/ai-json-fixer.ts",
+      "labels": {
+        "label:Paste AI chat output": "Paste AI chat output",
+        "span:First JSON": "First JSON",
+        "span:All fences": "All fences",
+        "span:Whole paste": "Whole paste",
+        "span:Pretty-print": "Pretty-print",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:Sure! Here is the data:&#10;```json&#10;{&#10;  “name”: “Ada”,&#10;}&#10;```": "Sure! Here is the data:&#10;```json&#10;{&#10;  “name”: “Ada”,&#10;}&#10;```",
+        "aria:AI JSON extractor and fixer": "AI JSON extractor and fixer",
+        "aria:JSON extract mode": "JSON extract mode"
+      }
+    },
+    "citation-stripper": {
+      "h1": "Strip AI Citations & Footnotes",
+      "description": "Strip AI Citations & Footnotes",
+      "hero": "Remove [1] markers, markdown footnotes, and trailing Sources lists from AI paste—entirely in your browser.",
+      "trust": "Runs entirely in your browser. Pasted text never leaves this device. No AI rewrite—only deterministic stripping.",
+      "howTitle": "How it works",
+      "howBody": "Paste a ChatGPT, Perplexity, Claude, or Gemini reply that includes numeric citation markers such as [1] , stacked [1][2] , linked [1](https://…) , or markdown footnotes [^1] . Markers + sources (default) also drops trailing sections labeled Sources, References, Citations, or Footnotes, plus [^id]: definition lines.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Paste stays on your device. Nothing is uploaded, logged, or sent to an API.",
+      "faqs": [
+        {
+          "q": "How do I remove [1] citations from a ChatGPT or Perplexity answer?",
+          "a": "Paste the reply and keep Markers + sources. Numeric markers, linked\n            [n](url) citations, and trailing Sources blocks are removed locally."
+        },
+        {
+          "q": "Does this strip normal markdown links?",
+          "a": "No. Only numeric citation labels and footnote markers are removed. Links\n            like [docs](url) stay intact."
+        },
+        {
+          "q": "Is my paste uploaded?",
+          "a": "No. Stripping runs entirely in your browser. Nothing is sent to a server."
+        }
+      ],
+      "script": "/src/citation-stripper.ts",
+      "labels": {
+        "label:Paste AI text": "Paste AI text",
+        "span:Markers + sources": "Markers + sources",
+        "span:Markers only": "Markers only",
+        "span:Sources only": "Sources only",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:The sky is blue[1] and wide[2].&#10;&#10;Sources:&#10;1. https://example.com/a&#10;2. https://example.com/b": "The sky is blue[1] and wide[2].&#10;&#10;Sources:&#10;1. https://example.com/a&#10;2. https://example.com/b",
+        "aria:Citation and footnote stripper": "Citation and footnote stripper",
+        "aria:Citation strip mode": "Citation strip mode"
+      }
+    },
+    "social-post-packager": {
+      "h1": "Format LinkedIn & X Posts",
+      "description": "Format LinkedIn & X Posts",
+      "hero": "Strip markdown, join soft line breaks, and watch a live character count for LinkedIn or X—on your device.",
+      "trust": "Runs entirely in your browser. Drafts never leave this device. Character count uses UTF-16 length—not X’s weighted emoji/URL algorithm.",
+      "howTitle": "How it works",
+      "howBody": "Paste a draft (often from ChatGPT or notes). The packager strips common markdown—headings, list markers, emphasis, and links (label by default)— then joins soft line wraps: a single newline becomes a space, while blank lines keep paragraph breaks. Excess blank lines collapse to one gap.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Drafts stay on your device. Nothing is uploaded or logged.",
+      "faqs": [
+        {
+          "q": "How do I format a ChatGPT draft for LinkedIn?",
+          "a": "Paste the draft, keep the LinkedIn preset, and copy the cleaned text.\n            Soft line wraps are joined; paragraph breaks stay."
+        },
+        {
+          "q": "Does the X character count match Twitter exactly?",
+          "a": "No. This tool counts UTF-16 code units. X’s official weighted emoji and\n            t.co URL counting can differ."
+        },
+        {
+          "q": "Is my draft uploaded?",
+          "a": "No. Formatting and counting run entirely in your browser."
+        }
+      ],
+      "script": "/src/social-post-packager.ts",
+      "labels": {
+        "label:Paste draft post": "Paste draft post",
+        "span:LinkedIn (3000)": "LinkedIn (3000)",
+        "span:X (280)": "X (280)",
+        "span:Keep link URLs instead of labels": "Keep link URLs instead of labels",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:**Big idea**&#10;wrapped across&#10;soft breaks&#10;&#10;Second paragraph with a [link](https://example.com).": "**Big idea**&#10;wrapped across&#10;soft breaks&#10;&#10;Second paragraph with a [link](https://example.com).",
+        "aria:Social post packager": "Social post packager",
+        "aria:Platform preset": "Platform preset"
+      }
+    },
+    "meeting-actions": {
+      "h1": "Extract Action Items from Meeting Notes",
+      "description": "Pull checklist lines, Action:/TODO: prefixes, and Next steps bullets from AI meeting notes—locally, pattern-based only.",
+      "hero": "Pull checklist lines, Action:/TODO: prefixes, and Next steps bullets from notes—pattern-based, not an LLM summary.",
+      "trust": "Runs entirely in your browser. Pasted text never leaves this device. No AI rewrite—only deterministic processing.",
+      "howTitle": "How it works",
+      "howBody": "Paste AI or human meeting notes. The extractor looks for checklist lines ( - [ ] ), prefixed lines ( Action: , TODO: , Follow-up: , Owner: , …), and bullets under headings like Next steps / Action items. Duplicates are removed by default. Output as bullets, checklist, or TSV with an owner column when detectable.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Notes stay on your device.",
+      "faqs": [
+        {
+          "q": "How do I extract action items from AI meeting notes?",
+          "a": "Paste the notes. Checklist lines, Action:/TODO: prefixes, and bullets under Next steps are collected."
+        },
+        {
+          "q": "Does this use an AI model to summarize?",
+          "a": "No. It is pattern-based extraction only—not an LLM summary."
+        },
+        {
+          "q": "Is my paste uploaded?",
+          "a": "No. Extraction runs entirely in your browser."
+        }
+      ],
+      "script": "/src/meeting-actions.ts",
+      "labels": {
+        "label:Paste meeting notes": "Paste meeting notes",
+        "span:Bullets": "Bullets",
+        "span:Checklist": "Checklist",
+        "span:TSV": "TSV",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:## Next steps&#10;- [ ] Follow up with Ada&#10;Action: Send deck": "## Next steps&#10;- [ ] Follow up with Ada&#10;Action: Send deck",
+        "aria:Extract Action Items from Meeting Notes": "Extract Action Items from Meeting Notes",
+        "aria:Output mode": "Output mode"
+      }
+    },
+    "pdf-line-break-fixer": {
+      "h1": "Remove Line Breaks from PDF Text",
+      "description": "Remove Line Breaks from PDF Text",
+      "hero": "Fix broken paragraphs copied from PDFs instantly—join mid-sentence wraps while keeping real paragraph breaks. 100% private, no uploads.",
+      "trust": "Runs entirely in your browser. Your text never leaves this device.",
+      "howTitle": "How it works",
+      "howBody": "PDF viewers often insert hard line breaks in the middle of sentences when you copy. Paste that text here to join those wraps into readable paragraphs while keeping intentional blank lines between sections.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Your PDF paste never uploads. Processing stays in the browser with no account required.",
+      "faqs": [
+        {
+          "q": "How do I fix broken paragraphs copied from a PDF?",
+          "a": "Paste the PDF text and run the fixer. Mid-sentence wraps are joined; blank lines that mark real paragraphs are kept so sections stay separated."
+        },
+        {
+          "q": "Will this strip all carriage returns?",
+          "a": "No. It targets awkward hard wraps from PDF copy-paste while preserving paragraph breaks you still need."
+        },
+        {
+          "q": "Is my document uploaded?",
+          "a": "No. The text stays in your browser; nothing is sent to a server."
+        }
+      ],
+      "script": "/src/pdf-line-break-fixer.ts",
+      "labels": {
+        "label:Paste PDF text": "Paste PDF text",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "btn:Fix": "Fix",
+        "ph:Paste broken PDF text here…": "Paste broken PDF text here…",
+        "aria:PDF line-break fixer": "PDF line-break fixer"
+      }
+    },
+    "csv-sanitizer": {
+      "h1": "Clean CSV File Online",
+      "description": "Clean CSV File Online",
+      "hero": "Clean a CSV in your browser in one Sanitize pass—smart quotes,\n            duplicates, dates, and formula-safe cells—private, with no file\n            upload.",
+      "trust": "Runs entirely in your browser. Your spreadsheet never leaves this\n            device.",
+      "howTitle": "How it works",
+      "howBody": "Open a local CSV or paste spreadsheet text, then click Sanitize. One automatic pass fixes encoding quirks, converts smart quotes to straight quotes, trims cells, drops duplicate rows, normalizes common date formats, and neutralizes formula-leading cells before you import elsewhere.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Files are read locally in your browser. Rows are not uploaded to a\n            server.",
+      "faqs": [
+        {
+          "q": "How do I fix smart quotes in a CSV?",
+          "a": "Paste or open the file and click Sanitize. Smart-quote cleanup always\n            runs in that pass—curly quotes become straight quotes so parsers stop\n            choking on fields."
+        },
+        {
+          "q": "Can I remove duplicate rows from a CSV online without uploading?",
+          "a": "Yes. Deduping is part of the automatic Sanitize pass and runs\n            on-device after you open or paste the file; nothing is sent to a\n            remote store."
+        },
+        {
+          "q": "Does this convert CSV delimiters?",
+          "a": "It auto-detects common input delimiters (comma, semicolon, tab) when\n            parsing, then always exports a comma-separated CSV. There is no\n            separate delimiter picker."
+        }
+      ],
+      "script": "/src/csv-sanitizer.ts",
+      "labels": {
+        "label:Paste CSV text": "Paste CSV text",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "btn:Download": "Download",
+        "btn:Sanitize": "Sanitize",
+        "ph:Paste CSV or TSV here…": "Paste CSV or TSV here…",
+        "aria:CSV sanitizer": "CSV sanitizer"
+      }
+    },
+    "image-converter": {
+      "h1": "Bulk Convert WebP to JPG",
+      "description": "Bulk Convert WebP to JPG",
+      "hero": "Convert HEIC, WebP, and AVIF to JPG or PNG in your browser—no upload, no daily cap.",
+      "trust": "Runs entirely in your browser. Your photos never leave this device.",
+      "howTitle": "How it works",
+      "howBody": "Select a batch of images and convert WebP, HEIC, or AVIF into JPG or PNG entirely on-device. Use this when you need a “bulk convert WebP to JPG”, “convert HEIC to JPG in bulk free”, “AVIF to PNG batch converter online”, or “batch image format converter” workflow without a cloud quota or daily cap.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Images are decoded and re-encoded in your browser. Files are not uploaded to a server.",
+      "faqs": [
+        {
+          "q": "Can I convert HEIC to JPG in bulk for free?",
+          "a": "Yes. Add multiple HEIC files, choose JPG, and download the results—no account or upload."
+        },
+        {
+          "q": "Does AVIF to PNG batch conversion work offline in the browser?",
+          "a": "Conversion runs locally after files are selected. Keep the tab open until the batch finishes."
+        },
+        {
+          "q": "Are my images uploaded?",
+          "a": "No. Processing stays on your device."
+        }
+      ],
+      "script": "/src/image-converter.ts",
+      "labels": {
+        "label:Add images": "Add images",
+        "span:JPG": "JPG",
+        "span:PNG": "PNG",
+        "btn:Clear": "Clear",
+        "btn:Download": "Download",
+        "btn:Convert": "Convert",
+        "aria:Image converter": "Image converter",
+        "aria:Drop HEIC, WebP, or AVIF files here": "Drop HEIC, WebP, or AVIF files here",
+        "aria:Output format": "Output format"
+      }
+    },
+    "size-compressor": {
+      "h1": "Compress Image to Exact KB",
+      "description": "Compress Image to Exact KB",
+      "hero": "Hit exact upload limits—compress images to under 1.9 MB, 500 KB, and more, entirely on your device.",
+      "trust": "Runs entirely in your browser. Your files never leave this device.",
+      "howTitle": "How it works",
+      "howBody": "Pick a target byte or KB/MB ceiling and compress until the file fits. Tuned for “compress image to exact KB”, “compress JPEG to under 50KB”, “reduce image file size to under 2MB”, and “compress photo to specific size” workflows—common on job portals, visa forms, and school uploads.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Compression runs locally. Images never leave your browser.",
+      "faqs": [
+        {
+          "q": "How do I compress a photo to under 50KB for a job application?",
+          "a": "Set a 50KB (or similar) target, run compress, and download the file that meets the cap."
+        },
+        {
+          "q": "Can I compress an image to under 2MB without uploading?",
+          "a": "Yes. Choose a ~2MB ceiling and keep processing on-device until the size fits."
+        },
+        {
+          "q": "Will it always preserve perfect quality?",
+          "a": "It reduces size enough to meet the limit. Expect some quality tradeoff on aggressive caps."
+        }
+      ],
+      "script": "/src/size-compressor.ts",
+      "labels": {
+        "label:Compress to under": "Compress to under",
+        "label:Add images": "Add images",
+        "btn:Clear": "Clear",
+        "btn:Download": "Download",
+        "btn:Compress": "Compress",
+        "ph:1.9 MB": "1.9 MB",
+        "aria:Size compressor": "Size compressor",
+        "aria:Drop images here": "Drop images here"
+      }
+    },
+    "subtitle-formatter": {
+      "h1": "Clean SRT Subtitle File",
+      "description": "Clean SRT Subtitle File",
+      "hero": "Clean, shift, convert, or strip SRT/VTT subtitles in your browser—private timing fixes with no upload.",
+      "trust": "Runs entirely in your browser. Your subtitles never leave this\n            device.",
+      "howTitle": "How it works",
+      "howBody": "Paste or open subtitle files to strip cue noise, shift timings, convert between SRT and VTT, or extract a plain transcript. Modes cover the usual “clean SRT subtitle file”, “remove timestamps from SRT transcript”, “shift subtitle timing online”, and “convert VTT to SRT online” tasks editors search for before delivery.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Subtitle files stay on your device. Nothing is uploaded for cleaning or conversion.",
+      "faqs": [
+        {
+          "q": "How do I remove timestamps from an SRT transcript?",
+          "a": "Choose the mode that extracts plain text from cues. Timecodes are dropped so you get a readable transcript."
+        },
+        {
+          "q": "Can I shift subtitle timing online without uploading?",
+          "a": "Yes. Apply a timing offset locally, preview, then copy or download the updated file."
+        },
+        {
+          "q": "How do I convert VTT to SRT online?",
+          "a": "Load the VTT, pick SRT output, and export. Conversion runs in the browser."
+        }
+      ],
+      "script": "/src/subtitle-formatter.ts",
+      "labels": {
+        "label:Paste subtitles or transcript": "Paste subtitles or transcript",
+        "label:Offset": "Offset",
+        "label:Reading speed": "Reading speed",
+        "span:Strip": "Strip",
+        "span:Shift": "Shift",
+        "span:Convert": "Convert",
+        "span:Time transcript": "Time transcript",
+        "span:SRT": "SRT",
+        "span:VTT": "VTT",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "btn:Download": "Download",
+        "btn:Apply": "Apply",
+        "ph:Paste SRT, VTT, or plain transcript here…": "Paste SRT, VTT, or plain transcript here…",
+        "ph:+1.5s": "+1.5s",
+        "aria:Subtitle formatter": "Subtitle formatter",
+        "aria:Mode": "Mode"
+      }
+    },
+    "safe-zone-preview": {
+      "h1": "TikTok Safe Zone Checker",
+      "description": "TikTok Safe Zone Checker",
+      "hero": "Check TikTok, Reels, and Shorts UI safe areas on a local image or video before you post—private overlay preview.",
+      "trust": "Runs entirely in your browser. Your media never leaves this device.\n            Overlays are approximate guides, not official SDKs.",
+      "howTitle": "How it works",
+      "howBody": "Load a local 9:16 image or video and toggle platform overlays to see where TikTok, Instagram Reels, and YouTube Shorts UI may cover captions, usernames, and buttons. Built for “TikTok safe zone checker”, “Instagram Reels safe zone overlay preview”, “YouTube Shorts UI overlay checker”, and “9:16 social media safe zone template” checks before you post.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Overlays render locally on files you select. Nothing is uploaded for preview.",
+      "faqs": [
+        {
+          "q": "How do I check a TikTok safe zone on my video?",
+          "a": "Open the file, enable the TikTok overlay, and move captions out of covered edges."
+        },
+        {
+          "q": "Does this include Instagram Reels and YouTube Shorts guides?",
+          "a": "Yes. Switch overlays to compare Reels and Shorts UI chrome on the same asset."
+        },
+        {
+          "q": "Is my video uploaded?",
+          "a": "No. Preview stays in the browser."
+        }
+      ],
+      "script": "/src/safe-zone-preview.ts",
+      "labels": {
+        "label:Add image or video": "Add image or video",
+        "span:TikTok": "TikTok",
+        "span:Reels": "Reels",
+        "span:Shorts": "Shorts",
+        "btn:Clear": "Clear",
+        "btn:Download preview PNG": "Download preview PNG",
+        "aria:Safe-zone preview": "Safe-zone preview",
+        "aria:Drop image or video here": "Drop image or video here",
+        "aria:Platform": "Platform"
+      }
+    },
+    "grid-splitter": {
+      "h1": "Instagram Carousel Splitter Online",
+      "description": "Instagram Carousel Splitter Online",
+      "hero": "Split one wide image into carousel slides or a profile grid and download a ZIP—locally, no upload.",
+      "trust": "Runs entirely in your browser. Your image never leaves this device.",
+      "howTitle": "How it works",
+      "howBody": "Load a wide or tall image, choose carousel or grid slicing, and download equal parts as a ZIP. Covers “Instagram carousel splitter online”, “split panoramic photo into seamless carousel”, “LinkedIn swipeable carousel image cutter”, “Instagram 3x3 grid maker online”, and “slice wide image into equal parts” without a cloud editor.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Images are sliced in your browser. The ZIP is built locally and not uploaded.",
+      "faqs": [
+        {
+          "q": "How do I split a panoramic photo into a seamless carousel?",
+          "a": "Choose carousel mode, set the slide count, preview seams, then download the ZIP."
+        },
+        {
+          "q": "Can I make an Instagram 3×3 grid online without uploading?",
+          "a": "Yes. Use grid mode for a 3×3 (or similar) profile layout and export tiles locally."
+        },
+        {
+          "q": "Does this work for LinkedIn swipe carousels?",
+          "a": "Yes. Export equal-width slides sized for your LinkedIn carousel layout."
+        }
+      ],
+      "script": "/src/grid-splitter.ts",
+      "labels": {
+        "label:Add image": "Add image",
+        "label:Slides": "Slides",
+        "label:Rows": "Rows",
+        "label:Columns": "Columns",
+        "span:Carousel": "Carousel",
+        "span:Grid": "Grid",
+        "span:Original": "Original",
+        "span:1:1": "1:1",
+        "span:4:5": "4:5",
+        "span:JPG": "JPG",
+        "span:PNG": "PNG",
+        "btn:Clear": "Clear",
+        "btn:Download": "Download",
+        "btn:Split": "Split",
+        "aria:Grid splitter": "Grid splitter",
+        "aria:Drop image here": "Drop image here",
+        "aria:Split mode": "Split mode",
+        "aria:Tile aspect": "Tile aspect",
+        "aria:Output format": "Output format"
+      }
+    },
+    "timezone-overlap": {
+      "h1": "Meeting Time Zone Overlap Finder",
+      "description": "Meeting Time Zone Overlap Finder",
+      "hero": "Find overlapping work hours across cities and copy invite text with DST handled locally—no account required.",
+      "trust": "Runs entirely in your browser. Time zones use IANA data via Intl—no\n            accounts, no calendar upload.",
+      "howTitle": "How it works",
+      "howBody": "Add cities or zones, set work or awake windows, and see where calendars overlap on a shared day. Built for “meeting time zone overlap finder”, “find overlapping working hours across time zones”, “compare 3 time zones for meeting”, and “time zone converter for remote teams” without a SaaS scheduler login.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Cities and hours stay in the browser. No calendar account is connected.",
+      "faqs": [
+        {
+          "q": "How do I find overlapping working hours across time zones?",
+          "a": "Add each teammate’s zone and work window; the overlap highlight shows shared hours."
+        },
+        {
+          "q": "Can I compare three time zones for a meeting?",
+          "a": "Yes. Add three (or more) cities and read the shared overlap before copying invite text."
+        },
+        {
+          "q": "Is this just a world clock, or can I copy an invite?",
+          "a": "You can copy invite-oriented text summarizing the agreed local times."
+        }
+      ],
+      "script": "/src/timezone-overlap.ts",
+      "labels": {
+        "label:Meeting date": "Meeting date",
+        "label:Meeting start (UTC scrub)": "Meeting start (UTC scrub)",
+        "span:Work hours": "Work hours",
+        "span:Awake hours": "Awake hours",
+        "span:15m": "15m",
+        "span:30m": "30m",
+        "span:60m": "60m",
+        "btn:Clear": "Clear",
+        "btn:Add person": "Add person",
+        "btn:Copy invite text": "Copy invite text",
+        "aria:Time-zone overlap": "Time-zone overlap",
+        "aria:Overlap mode": "Overlap mode",
+        "aria:Duration": "Duration"
+      }
+    },
+    "receipt-splitter": {
+      "h1": "Split Restaurant Receipt with Tax and Tip",
+      "description": "Split Restaurant Receipt with Tax and Tip",
+      "hero": "Split tax and tip proportionally and copy a clean summary for group chat—locally, no account.",
+      "trust": "Runs entirely in your browser. No receipt upload or OCR—type or paste\n            line items only.",
+      "howTitle": "How it works",
+      "howBody": "Enter line items, assign people, and split tax and tip in proportion to what each person ordered. Aimed at “split restaurant receipt with tax and tip”, “itemized bill splitter calculator online”, “split group dinner bill proportionally”, and “shareable bill split summary” without a shared spreadsheet.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Bill amounts stay in your browser. Nothing is uploaded or synced to a server.",
+      "faqs": [
+        {
+          "q": "How do I split a group dinner bill proportionally?",
+          "a": "Add items, assign diners, then apply tax and tip so each person pays their share of extras."
+        },
+        {
+          "q": "Can I calculate tip and tax per person on a receipt?",
+          "a": "Yes. Tax and tip are allocated from the same proportions as the items."
+        },
+        {
+          "q": "How do I share the split summary?",
+          "a": "Use Copy to paste a clean breakdown into group chat."
+        }
+      ],
+      "script": "/src/receipt-splitter.ts",
+      "labels": {
+        "label:Paste lines (optional)": "Paste lines (optional)",
+        "span:%": "%",
+        "span:$": "$",
+        "btn:Add person": "Add person",
+        "btn:Add item": "Add item",
+        "btn:Import pasted lines": "Import pasted lines",
+        "btn:Clear": "Clear",
+        "btn:Copy summary": "Copy summary",
+        "btn:Split": "Split",
+        "ph:12.50 Pizza&#10;Salad 9.00": "12.50 Pizza&#10;Salad 9.00",
+        "aria:Receipt splitter": "Receipt splitter",
+        "aria:Tax mode": "Tax mode",
+        "aria:Tip mode": "Tip mode"
+      }
+    },
+    "column-list": {
+      "h1": "Column to Comma-Separated List",
+      "description": "Column to Comma-Separated List",
+      "hero": "Paste a vertical column of IDs or emails and turn it into a quoted list for SQL, CC fields, or forms—locally.",
+      "trust": "Runs entirely in your browser. Pasted IDs and emails never leave this\n            device.",
+      "howTitle": "How it works",
+      "howBody": "Paste a column from Excel or Google Sheets—one value per line. Choose single quotes for SQL IN lists, double quotes for CSV-ish snippets, or no quotes for plain joins. Delimiters toggle commas, semicolons, newlines, or spaces. Embedded quotes are escaped (for example O'Brien → O''Brien) so SQL paste stays safer.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Formatting stays on your device. Customer IDs and email lists are not sent to a server.",
+      "faqs": [
+        {
+          "q": "How do I convert an Excel column to a comma list?",
+          "a": "Paste the column, pick comma delimiter and the quote style you need, then Copy."
+        },
+        {
+          "q": "How do I format a list for an SQL IN clause?",
+          "a": "Use single quotes and commas. Embedded quotes are escaped for safer paste into SQL."
+        },
+        {
+          "q": "Are blank lines kept?",
+          "a": "Blank lines are dropped by default so you do not get empty quoted tokens in an SQL list."
+        }
+      ],
+      "script": "/src/column-list.ts",
+      "labels": {
+        "label:Paste column": "Paste column",
+        "span:Single quotes": "Single quotes",
+        "span:Double quotes": "Double quotes",
+        "span:No quotes": "No quotes",
+        "span:Comma": "Comma",
+        "span:Semicolon": "Semicolon",
+        "span:Newlines": "Newlines",
+        "span:Spaces": "Spaces",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:id1&#10;id2&#10;id3": "id1&#10;id2&#10;id3",
+        "aria:Column list converter": "Column list converter",
+        "aria:Quote style": "Quote style",
+        "aria:Delimiter": "Delimiter"
+      }
+    },
+    "dedupe-sort": {
+      "h1": "Remove Duplicate Lines Online",
+      "description": "Remove Duplicate Lines Online",
+      "hero": "Merge two messy lists, strip duplicates and blanks, then sort A→Z or by length—privately on your device.",
+      "trust": "Runs entirely in your browser. List contents never leave this device.",
+      "howTitle": "How it works",
+      "howBody": "Paste one or two lists, optionally treat matches as case-insensitive, drop blanks, and sort A→Z, Z→A, by line length, or keep first-seen order. When you merge two boxes, lines are combined then uniqued so shared entries appear once.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Lists never leave your browser. There is no upload or account gate.",
+      "faqs": [
+        {
+          "q": "How do I deduplicate and sort a list alphabetically?",
+          "a": "Paste the list, leave A→Z selected, and copy the unique lines."
+        },
+        {
+          "q": "Can I remove empty lines from text at the same time?",
+          "a": "Yes. Blank lines are dropped as part of the cleanup before you copy."
+        },
+        {
+          "q": "How do I sort text lines by length?",
+          "a": "Choose length ascending or descending in the sort radios, then copy the result."
+        }
+      ],
+      "script": "/src/dedupe-sort.ts",
+      "labels": {
+        "label:List A": "List A",
+        "label:List B (optional)": "List B (optional)",
+        "span:Keep order": "Keep order",
+        "span:A→Z": "A→Z",
+        "span:Z→A": "Z→A",
+        "span:Short→long": "Short→long",
+        "span:Long→short": "Long→short",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:Paste first list…": "Paste first list…",
+        "ph:Paste second list to merge…": "Paste second list to merge…",
+        "aria:Dedupe and sort": "Dedupe and sort",
+        "aria:Sort": "Sort"
+      }
+    },
+    "line-wrap": {
+      "h1": "Add Prefix and Suffix to Each Line",
+      "description": "Add Prefix and Suffix to Each Line",
+      "hero": "Wrap every line in quotes, HTML tags, or URL paths in one click—locally and privately.",
+      "trust": "Runs entirely in your browser. Pasted lines never leave this device.",
+      "howTitle": "How it works",
+      "howBody": "Paste a list and set a prefix, suffix, or both. Presets cover wrapping in double or single quotes, wrapping each line with HTML list tags, and prepending a path slash for URL or filesystem fragments. Custom strings work the same way for bullets, markdown checkboxes, or CSV field wrappers.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Line wrapping runs on-device. Your list is not uploaded.",
+      "faqs": [
+        {
+          "q": "How do I wrap every line in quotes online?",
+          "a": "Use the quotes preset or type quote characters as prefix and suffix, then Copy."
+        },
+        {
+          "q": "How do I add HTML li tags to list lines?",
+          "a": "Pick the list-item preset so each line becomes a tagged item you can paste into HTML."
+        },
+        {
+          "q": "Can I prepend a string to multiple lines?",
+          "a": "Yes. Put the string in Prefix (and leave Suffix empty if you only need a prepend)."
+        }
+      ],
+      "script": "/src/line-wrap.ts",
+      "labels": {
+        "label:Paste lines": "Paste lines",
+        "label:Prefix": "Prefix",
+        "label:Suffix": "Suffix",
+        "btn:\"quotes\"": "\"quotes\"",
+        "btn:'quotes'": "'quotes'",
+        "btn:&lt;li&gt;…&lt;/li&gt;": "&lt;li&gt;…&lt;/li&gt;",
+        "btn:/path": "/path",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:Home&#10;About&#10;Contact": "Home&#10;About&#10;Contact",
+        "ph:e.g. &lt;/li&gt;": "e.g. &lt;/li&gt;",
+        "aria:Line wrap": "Line wrap"
+      }
+    },
+    "email-phone-extract": {
+      "h1": "Extract Email Addresses from Text",
+      "description": "Extract Email Addresses from Text",
+      "hero": "Pull emails and phone numbers from messy paste—deduped, normalized, and private. Nothing leaves your device.",
+      "trust": "Runs entirely in your browser. Pasted contacts never leave this\n            device.",
+      "howTitle": "How it works",
+      "howBody": "Paste CRM dumps, signatures, chat logs, or email threads, then choose Emails, Phones, or Both. Addresses are lowercased, mailto: prefixes stripped, and duplicates removed in first-seen order. Phone candidates keep 7–15 digits with compact display; NANP national and +1 forms are treated as the same number when they match.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Contact extraction stays on-device. Lists are not sent to a server or stored after you leave.",
+      "faqs": [
+        {
+          "q": "How do I extract unique emails from an email thread?",
+          "a": "Paste the thread, choose Emails or Both, and copy the deduped lowercase list."
+        },
+        {
+          "q": "Can I pull phone numbers from a messy text list?",
+          "a": "Yes. Phones mode keeps 7–15 digit candidates and dedupes national/+1 forms where they match."
+        },
+        {
+          "q": "Is this an email scraper that crawls the web?",
+          "a": "No. It only scans the text you paste—no crawling, OCR, or enrichment."
+        }
+      ],
+      "script": "/src/email-phone-extract.ts",
+      "labels": {
+        "label:Paste text": "Paste text",
+        "span:Emails": "Emails",
+        "span:Phones": "Phones",
+        "span:Both": "Both",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:Hi Ada &lt;mailto:ada@example.com&gt; — call (415) 555-0100": "Hi Ada &lt;mailto:ada@example.com&gt; — call (415) 555-0100",
+        "aria:Email and phone extractor": "Email and phone extractor",
+        "aria:Extract mode": "Extract mode"
+      }
+    },
+    "url-extract": {
+      "h1": "Extract URLs from Text",
+      "description": "Extract URLs from Text",
+      "hero": "Harvest links from notes or dumps, strip tracking junk, or list root domains—entirely in your browser.",
+      "trust": "Runs entirely in your browser. Pasted links never leave this device.",
+      "howTitle": "How it works",
+      "howBody": "Paste text that contains http(s) or www links from notes, HTML dumps, or chat exports. Full URLs keeps them as found (trailing punctuation trimmed). Strip tracking drops common campaign keys such as utm_*, fbclid, gclid, and similar trackers while leaving useful query ids alone. Domains only returns hostnames without a leading www, in first-seen order with duplicates removed.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "URLs are listed locally. They are not fetched, logged, or uploaded.",
+      "faqs": [
+        {
+          "q": "How do I pull all links from HTML or text?",
+          "a": "Paste the blob, keep Full URLs mode, and copy the deduped list."
+        },
+        {
+          "q": "How do I strip UTM parameters from URLs in bulk?",
+          "a": "Choose Strip tracking. Known campaign keys are removed while useful query ids stay."
+        },
+        {
+          "q": "Can I extract root domains from a URL list?",
+          "a": "Yes. Domains only mode returns hostnames without www for each matched link."
+        }
+      ],
+      "script": "/src/url-extract.ts",
+      "labels": {
+        "label:Paste text": "Paste text",
+        "span:Full URLs": "Full URLs",
+        "span:Strip tracking": "Strip tracking",
+        "span:Domains only": "Domains only",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:See https://shop.example.com/path?utm_source=x and www.other.com/page": "See https://shop.example.com/path?utm_source=x and www.other.com/page",
+        "aria:URL and domain extractor": "URL and domain extractor",
+        "aria:URL output mode": "URL output mode"
+      }
+    },
+    "number-extract": {
+      "h1": "Extract Numbers from Text",
+      "description": "Extract Numbers from Text",
+      "hero": "Pull $ / € / £ amounts from messy receipts or notes and sum each currency separately—locally, no upload.",
+      "trust": "Runs entirely in your browser. Pasted amounts never leave this\n            device.",
+      "howTitle": "How it works",
+      "howBody": "Paste receipts, invoices, or notes with currency amounts. Symbols like $, €, and £ are recognized, as are leading or trailing USD / EUR / GBP codes. Amounts are parsed to cents and totaled per currency—mixed currencies are never merged into one misleading number. Optionally include bare numbers that use a decimal or thousand separator when you need unit counts alongside money.",
+      "howExtra": "",
+      "privacyTitle": "Privacy",
+      "privacyBody": "Receipt text stays in your browser. Amounts are not uploaded or stored remotely.",
+      "faqs": [
+        {
+          "q": "How do I pull prices from receipt text and sum them?",
+          "a": "Paste the receipt. Same-currency amounts are totaled in cents and shown under Totals."
+        },
+        {
+          "q": "Why is there no single grand total for mixed currencies?",
+          "a": "Currencies are summed separately on purpose so $ and € are never combined into one misleading number."
+        },
+        {
+          "q": "When should I include bare numbers?",
+          "a": "Enable bare numbers for unit counts with commas or decimals. Leave it off to avoid years and IDs in prose."
+        }
+      ],
+      "script": "/src/number-extract.ts",
+      "labels": {
+        "label:Paste text": "Paste text",
+        "btn:Clear": "Clear",
+        "btn:Copy": "Copy",
+        "ph:Subtotal $10.00 tax $1.50 tip $2.00 · also €3.00": "Subtotal $10.00 tax $1.50 tip $2.00 · also €3.00",
+        "aria:Number and price extractor": "Number and price extractor"
+      }
+    }
+  },
+  "uiCategories": {
+    "ai": "AI paste",
+    "text": "Text & lists",
+    "media": "Media",
+    "util": "Utilities"
+  }
+}

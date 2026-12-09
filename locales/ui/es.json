@@ -1,0 +1,152 @@
+{
+  "clear": "Borrar",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyFailed": "Error al copiar",
+  "clipboardDenied": "Portapapeles no disponible. Selecciona el resultado y cópialo manualmente.",
+  "softPaste": "Pegado grande ({n} caracteres). El procesamiento puede ser lento en este dispositivo.",
+  "aiTableCsv": {
+    "empty": "Pega texto de IA con una tabla markdown o CSV.",
+    "noTable": "No se encontró ninguna tabla.",
+    "ofTables": "{used} de {total} tablas",
+    "tableOne": "1 tabla",
+    "tableMany": "{n} tablas",
+    "fromFence": "desde fence",
+    "fromGfm": "desde GFM"
+  },
+  "promptDiff": {
+    "empty": "Pega dos prompts o respuestas para comparar.",
+    "bothSides": "Pega ambos lados.",
+    "unchanged": "{n} sin cambios"
+  },
+  "emailReply": {
+    "empty": "Pega un borrador de correo para formatear.",
+    "chars": "{n} caracteres",
+    "subject": "asunto {n}",
+    "subjectOver": "asunto excede por {n}"
+  },
+  "paste": {
+    "aiOutputCleaner": {
+      "noneRemoved": "No se eliminaron caracteres invisibles.",
+      "removedOne": "Se eliminó 1 carácter invisible.",
+      "removedMany": "Se eliminaron {n} caracteres invisibles."
+    },
+    "citationStripper": {
+      "empty": "Pega texto de IA con marcadores de cita o listas de fuentes.",
+      "none": "No se encontraron citas."
+    },
+    "aiJsonFixer": {
+      "noJson": "No se encontró JSON.",
+      "empty": "Pega salida de chat de IA que contenga JSON."
+    },
+    "meetingActions": {
+      "none": "No se encontraron action items.",
+      "empty": "Pega notas de reunión con action items."
+    },
+    "hiddenCharInspector": {
+      "none": "No se encontraron caracteres Unicode ocultos o especiales.",
+      "empty": "Pega texto para buscar Unicode invisible."
+    },
+    "aiToDocs": {
+      "clipboardDenied": "Permiso del portapapeles denegado o no disponible. Selecciona la vista previa y copia manualmente."
+    }
+  },
+  "privacyNav": "Privacidad",
+  "relatedTitle": "Herramientas relacionadas",
+  "socialPost": {
+    "empty": "Pega un borrador social para formatear."
+  },
+  "tokenCost": {
+    "empty": "Pega un prompt o completion para contar tokens.",
+    "loading": "Cargando tokenizer…"
+  },
+  "text": {
+    "pdf": {
+      "empty": "Pega texto PDF con saltos a mitad de frase.",
+      "none": "No se unieron saltos a mitad de frase."
+    },
+    "csv": {
+      "empty": "Pega CSV o texto de hoja para sanitizar.",
+      "none": "No hay datos tabulares que sanitizar.",
+      "readFailed": "No se pudo leer el archivo."
+    },
+    "columnList": {
+      "empty": "Pega una columna de valores.",
+      "none": "No hay líneas que convertir."
+    },
+    "dedupe": {
+      "empty": "Pega líneas para deduplicar u ordenar.",
+      "none": "No hay líneas que procesar."
+    },
+    "lineWrap": {
+      "empty": "Pega líneas para envolver.",
+      "none": "No hay líneas que envolver."
+    },
+    "emailPhone": {
+      "empty": "Pega texto con emails o teléfonos.",
+      "none": "No se encontraron emails ni teléfonos."
+    },
+    "url": {
+      "empty": "Pega texto con URLs.",
+      "none": "No se encontraron URLs."
+    },
+    "number": {
+      "empty": "Pega texto con números o precios.",
+      "none": "No se encontraron números."
+    }
+  },
+  "util": {
+    "timezone": {
+      "empty": "Añade ciudades para hallar horas solapadas.",
+      "maxPeople": "Máximo 8 personas.",
+      "clipboardDenied": "Permiso del portapapeles denegado o no disponible. Copia la invitación manualmente.",
+      "copyInvite": "Copiar texto de invitación"
+    },
+    "receipt": {
+      "empty": "Añade personas e importes para dividir la cuenta.",
+      "maxPeople": "Máximo 12 personas.",
+      "noParsable": "No hay líneas válidas. Prueba “12.50 Pizza”.",
+      "copySummary": "Copiar resumen"
+    }
+  },
+  "media": {
+    "imageConverter": {
+      "dropHint": "Suelta HEIC / WebP / AVIF aquí, o haz clic para elegir",
+      "cancelled": "Conversión cancelada.",
+      "converting": "Convirtiendo…",
+      "failed": "Error de conversión.",
+      "decodeError": "No se pudo decodificar la imagen. AVIF/WebP puede no estar soportado."
+    },
+    "sizeCompressor": {
+      "dropHint": "Suelta JPEG / PNG / WebP / AVIF / HEIC aquí, o haz clic",
+      "invalidTarget": "Introduce un tamaño válido, p. ej. 1.9 MB o 500 KB.",
+      "cancelled": "Compresión cancelada.",
+      "compressing": "Comprimiendo a menos de {size}…",
+      "failed": "Error de compresión.",
+      "decodeError": "No se pudo decodificar la imagen. AVIF/WebP puede no estar soportado."
+    },
+    "subtitle": {
+      "empty": "Nada que mostrar para esta entrada y modo.",
+      "noTranscript": "Aquí no se transcribe audio/vídeo. Pega una transcripción o abre .srt / .vtt / .txt.",
+      "readFailed": "No se pudo leer el archivo."
+    },
+    "grid": {
+      "ready": "Listo para dividir.",
+      "cancelled": "División cancelada.",
+      "splitting": "Dividiendo…",
+      "tilesReady": "{n} mosaicos listos",
+      "tileReadyOne": "1 mosaico listo",
+      "failed": "Error al dividir.",
+      "canvasError": "No se pudo crear el contexto del canvas.",
+      "readyLarge": "Listo para dividir · imagen grande ({n} MP); vista previa reducida."
+    },
+    "safeZone": {
+      "readFailed": "No se pudo leer el archivo.",
+      "exportFailed": "No se pudo exportar la vista previa.",
+      "pngFailed": "Error al exportar PNG.",
+      "svgUnsupported": "SVG no es compatible (ejecutable). Exporta antes a PNG/JPG/WebP.",
+      "unsupported": "Archivo no compatible. Suelta una imagen (JPG/PNG/WebP/GIF) o vídeo (MP4/WebM/MOV)."
+    }
+  },
+  "download": "Descargar"
+}

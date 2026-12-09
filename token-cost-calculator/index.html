@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Count LLM Tokens &amp; Estimate API Cost – Free &amp; Private | Tools</title>
+    <meta
+      name="description"
+      content="Count ChatGPT tokens exactly with a local tokenizer and estimate Claude and Gemini API costs from character heuristics—no upload, no API key."
+    />
+    <link rel="canonical" href="https://tools.example.com/token-cost-calculator/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Count LLM Tokens &amp; Estimate API Cost – Free &amp; Private | Tools" />
+    <meta property="og:description" content="Count LLM Tokens &amp; Estimate API Cost" />
+    <meta property="og:url" content="https://tools.example.com/token-cost-calculator/" />
+    <meta property="og:image" content="https://tools.example.com/og-default.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://tools.example.com/og-default.png" />
+    <link rel="alternate" hreflang="en" href="https://tools.example.com/token-cost-calculator/" />
+    <link rel="alternate" hreflang="de" href="https://tools.example.com/de/token-cost-calculator/" />
+    <link rel="alternate" hreflang="ja" href="https://tools.example.com/ja/token-cost-calculator/" />
+    <link rel="alternate" hreflang="es" href="https://tools.example.com/es/token-cost-calculator/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://tools.example.com/pt-br/token-cost-calculator/" />
+    <link rel="alternate" hreflang="fr" href="https://tools.example.com/fr/token-cost-calculator/" />
+    <link rel="alternate" hreflang="x-default" href="https://tools.example.com/token-cost-calculator/" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Count LLM Tokens & Estimate API Cost",
+      "description": "Count ChatGPT tokens exactly with a local tokenizer and estimate Claude and Gemini API costs from character heuristics—no upload, no API key.",
+      "url": "https://tools.example.com/token-cost-calculator/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How are ChatGPT tokens counted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OpenAI GPT-4o and GPT-4.1 style models use the o200k_base tokenizer locally via gpt-tokenizer. Counts are exact for those encodings and never leave your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are Claude and Gemini token counts estimates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Official Anthropic and Google tokenizers are not shipped in this page. Claude uses about 3.5 characters per token and Gemini about 4 characters per token as English-biased estimates, clearly labeled in the table."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the API prices update automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Prices are a dated illustrative snapshot in code (see the as-of date in the status line). Provider list prices change; treat totals as planning estimates, not invoices."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="Sidebar">
+        <a class="nav-brand" href="/">Tools</a>
+        <nav class="tool-nav" aria-label="Tools">
+          <a href="/ai-output-cleaner/">AI Output Cleaner</a>
+          <a href="/ai-to-docs-cleaner/">AI-to-Docs Cleaner</a>
+          <a href="/hidden-char-inspector/">Hidden Char Inspector</a>
+          <a href="/token-cost-calculator/" aria-current="page">Token Cost Calculator</a>
+          <a href="/ai-json-fixer/">JSON Fixer</a>
+          <a href="/citation-stripper/">Citation Stripper</a>
+          <a href="/social-post-packager/">Post Packager</a>
+          <a href="/ai-table-csv/">Table CSV</a>
+          <a href="/prompt-diff/">Prompt Diff</a>
+          <a href="/meeting-actions/">Action Items</a>
+          <a href="/email-reply-packager/">Email Packager</a>
+          <a href="/pdf-line-break-fixer/">PDF Line-Break Fixer</a>
+          <a href="/csv-sanitizer/">CSV Sanitizer</a>
+          <a href="/image-converter/">Image Converter</a>
+          <a href="/size-compressor/">Size Compressor</a>
+          <a href="/subtitle-formatter/">Subtitle Formatter</a>
+          <a href="/safe-zone-preview/">Safe-Zone Preview</a>
+          <a href="/grid-splitter/">Grid Splitter</a>
+          <a href="/timezone-overlap/">Time-Zone Overlap</a>
+          <a href="/receipt-splitter/">Receipt Splitter</a>
+          <a href="/column-list/">Column List</a>
+          <a href="/dedupe-sort/">Dedupe &amp; Sort</a>
+          <a href="/line-wrap/">Line Wrap</a>
+          <a href="/email-phone-extract/">Email &amp; Phone Extract</a>
+          <a href="/url-extract/">URL Extract</a>
+          <a href="/number-extract/">Number Extract</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+        <div class="ad-slot" aria-hidden="true">Ad slot</div>
+      </aside>
+
+      <main>
+        <div class="mobile-nav">
+          <a class="nav-brand" href="/">Tools</a>
+          <details class="mobile-nav-group" open>
+            <summary>AI paste</summary>
+            <a href="/ai-output-cleaner/">AI Cleaner</a>
+            <a href="/ai-to-docs-cleaner/">Docs Paste</a>
+            <a href="/hidden-char-inspector/">Hidden</a>
+            <a href="/token-cost-calculator/" aria-current="page">Tokens</a>
+            <a href="/ai-json-fixer/">JSON</a>
+            <a href="/citation-stripper/">Citations</a>
+            <a href="/social-post-packager/">Posts</a>
+            <a href="/ai-table-csv/">Tables</a>
+            <a href="/prompt-diff/">Diff</a>
+            <a href="/meeting-actions/">Actions</a>
+            <a href="/email-reply-packager/">Reply</a>
+          </details>
+          <details class="mobile-nav-group">
+            <summary>Text &amp; lists</summary>
+            <a href="/pdf-line-break-fixer/">PDF Breaks</a>
+            <a href="/csv-sanitizer/">CSV</a>
+            <a href="/column-list/">Cols</a>
+            <a href="/dedupe-sort/">Dedupe</a>
+            <a href="/line-wrap/">Wrap</a>
+            <a href="/email-phone-extract/">Emails</a>
+            <a href="/url-extract/">URLs</a>
+            <a href="/number-extract/">Numbers</a>
+          </details>
+          <details class="mobile-nav-group">
+            <summary>Media</summary>
+            <a href="/image-converter/">Images</a>
+            <a href="/size-compressor/">Size</a>
+            <a href="/subtitle-formatter/">Subs</a>
+            <a href="/safe-zone-preview/">Safe Zone</a>
+            <a href="/grid-splitter/">Grid</a>
+          </details>
+          <details class="mobile-nav-group">
+            <summary>Utilities</summary>
+            <a href="/timezone-overlap/">Zones</a>
+            <a href="/receipt-splitter/">Bill</a>
+          </details>
+          <a href="/privacy/">Privacy</a>
+        </div>
+
+        <header class="hero">
+          <nav class="lang-switcher" aria-label="Language"><a href="/token-cost-calculator/" class="lang-switcher__current" aria-current="true" hreflang="en">EN</a><a href="/de/token-cost-calculator/" hreflang="de">DE</a><a href="/ja/token-cost-calculator/" hreflang="ja">JA</a><a href="/es/token-cost-calculator/" hreflang="es">ES</a><a href="/pt-br/token-cost-calculator/" hreflang="pt-BR">PT</a><a href="/fr/token-cost-calculator/" hreflang="fr">FR</a></nav>
+
+          <p class="hero-brand">Tools</p>
+          <h1 class="hero-title">Count LLM Tokens &amp; Estimate API Cost</h1>
+          <p class="hero-copy">
+            Paste a prompt, count ChatGPT tokens locally, and compare Claude and Gemini API cost estimates—no upload, no API key.
+          </p>
+        </header>
+
+        <section class="tool-stage" aria-label="Token and API cost calculator">
+          <label class="field-label" for="input">Paste prompt or completion text</label>
+          <textarea
+            id="input"
+            rows="12"
+            placeholder="Paste a system prompt, user message, or draft completion…"
+            spellcheck="false"
+          ></textarea>
+
+          <div class="options-block">
+            <label class="field-label" for="output-tokens">Expected completion tokens</label>
+            <div class="token-output-row">
+              <input
+                type="number"
+                id="output-tokens"
+                min="0"
+                step="1"
+                value="0"
+                inputmode="numeric"
+              />
+              <div class="token-quick" role="group" aria-label="Set completion from input tokens">
+                <button type="button" class="btn-secondary" id="out-25" disabled>25%</button>
+                <button type="button" class="btn-secondary" id="out-50" disabled>50%</button>
+                <button type="button" class="btn-secondary" id="out-100" disabled>100%</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn-secondary" id="clear">Clear</button>
+            <button type="button" class="btn-primary" id="copy-summary" disabled>
+              Copy Summary
+            </button>
+          </div>
+
+          <p class="meta" id="meta" aria-live="polite"></p>
+
+          <div class="inventory-panel cost-panel" id="cost-panel" hidden>
+            <h2 class="inventory-title">Model comparison</h2>
+            <table class="inventory-table cost-table" id="cost-table">
+              <thead>
+                <tr>
+                  <th scope="col">Provider</th>
+                  <th scope="col">Model</th>
+                  <th scope="col">Tokens</th>
+                  <th scope="col">Input $</th>
+                  <th scope="col">Output $</th>
+                  <th scope="col">Total $</th>
+                  <th scope="col">Precision</th>
+                </tr>
+              </thead>
+              <tbody id="cost-body"></tbody>
+            </table>
+          </div>
+
+          <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
+          <p class="trust">
+            Runs entirely in your browser. Prompt text never leaves this device.
+          </p>
+        </section>
+
+        <section class="guide" aria-labelledby="guide-title">
+          <h2 id="guide-title">How it works</h2>
+          <p>
+            Paste prompt text and optionally set expected completion tokens. OpenAI GPT-4o-family counts use the local o200k tokenizer. Claude and Gemini rows use character-based estimates and are labeled Estimate in the table.
+          </p>
+          <p>
+            Costs multiply tokens by a dated illustrative USD-per-million price list—useful for planning, not billing. Clean messy AI paste first with
+            <a href="/ai-output-cleaner/">AI Output Cleaner</a>
+            or inspect invisible characters with
+            <a href="/hidden-char-inspector/">Hidden Char Inspector</a>.
+          </p>
+          <h3>Privacy</h3>
+          <p>
+            Tokenization and cost math stay in your browser. There is no upload and no provider API call.
+          </p>
+          <h3>How are ChatGPT tokens counted?</h3>
+          <p>
+            OpenAI GPT-4o and GPT-4.1 style models use the o200k_base tokenizer locally via gpt-tokenizer. Counts are exact for those encodings and never leave your browser.
+          </p>
+          <h3>Why are Claude and Gemini token counts estimates?</h3>
+          <p>
+            Official Anthropic and Google tokenizers are not shipped in this page. Claude uses about 3.5 characters per token and Gemini about 4 characters per token as English-biased estimates, clearly labeled in the table.
+          </p>
+          <h3>Do the API prices update automatically?</h3>
+          <p>
+            No. Prices are a dated illustrative snapshot in code (see the as-of date in the status line). Provider list prices change; treat totals as planning estimates, not invoices.
+          </p>
+                                                                                                                                                              <div class="related-tools"><h3>Related tools</h3><ul>
+<li><a href="/ai-output-cleaner/">AI Output Cleaner</a></li>
+<li><a href="/ai-json-fixer/">JSON Fixer</a></li>
+</ul></div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/token-cost-calculator.ts"></script>
+  </body>
+</html>
