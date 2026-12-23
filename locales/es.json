@@ -125,11 +125,11 @@
     },
     "ai-to-docs-cleaner": {
       "side": "AI-to-Docs Limpiador",
-      "mobile": "Docs Paste"
+      "mobile": "Docs"
     },
     "hidden-char-inspector": {
       "side": "Hidden Char Inspector",
-      "mobile": "Hidden"
+      "mobile": "Ocultos"
     },
     "token-cost-calculator": {
       "side": "Token Cost Calculadora",
@@ -141,31 +141,31 @@
     },
     "citation-stripper": {
       "side": "Citation Stripper",
-      "mobile": "Citations"
+      "mobile": "Citas"
     },
     "social-post-packager": {
       "side": "Post Empaquetador",
-      "mobile": "Posts"
+      "mobile": "Publicaciones"
     },
     "ai-table-csv": {
       "side": "Table CSV",
-      "mobile": "Tables"
+      "mobile": "Tablas"
     },
     "prompt-diff": {
       "side": "Prompt Diff",
-      "mobile": "Diff"
+      "mobile": "Diferencia"
     },
     "meeting-actions": {
       "side": "Action Items",
-      "mobile": "Actions"
+      "mobile": "Acciones"
     },
     "email-reply-packager": {
       "side": "Email Empaquetador",
-      "mobile": "Reply"
+      "mobile": "Respuesta"
     },
     "pdf-line-break-fixer": {
       "side": "PDF Line-Break Corrector",
-      "mobile": "PDF Breaks"
+      "mobile": "Saltos PDF"
     },
     "csv-sanitizer": {
       "side": "CSV Sanitizador",
@@ -173,47 +173,47 @@
     },
     "image-converter": {
       "side": "Image Conversor",
-      "mobile": "Images"
+      "mobile": "Imágenes"
     },
     "size-compressor": {
       "side": "Size Compresor",
-      "mobile": "Size"
+      "mobile": "Tamaño"
     },
     "subtitle-formatter": {
       "side": "Subtitle Formateador",
-      "mobile": "Subs"
+      "mobile": "Subtítulos"
     },
     "safe-zone-preview": {
       "side": "Safe-Zone Vista previa",
-      "mobile": "Safe Zone"
+      "mobile": "Zona segura"
     },
     "grid-splitter": {
       "side": "Grid Divisor",
-      "mobile": "Grid"
+      "mobile": "Cuadrícula"
     },
     "timezone-overlap": {
       "side": "Time-Zone Solapamiento",
-      "mobile": "Zones"
+      "mobile": "Zonas"
     },
     "receipt-splitter": {
       "side": "Receipt Divisor",
-      "mobile": "Bill"
+      "mobile": "Cuenta"
     },
     "column-list": {
       "side": "Column List",
-      "mobile": "Cols"
+      "mobile": "Columnas"
     },
     "dedupe-sort": {
       "side": "Dedupe & Sort",
-      "mobile": "Dedupe"
+      "mobile": "Duplicados"
     },
     "line-wrap": {
       "side": "Line Wrap",
-      "mobile": "Wrap"
+      "mobile": "Ajuste"
     },
     "email-phone-extract": {
       "side": "Email & Phone Extraer",
-      "mobile": "Emails"
+      "mobile": "Correos"
     },
     "url-extract": {
       "side": "URL Extraer",
@@ -221,7 +221,7 @@
     },
     "number-extract": {
       "side": "Number Extraer",
-      "mobile": "Numbers"
+      "mobile": "Números"
     }
   },
   "tools": {

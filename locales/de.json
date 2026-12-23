@@ -121,19 +121,19 @@
   "navLocalized": {
     "ai-output-cleaner": {
       "side": "AI Output Cleaner",
-      "mobile": "AI Cleaner"
+      "mobile": "Bereinigen"
     },
     "ai-to-docs-cleaner": {
       "side": "AI-zu-Docs Cleaner",
-      "mobile": "Docs Paste"
+      "mobile": "Docs"
     },
     "hidden-char-inspector": {
       "side": "Hidden Char Inspector",
-      "mobile": "Hidden"
+      "mobile": "Versteckt"
     },
     "token-cost-calculator": {
       "side": "Token-Kostenrechner",
-      "mobile": "Tokens"
+      "mobile": "Token"
     },
     "ai-json-fixer": {
       "side": "JSON Fixer",
@@ -145,7 +145,7 @@
     },
     "social-post-packager": {
       "side": "Post Packager",
-      "mobile": "Posts"
+      "mobile": "Beiträge"
     },
     "ai-table-csv": {
       "side": "Table CSV",
@@ -153,19 +153,19 @@
     },
     "prompt-diff": {
       "side": "Prompt Diff",
-      "mobile": "Diff"
+      "mobile": "Vergleich"
     },
     "meeting-actions": {
       "side": "Action Items",
-      "mobile": "Actions"
+      "mobile": "Aktionen"
     },
     "email-reply-packager": {
       "side": "Email Packager",
-      "mobile": "Reply"
+      "mobile": "Antwort"
     },
     "pdf-line-break-fixer": {
       "side": "PDF-Zeilenumbruch",
-      "mobile": "PDF Breaks"
+      "mobile": "PDF-Umbruch"
     },
     "csv-sanitizer": {
       "side": "CSV Sanitizer",
@@ -181,15 +181,15 @@
     },
     "subtitle-formatter": {
       "side": "Untertitel-Formatter",
-      "mobile": "Subs"
+      "mobile": "Untertitel"
     },
     "safe-zone-preview": {
       "side": "Safe-Zone Preview",
-      "mobile": "Safe Zone"
+      "mobile": "Schutzzone"
     },
     "grid-splitter": {
       "side": "Grid Splitter",
-      "mobile": "Grid"
+      "mobile": "Raster"
     },
     "timezone-overlap": {
       "side": "Zeitzonen-Overlap",
@@ -205,11 +205,11 @@
     },
     "dedupe-sort": {
       "side": "Dedupe & Sort",
-      "mobile": "Dedupe"
+      "mobile": "Dubletten"
     },
     "line-wrap": {
       "side": "Zeilen umschließen",
-      "mobile": "Wrap"
+      "mobile": "Umbruch"
     },
     "email-phone-extract": {
       "side": "E-Mail & Telefon",

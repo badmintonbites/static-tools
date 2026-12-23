@@ -125,11 +125,11 @@
     },
     "ai-to-docs-cleaner": {
       "side": "AI-to-Docs Nettoyeur",
-      "mobile": "Docs Paste"
+      "mobile": "Docs"
     },
     "hidden-char-inspector": {
       "side": "Hidden Char Inspector",
-      "mobile": "Hidden"
+      "mobile": "Masqués"
     },
     "token-cost-calculator": {
       "side": "Token Cost Calculateur",
@@ -145,15 +145,15 @@
     },
     "social-post-packager": {
       "side": "Post Packager",
-      "mobile": "Posts"
+      "mobile": "Publications"
     },
     "ai-table-csv": {
       "side": "Table CSV",
-      "mobile": "Tables"
+      "mobile": "Tableaux"
     },
     "prompt-diff": {
       "side": "Prompt Diff",
-      "mobile": "Diff"
+      "mobile": "Écart"
     },
     "meeting-actions": {
       "side": "Action Items",
@@ -161,11 +161,11 @@
     },
     "email-reply-packager": {
       "side": "Email Packager",
-      "mobile": "Reply"
+      "mobile": "Réponse"
     },
     "pdf-line-break-fixer": {
       "side": "PDF Line-Break Correcteur",
-      "mobile": "PDF Breaks"
+      "mobile": "Sauts PDF"
     },
     "csv-sanitizer": {
       "side": "CSV Sanitizer",
@@ -177,43 +177,43 @@
     },
     "size-compressor": {
       "side": "Size Compresseur",
-      "mobile": "Size"
+      "mobile": "Taille"
     },
     "subtitle-formatter": {
       "side": "Subtitle Formateur",
-      "mobile": "Subs"
+      "mobile": "Sous-titres"
     },
     "safe-zone-preview": {
       "side": "Safe-Zone Aperçu",
-      "mobile": "Safe Zone"
+      "mobile": "Zone sûre"
     },
     "grid-splitter": {
       "side": "Grid Découpeur",
-      "mobile": "Grid"
+      "mobile": "Grille"
     },
     "timezone-overlap": {
       "side": "Time-Zone Chevauchement",
-      "mobile": "Zones"
+      "mobile": "Fuseaux"
     },
     "receipt-splitter": {
       "side": "Receipt Découpeur",
-      "mobile": "Bill"
+      "mobile": "Addition"
     },
     "column-list": {
       "side": "Column List",
-      "mobile": "Cols"
+      "mobile": "Colonnes"
     },
     "dedupe-sort": {
       "side": "Dedupe & Sort",
-      "mobile": "Dedupe"
+      "mobile": "Doublons"
     },
     "line-wrap": {
       "side": "Line Wrap",
-      "mobile": "Wrap"
+      "mobile": "Retour"
     },
     "email-phone-extract": {
       "side": "Email & Phone Extraire",
-      "mobile": "Emails"
+      "mobile": "E-mails"
     },
     "url-extract": {
       "side": "URL Extraire",
@@ -221,7 +221,7 @@
     },
     "number-extract": {
       "side": "Number Extraire",
-      "mobile": "Numbers"
+      "mobile": "Nombres"
     }
   },
   "tools": {
