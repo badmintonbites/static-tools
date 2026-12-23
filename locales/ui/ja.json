@@ -52,6 +52,15 @@
     }
   },
   "privacyNav": "プライバシー",
+  "toolsNav": "ツール",
+  "homePaste": "貼り付け。",
+  "homeLede": "この端末にとどまります。",
+  "homePlaceholder": "テキスト、表、またはファイル",
+  "homePasteLabel": "テキストを貼るかファイルをドロップ",
+  "homeNothingUploaded": "アップロードしません。",
+  "homeSample": "サンプルを貼る",
+  "footDevice": "この端末で動作します。",
+  "footNothingUploaded": "アップロードしません。",
   "relatedTitle": "関連ツール",
   "socialPost": {
     "empty": "整形するSNS下書きを貼り付けてください。"

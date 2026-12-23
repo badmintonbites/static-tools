@@ -12,6 +12,7 @@ import {
 } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { createInstrumentChrome } from "./instrument-chrome.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const catalog = JSON.parse(
@@ -23,17 +24,17 @@ const origin = JSON.parse(
 
 const LOCALES = ["en", "de", "ja", "es", "pt-br", "fr"];
 const LOCALE_META = {
-  en: { htmlLang: "en", hreflang: "en", pathPrefix: "", titleSuffix: "Free & Private | Tools" },
-  de: { htmlLang: "de", hreflang: "de", pathPrefix: "de", titleSuffix: "Kostenlos & Privat | Tools" },
-  ja: { htmlLang: "ja", hreflang: "ja", pathPrefix: "ja", titleSuffix: "無料・プライベート | Tools" },
-  es: { htmlLang: "es", hreflang: "es", pathPrefix: "es", titleSuffix: "Gratis y privado | Tools" },
+  en: { htmlLang: "en", hreflang: "en", pathPrefix: "", titleSuffix: "Free & Private | LocalPaste" },
+  de: { htmlLang: "de", hreflang: "de", pathPrefix: "de", titleSuffix: "Kostenlos & Privat | LocalPaste" },
+  ja: { htmlLang: "ja", hreflang: "ja", pathPrefix: "ja", titleSuffix: "無料・プライベート | LocalPaste" },
+  es: { htmlLang: "es", hreflang: "es", pathPrefix: "es", titleSuffix: "Gratis y privado | LocalPaste" },
   "pt-br": {
     htmlLang: "pt-BR",
     hreflang: "pt-BR",
     pathPrefix: "pt-br",
-    titleSuffix: "Grátis e privado | Tools",
+    titleSuffix: "Grátis e privado | LocalPaste",
   },
-  fr: { htmlLang: "fr", hreflang: "fr", pathPrefix: "fr", titleSuffix: "Gratuit et privé | Tools" },
+  fr: { htmlLang: "fr", hreflang: "fr", pathPrefix: "fr", titleSuffix: "Gratuit et privé | LocalPaste" },
 };
 
 const SWITCHER_LABELS = {
@@ -108,16 +109,147 @@ function toolLink(localeId, tool, currentSlug, mobile, packs, shipped) {
   return `<a href="${href}"${current}>${escapeHtml(label)}</a>`;
 }
 
+const CATEGORY_ORDER = ["ai", "text", "media", "util"];
+
+function categoryLabels(packs, localeId) {
+  const pack = packs[localeId] || packs.en;
+  return (
+    pack.ui?.categories ||
+    catalog.categories || {
+      ai: "AI paste",
+      text: "Text & lists",
+      media: "Media",
+      util: "Utilities",
+    }
+  );
+}
+
+function toolsByCategory() {
+  const byCat = Object.fromEntries(CATEGORY_ORDER.map((c) => [c, []]));
+  for (const tool of catalog.tools) {
+    const cat = tool.category || "util";
+    (byCat[cat] || byCat.util).push(tool);
+  }
+  return byCat;
+}
+
+function hubCardMeta(localeId, tool, packs) {
+  const pack = packs[localeId] || packs.en;
+  const card = pack.hub?.cards?.[tool.slug];
+  const title = card?.title || tool.hubTitle || tool.navSide;
+  let blurb = card?.blurb || "";
+  if (!blurb || blurb === title) {
+    blurb =
+      tool.hubBlurb ||
+      pack.tools?.[tool.slug]?.description ||
+      card?.blurb ||
+      "";
+  }
+  return { title, blurb };
+}
+
+function renderHubSections(localeId, packs, shipped, options = {}) {
+  const { includeMeta = false } = options;
+  const cats = categoryLabels(packs, localeId);
+  const byCat = toolsByCategory();
+  const pack = packs[localeId] || packs.en;
+  const sections = [];
+  for (const cat of CATEGORY_ORDER) {
+    const tools = (byCat[cat] || []).filter(
+      (t) => localeId === "en" || shipped.includes(t.slug),
+    );
+    if (!tools.length) continue;
+    const items = tools
+      .map((tool) => {
+        const { title, blurb } = hubCardMeta(localeId, tool, packs);
+        const href =
+          localeId === "en" || shipped.includes(tool.slug)
+            ? toolPath(localeId, tool.slug)
+            : `/${tool.slug}/`;
+        return `          <li>
+            <a href="${href}">
+              <strong>${escapeHtml(title)}</strong>
+              <span>${escapeHtml(blurb)}</span>
+            </a>
+          </li>`;
+      })
+      .join("\n");
+    sections.push(
+      `        <section class="hub-section" aria-labelledby="hub-cat-${cat}">
+          <h2 class="hub-section__title" id="hub-cat-${cat}">${escapeHtml(cats[cat] || cat)}</h2>
+          <ul class="hub-list">
+${items}
+          </ul>
+        </section>`,
+    );
+  }
+  if (includeMeta) {
+    const moreTitle =
+      pack.ui?.moreNav ||
+      ({
+        en: "More",
+        de: "Mehr",
+        ja: "その他",
+        es: "Más",
+        "pt-br": "Mais",
+        fr: "Plus",
+      }[localeId] || "More");
+    const privacyLabel = pack.ui?.privacyNav || "Privacy";
+    const privacyBlurb =
+      pack.ui?.privacyHubBlurb ||
+      "How on-device processing works on LocalPaste.";
+    const localesBlurb =
+      pack.ui?.localesHubBlurb ||
+      "Browse the same tools in Deutsch, 日本語, Español, Português (Brasil), and Français.";
+    const localeLinks = LOCALES.filter((id) => id !== "en")
+      .map((id) => {
+        const label = SWITCHER_LABELS[id];
+        return `<a href="${hubPath(id)}">${escapeHtml(label)}</a>`;
+      })
+      .join(" · ");
+    sections.push(
+      `        <section class="hub-section hub-section--meta" aria-labelledby="hub-cat-more">
+          <h2 class="hub-section__title" id="hub-cat-more">${escapeHtml(moreTitle)}</h2>
+          <ul class="hub-list">
+          <li>
+            <a href="/privacy/">
+              <strong>${escapeHtml(privacyLabel)}</strong>
+              <span>${escapeHtml(privacyBlurb)}</span>
+            </a>
+          </li>
+          <li>
+            <div class="hub-meta-card">
+              <strong>${escapeHtml(pack.hub?.h1 || "Localized tools")}</strong>
+              <span>${escapeHtml(localesBlurb)}</span>
+              <p class="hub-meta-card__langs">${localeLinks}</p>
+            </div>
+          </li>
+          </ul>
+        </section>`,
+    );
+  }
+  return sections.join("\n\n");
+}
+
 function renderNav(localeId, currentSlug, mobile, packs, shipped) {
   const pack = packs[localeId] || packs.en;
   if (mobile) {
     return renderMobileNav(localeId, currentSlug, packs, shipped);
   }
+  const cats = categoryLabels(packs, localeId);
+  const byCat = toolsByCategory();
   const lines = [];
-  for (const tool of catalog.tools) {
+  for (const cat of CATEGORY_ORDER) {
+    const tools = byCat[cat] || [];
+    if (!tools.length) continue;
     lines.push(
-      `          ${toolLink(localeId, tool, currentSlug, false, packs, shipped)}`,
+      `          <p class="tool-nav__cat">${escapeHtml(cats[cat] || cat)}</p>`,
     );
+    for (const tool of tools) {
+      lines.push(
+        `          ${toolLink(localeId, tool, currentSlug, false, packs, shipped)}`,
+      );
+    }
   }
   lines.push(
     `          <a href="/privacy/">${escapeHtml(pack.ui?.privacyNav || "Privacy")}</a>`,
@@ -127,20 +259,10 @@ function renderNav(localeId, currentSlug, mobile, packs, shipped) {
 
 function renderMobileNav(localeId, currentSlug, packs, shipped) {
   const pack = packs[localeId] || packs.en;
-  const cats = pack.ui?.categories || {
-    ai: "AI paste",
-    text: "Text & lists",
-    media: "Media",
-    util: "Utilities",
-  };
-  const order = ["ai", "text", "media", "util"];
-  const byCat = Object.fromEntries(order.map((c) => [c, []]));
-  for (const tool of catalog.tools) {
-    const cat = tool.category || "util";
-    (byCat[cat] || byCat.util).push(tool);
-  }
+  const cats = categoryLabels(packs, localeId);
+  const byCat = toolsByCategory();
   const blocks = [];
-  for (const cat of order) {
+  for (const cat of CATEGORY_ORDER) {
     const tools = byCat[cat] || [];
     if (!tools.length) continue;
     const open = tools.some((t) => t.slug === currentSlug) ? " open" : "";
@@ -161,12 +283,11 @@ function renderMobileNav(localeId, currentSlug, packs, shipped) {
 }
 
 function renderLangSwitcher(localeId, slug, shipped) {
-  if (!shipped.includes(slug) && localeId === "en") {
-    // EN-only tools: switcher points locale → hub
-  }
   const items = LOCALES.map((id) => {
     let href;
-    if (shipped.includes(slug)) {
+    if (!slug) {
+      href = hubPath(id);
+    } else if (shipped.includes(slug)) {
       href = toolPath(id, slug);
     } else if (id === "en") {
       href = `/${slug}/`;
@@ -249,7 +370,7 @@ function analyticsSnippet() {
   }
 }
 
-function patchEnglishPage(slug, packs, shipped) {
+function patchEnglishPage(slug, packs, shipped, chrome) {
   const path = join(root, slug, "index.html");
   if (!existsSync(path)) {
     return;
@@ -294,25 +415,7 @@ function patchEnglishPage(slug, packs, shipped) {
   // Ensure title matches
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(title)}</title>`);
 
-  // Nav rewrite
-  const sideNav = renderNav("en", slug, false, packs, shipped);
-  const mobNav = renderNav("en", slug, true, packs, shipped);
-  html = html.replace(
-    /(<nav class="tool-nav"[^>]*>)([\s\S]*?)(<\/nav>)/,
-    `$1\n${sideNav}\n        $3`,
-  );
-  html = html.replace(
-    /(<div class="mobile-nav">\s*<a class="nav-brand"[^>]*>[\s\S]*?<\/a>)([\s\S]*?)(<\/div>)/,
-    `$1\n${mobNav}\n        $3`,
-  );
-
-  // Lang switcher after hero-brand or before hero-title
   html = html.replace(/<nav class="lang-switcher"[\s\S]*?<\/nav>\s*/g, "");
-  const switcher = renderLangSwitcher("en", slug, shipped);
-  html = html.replace(
-    /(<header class="hero">)/,
-    `$1\n          ${switcher}\n`,
-  );
 
   // Related tools before </section> of guide or after trust
   html = html.replace(/<div class="related-tools"[\s\S]*?<\/div>\s*/g, "");
@@ -339,11 +442,15 @@ function patchEnglishPage(slug, packs, shipped) {
   );
   html = html.replace(/"@type"\s*:\s*"WebApplication"/g, '"@type": "SoftwareApplication"');
 
+  let inner = chrome.extractMainInner(html);
+  inner = chrome.applyEnglishToolCopy(inner, slug);
+  html = chrome.applyInstrumentShell(html, "en", slug, packs, shipped, inner);
+
   writeFileSync(path, html);
   console.log(`patched en/${slug}/`);
 }
 
-function patchEnglishHub(packs, shipped) {
+function patchEnglishHub(packs, shipped, chrome) {
   const path = join(root, "index.html");
   if (!existsSync(path)) {
     return;
@@ -361,7 +468,7 @@ function patchEnglishHub(packs, shipped) {
 
   const title =
     html.match(/<title>\s*([\s\S]*?)\s*<\/title>/)?.[1]?.replace(/\s+/g, " ").trim() ||
-    "Tools";
+    "LocalPaste";
   const description =
     html.match(/<meta\b[^>]*\bname="description"[^>]*\bcontent="([^"]*)"/)?.[1] || "";
   const seo = headSeo({
@@ -383,16 +490,11 @@ function patchEnglishHub(packs, shipped) {
     `$1\n${inject}`,
   );
 
-  const sideNav = renderNav("en", "", false, packs, shipped);
-  const mobNav = renderNav("en", "", true, packs, shipped);
-  html = html.replace(
-    /(<nav class="tool-nav"[^>]*>)([\s\S]*?)(<\/nav>)/,
-    `$1\n${sideNav}\n        $3`,
-  );
-  html = html.replace(
-    /(<div class="mobile-nav">\s*<a class="nav-brand"[^>]*>[\s\S]*?<\/a>)([\s\S]*?)(<\/div>)/,
-    `$1\n${mobNav}\n        $3`,
-  );
+  const guide = chrome.extractGuide(html);
+  const mainInner = chrome.renderHomeMain("en", packs, shipped, guide, {
+    includeMeta: true,
+  });
+  html = chrome.applyInstrumentShell(html, "en", "", packs, shipped, mainInner);
 
   writeFileSync(path, html);
   console.log("patched en hub /");
@@ -452,11 +554,12 @@ function writeViteEntries(shipped) {
   console.log("wrote locale-entries.json");
 }
 
-function writePrivacyPage(packs) {
-  const title = "Privacy – Free & Private | Tools";
+function writePrivacyPage(packs, chrome) {
+  const title = "Privacy – Free & Private | LocalPaste";
   const canonical = abs("/privacy/");
   const ogImage = abs("/og-default.png");
   const analytics = analyticsSnippet();
+  const shipped = localizedSlugs(packs);
   let analyticsCopy =
     "No analytics script is injected while <code>analytics.json</code> has <code>enabled: false</code> (the default). There is no cookie banner for analytics in that state.";
   try {
@@ -475,7 +578,7 @@ function writePrivacyPage(packs) {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>${escapeHtml(title)}</title>
-    <meta name="description" content="How Tools processes paste and files: on-device by default, no upload for these utilities, and how site origin / ads placeholders work." />
+    <meta name="description" content="How LocalPaste processes paste and files: on-device by default, no upload for these utilities." />
     <link rel="canonical" href="${canonical}" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="${escapeHtml(title)}" />
@@ -486,36 +589,29 @@ function writePrivacyPage(packs) {
     <meta name="twitter:image" content="${ogImage}" />
 ${analytics ? `${analytics}\n` : ""}  </head>
   <body>
-    <div class="shell">
-      <aside class="sidebar" aria-label="Sidebar">
-        <a class="nav-brand" href="/">Tools</a>
-        <nav class="tool-nav" aria-label="Tools">
-${renderNav("en", "", false, packs, localizedSlugs(packs))}
-        </nav>
-      </aside>
-      <main>
-        <div class="mobile-nav">
-          <a class="nav-brand" href="/">Tools</a>
-${renderNav("en", "", true, packs, localizedSlugs(packs))}
-        </div>
-        <header class="hero">
-          <p class="hero-brand">Tools</p>
-          <h1 class="hero-title">Privacy</h1>
-          <p class="hero-copy">These utilities are built to run in your browser. Paste and local files are processed on-device for the tools themselves.</p>
-        </header>
+${chrome.wrapSite(
+    "en",
+    "privacy",
+    packs,
+    shipped,
+    `        <a class="skip-link" href="#main-content">Skip to content</a>
+        <article class="plain" id="main-content">
+          <p class="kicker">Privacy</p>
+          <h1>Your paste stays here.</h1>
+          <p>These utilities run in your browser. Paste and local files are processed on-device for the tools themselves.</p>
+        </article>
         <section class="guide" aria-labelledby="guide-title">
           <h2 id="guide-title">What stays on your device</h2>
           <p>Tool logic (cleaners, extractors, converters, calculators) runs client-side. There is no upload step required to use a tool’s core feature.</p>
           <h3>Ads</h3>
-          <p>Pages may show labeled ad placeholders. A real ad network is not wired in this build. If third-party ads are enabled later, this page will describe what loads.</p>
+          <p>This site does not show ads and does not load ad-network scripts.</p>
           <h3>Site origin</h3>
           <p>Canonical, Open Graph, and hreflang URLs currently use the configured <code>SITE_ORIGIN</code> (default <code>${escapeHtml(origin)}</code>). Replace it in <code>site-origin.json</code> before production.</p>
           <h3>Analytics</h3>
           <p>${analyticsCopy}</p>
-          <p><a href="/">Back to all tools</a></p>
-        </section>
-      </main>
-    </div>
+          <p><a href="/">Back to paste</a></p>
+        </section>`,
+  )}
     <script type="module" src="/src/hub.ts"></script>
   </body>
 </html>
@@ -544,6 +640,17 @@ async function main() {
       };
       packs[id].ui.privacyNav = map[id] || "Privacy";
     }
+    if (!packs[id].ui.toolsNav) {
+      const map = {
+        en: "Tools",
+        de: "Werkzeuge",
+        ja: "ツール",
+        es: "Herramientas",
+        "pt-br": "Ferramentas",
+        fr: "Outils",
+      };
+      packs[id].ui.toolsNav = map[id] || "Tools";
+    }
     if (!packs[id].ui.relatedTitle) {
       const map = {
         en: "Related tools",
@@ -560,10 +667,18 @@ async function main() {
   const shipped = localizedSlugs(packs);
   console.log("shipped localized tools:", shipped.join(", ") || "(none)");
 
-  writePrivacyPage(packs);
-  patchEnglishHub(packs, shipped);
+  const chrome = createInstrumentChrome({
+    catalog,
+    escapeHtml,
+    toolPath,
+    hubPath,
+    renderLangSwitcher,
+  });
+
+  writePrivacyPage(packs, chrome);
+  patchEnglishHub(packs, shipped, chrome);
   for (const tool of catalog.tools) {
-    patchEnglishPage(tool.slug, packs, shipped);
+    patchEnglishPage(tool.slug, packs, shipped, chrome);
   }
 
   // Delegate locale HTML emission to generate-locale-pages core by spawning updated inline
@@ -583,10 +698,12 @@ async function main() {
     toolPath,
     hubPath,
     renderNav,
+    renderHubSections,
     renderLangSwitcher,
     renderRelated,
     headSeo,
     analyticsSnippet,
+    chrome,
   });
 
   writeSitemap(shipped);

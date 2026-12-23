@@ -1,14 +1,10 @@
-import "@fontsource/manrope/400.css";
-import "@fontsource/manrope/600.css";
-import "@fontsource/manrope/700.css";
-import "@fontsource/syne/700.css";
+import "./chrome";
 import {
   packageEmailReply,
   SOFT_CHAR_COUNT,
   type EmailPreset,
 } from "./lib/emailReplyPackager";
 import { formatSoftPaste, getUiMessages } from "./lib/uiMessages";
-import "./styles/main.css";
 
 const ui = getUiMessages();
 const input = document.querySelector<HTMLTextAreaElement>("#input");

@@ -3,269 +3,137 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kostenlose lokale Browser-Tools – Kostenlos &amp; Privat | Tools</title>
+    <title>Kostenlose lokale Browser-Tools – Kostenlos &amp; Privat | LocalPaste</title>
     <meta name="description" content="Lokalisierte, private On-Device-Tools für KI-Paste, Textlisten, Medien und Utilities—ohne Upload." />
-    <link rel="canonical" href="https://tools.example.com/de/" />
-    <link rel="alternate" hreflang="en" href="https://tools.example.com/" />
-    <link rel="alternate" hreflang="de" href="https://tools.example.com/de/" />
-    <link rel="alternate" hreflang="ja" href="https://tools.example.com/ja/" />
-    <link rel="alternate" hreflang="es" href="https://tools.example.com/es/" />
-    <link rel="alternate" hreflang="pt-BR" href="https://tools.example.com/pt-br/" />
-    <link rel="alternate" hreflang="fr" href="https://tools.example.com/fr/" />
-    <link rel="alternate" hreflang="x-default" href="https://tools.example.com/" />
+    <link rel="canonical" href="https://localpaste.com/de/" />
+    <link rel="alternate" hreflang="en" href="https://localpaste.com/" />
+    <link rel="alternate" hreflang="de" href="https://localpaste.com/de/" />
+    <link rel="alternate" hreflang="ja" href="https://localpaste.com/ja/" />
+    <link rel="alternate" hreflang="es" href="https://localpaste.com/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://localpaste.com/pt-br/" />
+    <link rel="alternate" hreflang="fr" href="https://localpaste.com/fr/" />
+    <link rel="alternate" hreflang="x-default" href="https://localpaste.com/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Kostenlose lokale Browser-Tools – Kostenlos &amp; Privat | Tools" />
+    <meta property="og:title" content="Kostenlose lokale Browser-Tools – Kostenlos &amp; Privat | LocalPaste" />
     <meta property="og:description" content="Lokalisierte, private On-Device-Tools für KI-Paste, Textlisten, Medien und Utilities—ohne Upload." />
-    <meta property="og:url" content="https://tools.example.com/de/" />
-    <meta property="og:image" content="https://tools.example.com/og-default.png" />
+    <meta property="og:url" content="https://localpaste.com/de/" />
+    <meta property="og:image" content="https://localpaste.com/og-default.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://tools.example.com/og-default.png" />
+    <meta name="twitter:image" content="https://localpaste.com/og-default.png" />
   </head>
   <body>
-    <div class="shell">
-      <aside class="sidebar" aria-label="Sidebar">
-        <a class="nav-brand" href="/de/">Tools</a>
-        <nav class="tool-nav" aria-label="Tools">
-          <a href="/de/ai-output-cleaner/">AI Output Cleaner</a>
-          <a href="/de/ai-to-docs-cleaner/">AI-zu-Docs Cleaner</a>
-          <a href="/de/hidden-char-inspector/">Hidden Char Inspector</a>
-          <a href="/de/token-cost-calculator/">Token-Kostenrechner</a>
-          <a href="/de/ai-json-fixer/">JSON Fixer</a>
-          <a href="/de/citation-stripper/">Zitations-Entferner</a>
-          <a href="/de/social-post-packager/">Post Packager</a>
-          <a href="/de/ai-table-csv/">Table CSV</a>
-          <a href="/de/prompt-diff/">Prompt Diff</a>
-          <a href="/de/meeting-actions/">Action Items</a>
-          <a href="/de/email-reply-packager/">Email Packager</a>
-          <a href="/de/pdf-line-break-fixer/">PDF-Zeilenumbruch</a>
-          <a href="/de/csv-sanitizer/">CSV Sanitizer</a>
-          <a href="/de/image-converter/">Bildkonverter</a>
-          <a href="/de/size-compressor/">Größen-Kompressor</a>
-          <a href="/de/subtitle-formatter/">Untertitel-Formatter</a>
-          <a href="/de/safe-zone-preview/">Safe-Zone Preview</a>
-          <a href="/de/grid-splitter/">Grid Splitter</a>
-          <a href="/de/timezone-overlap/">Zeitzonen-Overlap</a>
-          <a href="/de/receipt-splitter/">Beleg-Splitter</a>
-          <a href="/de/column-list/">Spaltenliste</a>
-          <a href="/de/dedupe-sort/">Dedupe &amp; Sort</a>
-          <a href="/de/line-wrap/">Zeilen umschließen</a>
-          <a href="/de/email-phone-extract/">E-Mail &amp; Telefon</a>
-          <a href="/de/url-extract/">URL-Extraktor</a>
-          <a href="/de/number-extract/">Zahlen-Extraktor</a>
-          <a href="/privacy/">Datenschutz</a>
-        </nav>
-        <div class="ad-slot" aria-hidden="true">Ad slot</div>
-      </aside>
+    <div class="site">
+    <header class="chrome">
+      <a class="brand" href="/de/">LocalPaste</a>
+      <div class="chrome-actions">
+        <nav class="lang-switcher" aria-label="Language"><a href="/" hreflang="en">EN</a><a href="/de/" class="lang-switcher__current" aria-current="true" hreflang="de">DE</a><a href="/ja/" hreflang="ja">JA</a><a href="/es/" hreflang="es">ES</a><a href="/pt-br/" hreflang="pt-BR">PT</a><a href="/fr/" hreflang="fr">FR</a></nav>
+        <a class="ghost" href="/privacy/">Datenschutz</a>
+        <button type="button" class="ghost" data-tools aria-expanded="false" aria-controls="tools-sheet">Werkzeuge</button>
+      </div>
+    </header>
+    <nav class="tools-sheet" id="tools-sheet" aria-label="Werkzeuge">
+      <div class="tool-grid">
+        <p class="tool-group">Text</p>
+        <a href="/de/ai-output-cleaner/">AI Cleaner</a>
+        <a href="/de/ai-to-docs-cleaner/">Docs Paste</a>
+        <a href="/de/hidden-char-inspector/">Hidden</a>
+        <a href="/de/token-cost-calculator/">Tokens</a>
+        <a href="/de/ai-json-fixer/">JSON</a>
+        <a href="/de/citation-stripper/">Zitate</a>
+        <a href="/de/social-post-packager/">Posts</a>
+        <a href="/de/ai-table-csv/">Tabellen</a>
+        <a href="/de/prompt-diff/">Diff</a>
+        <a href="/de/meeting-actions/">Actions</a>
+        <a href="/de/email-reply-packager/">Reply</a>
+        <a href="/de/pdf-line-break-fixer/">PDF Breaks</a>
+        <a href="/de/csv-sanitizer/">CSV</a>
+        <a href="/de/column-list/">Spalte</a>
+        <a href="/de/dedupe-sort/">Dedupe</a>
+        <a href="/de/line-wrap/">Wrap</a>
+        <a href="/de/email-phone-extract/">Kontakte</a>
+        <a href="/de/url-extract/">URLs</a>
+        <a href="/de/number-extract/">Zahlen</a>
+        <p class="tool-group">Medien</p>
+        <a href="/de/image-converter/">Bilder</a>
+        <a href="/de/size-compressor/">Größe</a>
+        <a href="/de/subtitle-formatter/">Subs</a>
+        <a href="/de/safe-zone-preview/">Safe Zone</a>
+        <a href="/de/grid-splitter/">Grid</a>
+        <p class="tool-group">Mehr</p>
+        <a href="/de/timezone-overlap/">Zonen</a>
+        <a href="/de/receipt-splitter/">Beleg</a>
+        <a href="/privacy/">Datenschutz</a>
+      </div>
+    </nav>
       <main>
-        <div class="mobile-nav">
-          <a class="nav-brand" href="/de/">Tools</a>
-          <details class="mobile-nav-group">
-            <summary>KI-Einfügen</summary>
-            <a href="/de/ai-output-cleaner/">AI Cleaner</a>
-            <a href="/de/ai-to-docs-cleaner/">Docs Paste</a>
-            <a href="/de/hidden-char-inspector/">Hidden</a>
-            <a href="/de/token-cost-calculator/">Tokens</a>
-            <a href="/de/ai-json-fixer/">JSON</a>
-            <a href="/de/citation-stripper/">Zitate</a>
-            <a href="/de/social-post-packager/">Posts</a>
-            <a href="/de/ai-table-csv/">Tabellen</a>
-            <a href="/de/prompt-diff/">Diff</a>
-            <a href="/de/meeting-actions/">Actions</a>
-            <a href="/de/email-reply-packager/">Reply</a>
-          </details>
-          <details class="mobile-nav-group">
-            <summary>Text &amp; Listen</summary>
-            <a href="/de/pdf-line-break-fixer/">PDF Breaks</a>
-            <a href="/de/csv-sanitizer/">CSV</a>
-            <a href="/de/column-list/">Spalte</a>
-            <a href="/de/dedupe-sort/">Dedupe</a>
-            <a href="/de/line-wrap/">Wrap</a>
-            <a href="/de/email-phone-extract/">Kontakte</a>
-            <a href="/de/url-extract/">URLs</a>
-            <a href="/de/number-extract/">Zahlen</a>
-          </details>
-          <details class="mobile-nav-group">
-            <summary>Medien</summary>
-            <a href="/de/image-converter/">Bilder</a>
-            <a href="/de/size-compressor/">Größe</a>
-            <a href="/de/subtitle-formatter/">Subs</a>
-            <a href="/de/safe-zone-preview/">Safe Zone</a>
-            <a href="/de/grid-splitter/">Grid</a>
-          </details>
-          <details class="mobile-nav-group">
-            <summary>Utilities</summary>
-            <a href="/de/timezone-overlap/">Zonen</a>
-            <a href="/de/receipt-splitter/">Beleg</a>
-          </details>
-          <a href="/privacy/">Datenschutz</a>
-        </div>
-        <header class="hero">
-          <nav class="lang-switcher" aria-label="Language"><a href="/ai-output-cleaner/" hreflang="en">EN</a><a href="/de/ai-output-cleaner/" class="lang-switcher__current" aria-current="true" hreflang="de">DE</a><a href="/ja/ai-output-cleaner/" hreflang="ja">JA</a><a href="/es/ai-output-cleaner/" hreflang="es">ES</a><a href="/pt-br/ai-output-cleaner/" hreflang="pt-BR">PT</a><a href="/fr/ai-output-cleaner/" hreflang="fr">FR</a></nav>
-          <p class="hero-brand">Tools</p>
-          <h1 class="hero-title">Lokalisierte Tools</h1>
-          <p class="hero-copy">Alle Tools unten laufen im Browser. Sprache jederzeit wechseln; der englische Katalog bleibt die Standardübersicht.</p>
-          <p class="hero-copy"><a href="/">Alle Tools (Englisch)</a></p>
-        </header>
-        <ul class="hub-list" aria-label="Lokalisierte Tools">
-          <li>
-            <a href="/de/ai-output-cleaner/">
-              <strong>ChatGPT-Text bereinigen</strong>
-              <span>Unsichtbare Unicode-Zeichen und Markdown-Reste aus KI-Text entfernen—lokal, ohne Upload.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/ai-to-docs-cleaner/">
-              <strong>ChatGPT sauber nach Google Docs kopieren</strong>
-              <span>Markdown aus ChatGPT als sauberen Rich Text in Docs/Word einfügen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/hidden-char-inspector/">
-              <strong>Versteckte Zeichen im Text finden</strong>
-              <span>Zero-Width-Spaces und unsichtbare Unicode-Zeichen hervorheben.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/token-cost-calculator/">
-              <strong>LLM-Tokens zählen &amp; API-Kosten schätzen</strong>
-              <span>ChatGPT-Tokens lokal zählen und Claude-/Gemini-Kosten schätzen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/ai-json-fixer/">
-              <strong>JSON aus ChatGPT extrahieren</strong>
-              <span>JSON-Blöcke aus KI-Text ziehen, Kommas/Anführungszeichen fixen, lokal prüfen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/citation-stripper/">
-              <strong>KI-Zitate &amp; Fußnoten entfernen</strong>
-              <span>[1]-Marker, Fußnoten und Quellenlisten aus KI-Text entfernen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/social-post-packager/">
-              <strong>LinkedIn- &amp; X-Posts formatieren</strong>
-              <span>Markdown entfernen, Soft Breaks verbinden, Zeichenzahl vs. Plattformlimits.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/ai-table-csv/">
-              <strong>KI-Markdown-Tabellen in CSV umwandeln</strong>
-              <span>GFM-Pipe-Tabellen und csv/tsv-Fences aus ChatGPT-Text in sauberes Komma-CSV extrahieren—lokal, ohne Upload.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/prompt-diff/">
-              <strong>Zwei Prompts vergleichen – Was hat sich geändert</strong>
-              <span>Vergleichen Sie zwei Prompts oder KI-Antworten zeilenweise und sehen Sie die Änderungen—lokal, ohne Upload.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/meeting-actions/">
-              <strong>Action Items aus Meeting-Notizen extrahieren</strong>
-              <span>Checklisten, Action:/TODO:-Zeilen und Next-steps—musterbasiert, nicht per LLM. Muster bleiben englisch.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/email-reply-packager/">
-              <strong>KI-Entwürfe für E-Mail-Antworten formatieren</strong>
-              <span>Markdown entfernen, Soft Breaks verbinden und optional zitierte Antwortverläufe aus KI-E-Mail-Entwürfen streichen—lokal, ohne Upload.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/pdf-line-break-fixer/">
-              <strong>Zeilenumbrüche aus PDF-Text entfernen</strong>
-              <span>Mittsatz-Umbrüche verbinden, echte Absätze behalten.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/csv-sanitizer/">
-              <strong>CSV-Datei online bereinigen</strong>
-              <span>Trennzeichen, Smart Quotes, Duplikate und Daten lokal fixen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/image-converter/">
-              <strong>WebP/HEIC stapelweise nach JPG</strong>
-              <span>HEIC/WebP/AVIF lokal nach JPG oder PNG konvertieren.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/size-compressor/">
-              <strong>Bild auf exakte KB komprimieren</strong>
-              <span>Bilder unter ein exaktes Byte-/KB-/MB-Limit bringen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/subtitle-formatter/">
-              <strong>SRT-Untertitel bereinigen</strong>
-              <span>SRT/VTT bereinigen, verschieben oder konvertieren.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/safe-zone-preview/">
-              <strong>TikTok Safe Zone prüfen</strong>
-              <span>Safe-Zone-Overlays für TikTok/Reels/Shorts auf lokalem Media.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/grid-splitter/">
-              <strong>Instagram-Karussell online teilen</strong>
-              <span>Ein Bild in Karussell-Slides oder Profilraster-ZIP teilen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/timezone-overlap/">
-              <strong>Zeitzonen-Überlappung für Meetings</strong>
-              <span>Gemeinsame Arbeitszeiten über Städte hinweg finden.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/receipt-splitter/">
-              <strong>Restaurantrechnung mit Steuer &amp; Tip teilen</strong>
-              <span>Steuer/Tip proportional teilen und Chat-Zusammenfassung kopieren.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/column-list/">
-              <strong>Spalte in Komma-Liste umwandeln</strong>
-              <span>Spalte in SQL-/CC-/Formularliste mit Anführungszeichen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/dedupe-sort/">
-              <strong>Doppelte Zeilen online entfernen</strong>
-              <span>Listen zusammenführen, Duplikate/Leerzeilen entfernen, sortieren.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/line-wrap/">
-              <strong>Präfix/Suffix je Zeile hinzufügen</strong>
-              <span>Zeilen in Anführungszeichen, HTML-Tags oder Pfade einpacken.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/email-phone-extract/">
-              <strong>E-Mails aus Text extrahieren</strong>
-              <span>E-Mails und Telefonnummern aus unordentlichem Text ziehen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/url-extract/">
-              <strong>URLs aus Text extrahieren</strong>
-              <span>URLs sammeln, Tracking entfernen oder Domains listen.</span>
-            </a>
-          </li>
-          <li>
-            <a href="/de/number-extract/">
-              <strong>Zahlen aus Text extrahieren</strong>
-              <span>Beträge extrahieren und pro Währung summieren.</span>
-            </a>
-          </li>
-        </ul>
-        <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <section class="home">
+          <h1>Einfügen.</h1>
+          <p class="lede">Es bleibt auf diesem Gerät.</p>
+          <label class="sr" for="home-paste">Text einfügen oder Datei ablegen</label>
+          <textarea id="home-paste" class="paste-well" placeholder="Text, eine Tabelle oder eine Datei" spellcheck="false"></textarea>
+          <div class="suggest" id="home-suggest">
+            <a class="chip primary" href="/de/ai-output-cleaner/" data-handoff>AI Cleaner</a>
+            <a class="chip" href="/de/ai-json-fixer/" data-handoff>JSON</a>
+            <a class="chip" href="/de/ai-table-csv/" data-handoff>Tabellen</a>
+            <a class="chip" href="/de/citation-stripper/" data-handoff>Zitate</a>
+          </div>
+          <p class="privacy">Es wird nichts hochgeladen.</p>
+          <button type="button" class="textbtn" id="home-sample">Beispiel einfügen</button>
+        </section>
+        <section class="tool-index" aria-labelledby="index-text">
+          <h2 id="index-text">Text</h2>
+          <ul>
+          <li><a href="/de/ai-output-cleaner/">ChatGPT-Text bereinigen</a></li>
+          <li><a href="/de/ai-to-docs-cleaner/">ChatGPT sauber nach Google Docs kopieren</a></li>
+          <li><a href="/de/hidden-char-inspector/">Versteckte Zeichen im Text finden</a></li>
+          <li><a href="/de/token-cost-calculator/">LLM-Tokens zählen &amp; API-Kosten schätzen</a></li>
+          <li><a href="/de/ai-json-fixer/">JSON aus ChatGPT extrahieren</a></li>
+          <li><a href="/de/citation-stripper/">KI-Zitate &amp; Fußnoten entfernen</a></li>
+          <li><a href="/de/social-post-packager/">LinkedIn- &amp; X-Posts formatieren</a></li>
+          <li><a href="/de/ai-table-csv/">KI-Markdown-Tabellen in CSV umwandeln</a></li>
+          <li><a href="/de/prompt-diff/">Zwei Prompts vergleichen – Was hat sich geändert</a></li>
+          <li><a href="/de/meeting-actions/">Action Items aus Meeting-Notizen extrahieren</a></li>
+          <li><a href="/de/email-reply-packager/">KI-Entwürfe für E-Mail-Antworten formatieren</a></li>
+          <li><a href="/de/pdf-line-break-fixer/">Zeilenumbrüche aus PDF-Text entfernen</a></li>
+          <li><a href="/de/csv-sanitizer/">CSV-Datei online bereinigen</a></li>
+          <li><a href="/de/column-list/">Spalte in Komma-Liste umwandeln</a></li>
+          <li><a href="/de/dedupe-sort/">Doppelte Zeilen online entfernen</a></li>
+          <li><a href="/de/line-wrap/">Präfix/Suffix je Zeile hinzufügen</a></li>
+          <li><a href="/de/email-phone-extract/">E-Mails aus Text extrahieren</a></li>
+          <li><a href="/de/url-extract/">URLs aus Text extrahieren</a></li>
+          <li><a href="/de/number-extract/">Zahlen aus Text extrahieren</a></li>
+          </ul>
+        </section>
+
+        <section class="tool-index" aria-labelledby="index-media">
+          <h2 id="index-media">Medien</h2>
+          <ul>
+          <li><a href="/de/image-converter/">WebP/HEIC stapelweise nach JPG</a></li>
+          <li><a href="/de/size-compressor/">Bild auf exakte KB komprimieren</a></li>
+          <li><a href="/de/subtitle-formatter/">SRT-Untertitel bereinigen</a></li>
+          <li><a href="/de/safe-zone-preview/">TikTok Safe Zone prüfen</a></li>
+          <li><a href="/de/grid-splitter/">Instagram-Karussell online teilen</a></li>
+          </ul>
+        </section>
+
+        <section class="tool-index" aria-labelledby="index-more">
+          <h2 id="index-more">Mehr</h2>
+          <ul>
+          <li><a href="/de/timezone-overlap/">Zeitzonen-Überlappung für Meetings</a></li>
+          <li><a href="/de/receipt-splitter/">Restaurantrechnung mit Steuer &amp; Tip teilen</a></li>
+          </ul>
+        </section>
+                <section class="guide" aria-labelledby="guide-title">
+          <h2 id="guide-title">Lokalisierte Tools</h2>
+          <p>Alle Tools unten laufen im Browser. Sprache jederzeit wechseln; der englische Katalog bleibt die Standardübersicht.</p>
+          <p><a href="/">Alle Tools (Englisch)</a></p>
+        </section>
       </main>
+    <footer class="site-foot">
+      <span>Läuft auf diesem Gerät.</span>
+      <span>Es wird nichts hochgeladen.</span>
+    </footer>
     </div>
     <script type="module" src="/src/hub.ts"></script>
   </body>

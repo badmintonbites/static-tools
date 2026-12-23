@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Posts · LocalPaste</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="site">
+    <header class="chrome">
+      <a class="brand" href="../">LocalPaste</a>
+      <div class="chrome-actions">
+        <a class="ghost" href="../privacy/">Privacy</a>
+        <button type="button" class="ghost" data-tools aria-expanded="false" aria-controls="tools-sheet">Tools</button>
+      </div>
+    </header>
+    <nav class="tools-sheet" id="tools-sheet" aria-label="Tools">
+      <div class="tool-grid">
+        <p class="tool-group">Text</p>
+        <a href="../ai-output-cleaner/">Clean</a>
+        <a href="../ai-to-docs-cleaner/">Docs</a>
+        <a href="../hidden-char-inspector/">Hidden</a>
+        <a href="../token-cost-calculator/">Tokens</a>
+        <a href="../ai-json-fixer/">JSON</a>
+        <a href="../citation-stripper/">Citations</a>
+        <a href="../social-post-packager/" aria-current="page">Posts</a>
+        <a href="../ai-table-csv/">Tables</a>
+        <a href="../prompt-diff/">Diff</a>
+        <a href="../meeting-actions/">Actions</a>
+        <a href="../email-reply-packager/">Reply</a>
+        <a href="../pdf-line-break-fixer/">PDF</a>
+        <a href="../csv-sanitizer/">CSV</a>
+        <a href="../column-list/">Columns</a>
+        <a href="../dedupe-sort/">Dedupe</a>
+        <a href="../line-wrap/">Wrap</a>
+        <a href="../email-phone-extract/">Contacts</a>
+        <a href="../url-extract/">Links</a>
+        <a href="../number-extract/">Numbers</a>
+        <p class="tool-group">Media</p>
+        <a href="../image-converter/">Convert</a>
+        <a href="../size-compressor/">Compress</a>
+        <a href="../subtitle-formatter/">Subtitles</a>
+        <a href="../safe-zone-preview/">Safe zone</a>
+        <a href="../grid-splitter/">Grid</a>
+        <p class="tool-group">More</p>
+        <a href="../timezone-overlap/">Zones</a>
+        <a href="../receipt-splitter/">Split</a>
+        <a href="../privacy/">Privacy</a>
+      </div>
+    </nav>
+      <main>
+        <article class="tool">
+          <p class="kicker">Posts</p>
+          <h1>Make the post fit.</h1>
+          <p class="tool-copy">Soft breaks join. The count stays in view.</p>
+
+        <div class="split">
+          <div>
+            <p class="pane-label">Draft</p>
+            <div class="paper">**Ship Friday.**
+Keep the demo quiet.</div>
+          </div>
+          <div>
+            <p class="pane-label">Ready to post</p>
+            <div class="paper out">Ship Friday. Keep the demo quiet.</div>
+          </div>
+        </div>
+          <div class="tool-foot">
+            <p class="status">38 characters. Under the X and LinkedIn limits.</p>
+            <button type="button" class="solid" data-copy>Copy post</button>
+          </div>
+        </article>
+      </main>
+    <footer class="site-foot">
+      <span>Runs on this device.</span>
+      <span>Nothing is uploaded.</span>
+    </footer>
+    </div>
+    <script src="../chrome.js"></script>
+  </body>
+</html>

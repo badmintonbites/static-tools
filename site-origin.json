@@ -1,4 +1,4 @@
 {
-  "origin": "https://tools.example.com",
-  "note": "Replace this origin before production deploy. Used for canonical, Open Graph, JSON-LD url, and hreflang."
+  "origin": "https://localpaste.com",
+  "note": "Used for canonical, Open Graph, JSON-LD url, and hreflang. localpaste.tools is the optional defensive alternate."
 }

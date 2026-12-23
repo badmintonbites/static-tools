@@ -52,6 +52,15 @@
     }
   },
   "privacyNav": "Privacidad",
+  "toolsNav": "Herramientas",
+  "homePaste": "Pega.",
+  "homeLede": "Se queda en este dispositivo.",
+  "homePlaceholder": "Texto, una tabla o un archivo",
+  "homePasteLabel": "Pega texto o suelta un archivo",
+  "homeNothingUploaded": "No se sube nada.",
+  "homeSample": "Usar un pegado de ejemplo",
+  "footDevice": "Se ejecuta en este dispositivo.",
+  "footNothingUploaded": "No se sube nada.",
   "relatedTitle": "Herramientas relacionadas",
   "socialPost": {
     "empty": "Pega un borrador social para formatear."

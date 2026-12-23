@@ -15,10 +15,12 @@ export function generateLocales(ctx) {
     toolPath,
     hubPath,
     renderNav,
+    renderHubSections,
     renderLangSwitcher,
     renderRelated,
     headSeo,
     analyticsSnippet = () => "",
+    chrome,
   } = ctx;
 
   function renderFaqsHtml(faqs) {
@@ -87,7 +89,6 @@ export function generateLocales(ctx) {
           </div>
           <p class="meta" id="meta" aria-live="polite"></p>
           <div class="output-panel" id="output-panel" hidden><pre id="output"></pre></div>
-          <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
           <p class="trust">${trust}</p>
         </section>`;
     }
@@ -109,7 +110,6 @@ export function generateLocales(ctx) {
           </div>
           <p class="meta" id="meta" aria-live="polite"></p>
           <div class="output-panel" id="output-panel" hidden><pre id="output"></pre></div>
-          <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
           <p class="trust">${trust}</p>
         </section>`;
     }
@@ -129,7 +129,6 @@ export function generateLocales(ctx) {
           </div>
           <p class="meta" id="meta" aria-live="polite"></p>
           <div class="output-panel" id="output-panel" hidden><pre id="output"></pre></div>
-          <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
           <p class="trust">${trust}</p>
         </section>`;
   }
@@ -150,6 +149,20 @@ export function generateLocales(ctx) {
     const analytics = analyticsSnippet();
     const howExtra = tool.howExtra ? `\n          <p>${tool.howExtra}</p>` : "";
     const related = renderRelated(localeId, slug, packs, shipped);
+    const mainInner = `        <a class="skip-link" href="#main-content">Skip to content</a>
+        <header class="hero" id="main-content">
+          <h1 class="hero-title">${escapeHtml(tool.h1)}</h1>
+          <p class="hero-copy">${tool.hero}</p>
+        </header>
+${renderInteractiveStage(locale, slug, tool)}
+        <section class="guide" aria-labelledby="guide-title">
+          <h2 id="guide-title">${escapeHtml(tool.howTitle)}</h2>
+          <p>${tool.howBody}</p>${howExtra}
+          <h3>${escapeHtml(tool.privacyTitle)}</h3>
+          <p>${tool.privacyBody}</p>
+${renderFaqsHtml(tool.faqs)}
+          ${related}
+        </section>`;
     return `<!DOCTYPE html>
 <html lang="${escapeHtml(meta.htmlLang)}">
   <head>
@@ -163,37 +176,7 @@ ${renderJsonLd(localeId, slug, tool)}
     </script>
   </head>
   <body>
-    <div class="shell">
-      <aside class="sidebar" aria-label="Sidebar">
-        <a class="nav-brand" href="${hubPath(localeId)}">${escapeHtml(locale.brand || "Tools")}</a>
-        <nav class="tool-nav" aria-label="Tools">
-${renderNav(localeId, slug, false, packs, shipped)}
-        </nav>
-        <div class="ad-slot" aria-hidden="true">Ad slot</div>
-      </aside>
-      <main>
-        <a class="skip-link" href="#main-content">Skip to content</a>
-        <div class="mobile-nav">
-          <a class="nav-brand" href="${hubPath(localeId)}">${escapeHtml(locale.brand || "Tools")}</a>
-${renderNav(localeId, slug, true, packs, shipped)}
-        </div>
-        <header class="hero" id="main-content">
-          ${renderLangSwitcher(localeId, slug, shipped)}
-          <p class="hero-brand">${escapeHtml(locale.brand || "Tools")}</p>
-          <h1 class="hero-title">${escapeHtml(tool.h1)}</h1>
-          <p class="hero-copy">${tool.hero}</p>
-        </header>
-${renderInteractiveStage(locale, slug, tool)}
-        <section class="guide" aria-labelledby="guide-title">
-          <h2 id="guide-title">${escapeHtml(tool.howTitle)}</h2>
-          <p>${tool.howBody}</p>${howExtra}
-          <h3>${escapeHtml(tool.privacyTitle)}</h3>
-          <p>${tool.privacyBody}</p>
-${renderFaqsHtml(tool.faqs)}
-          ${related}
-        </section>
-      </main>
-    </div>
+${chrome.wrapSite(localeId, slug, packs, shipped, mainInner)}
     <script type="module" src="${cat?.script || tool.script}"></script>
   </body>
 </html>
@@ -326,23 +309,11 @@ ${renderFaqsHtml(tool.faqs)}
     );
 
     html = html.replace(
-      /(<nav class="tool-nav"[^>]*>)([\s\S]*?)(<\/nav>)/,
-      `$1\n${renderNav(localeId, slug, false, packs, shipped)}\n        $3`,
-    );
-    html = html.replace(
-      /(<div class="mobile-nav">\s*<a class="nav-brand"[^>]*>[\s\S]*?<\/a>)([\s\S]*?)(<\/div>)/,
-      `$1\n${renderNav(localeId, slug, true, packs, shipped)}\n        $3`,
-    );
-    html = html.replace(
       /href="\/"/g,
       `href="${hubPath(localeId)}"`,
     );
     html = html.replace(
-      /(<header class="hero"[^>]*>)/,
-      `<a class="skip-link" href="#main-content">Skip to content</a>\n        $1\n          ${renderLangSwitcher(localeId, slug, shipped)}\n`,
-    );
-    html = html.replace(
-      /<h1 class="hero-title">[\s\S]*?<\/h1>/,
+      /<h1 class="hero-title"[^>]*>[\s\S]*?<\/h1>/,
       `<h1 class="hero-title" id="main-content">${escapeHtml(tool.h1)}</h1>`,
     );
     if (tool.hero) {
@@ -351,6 +322,7 @@ ${renderFaqsHtml(tool.faqs)}
         `<p class="hero-copy">${tool.hero}</p>`,
       );
     }
+    html = html.replace(/<p class="kicker">[\s\S]*?<\/p>\s*/g, "");
 
     html = applyLabels(html, tool.labels);
 
@@ -374,28 +346,28 @@ ${renderFaqsHtml(tool.faqs)}
         renderGuideSection(tool, related),
       );
     }
-    return html;
+    const inner = chrome.extractMainInner(html);
+    return chrome.applyInstrumentShell(
+      html,
+      localeId,
+      slug,
+      packs,
+      shipped,
+      inner,
+    );
   }
 
   function renderHub(localeId) {
     const locale = packs[localeId];
     const meta = LOCALE_META[localeId];
-    const title = locale.hub?.title || `Tools – ${meta.titleSuffix}`;
+    const title = locale.hub?.title || `LocalPaste – ${meta.titleSuffix}`;
     const description = locale.hub?.description || "";
-    const cards = shipped
-      .map((slug) => {
-        const card = locale.hub?.cards?.[slug] || {
-          title: locale.tools[slug]?.h1 || slug,
-          blurb: locale.tools[slug]?.description || "",
-        };
-        return `          <li>
-            <a href="${toolPath(localeId, slug)}">
-              <strong>${escapeHtml(card.title)}</strong>
-              <span>${escapeHtml(card.blurb)}</span>
-            </a>
-          </li>`;
-      })
-      .join("\n");
+    const englishHub = locale.hub?.englishHub || "All tools (English)";
+    const guide = `        <section class="guide" aria-labelledby="guide-title">
+          <h2 id="guide-title">${escapeHtml(locale.hub?.h1 || "LocalPaste")}</h2>
+          <p>${escapeHtml(locale.hub?.intro || "")}</p>
+          <p><a href="/">${escapeHtml(englishHub)}</a></p>
+        </section>`;
 
     const hubAlts = ["en", "de", "ja", "es", "pt-br", "fr"]
       .map(
@@ -423,32 +395,13 @@ ${hubAlts}
     <meta name="twitter:image" content="${abs("/og-default.png")}" />
 ${analyticsSnippet() ? `${analyticsSnippet()}\n` : ""}  </head>
   <body>
-    <div class="shell">
-      <aside class="sidebar" aria-label="Sidebar">
-        <a class="nav-brand" href="${hubPath(localeId)}">${escapeHtml(locale.brand || "Tools")}</a>
-        <nav class="tool-nav" aria-label="Tools">
-${renderNav(localeId, "", false, packs, shipped)}
-        </nav>
-        <div class="ad-slot" aria-hidden="true">Ad slot</div>
-      </aside>
-      <main>
-        <div class="mobile-nav">
-          <a class="nav-brand" href="${hubPath(localeId)}">${escapeHtml(locale.brand || "Tools")}</a>
-${renderNav(localeId, "", true, packs, shipped)}
-        </div>
-        <header class="hero">
-          ${renderLangSwitcher(localeId, shipped[0] || "ai-table-csv", shipped)}
-          <p class="hero-brand">${escapeHtml(locale.brand || "Tools")}</p>
-          <h1 class="hero-title">${escapeHtml(locale.hub?.h1 || "Tools")}</h1>
-          <p class="hero-copy">${escapeHtml(locale.hub?.intro || "")}</p>
-          <p class="hero-copy"><a href="/">${escapeHtml(locale.hub?.englishHub || "All tools (English)")}</a></p>
-        </header>
-        <ul class="hub-list" aria-label="${escapeHtml(locale.hub?.h1 || "Tools")}">
-${cards}
-        </ul>
-        <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
-      </main>
-    </div>
+${chrome.wrapSite(
+    localeId,
+    "",
+    packs,
+    shipped,
+    chrome.renderHomeMain(localeId, packs, shipped, guide, { includeMeta: false }),
+  )}
     <script type="module" src="/src/hub.ts"></script>
   </body>
 </html>

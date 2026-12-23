@@ -52,7 +52,16 @@
     }
   },
   "privacyNav": "Privacy",
+  "toolsNav": "Tools",
   "relatedTitle": "Related tools",
+  "homePaste": "Paste.",
+  "homeLede": "It stays on this device.",
+  "homePlaceholder": "Text, a table, or a file",
+  "homePasteLabel": "Paste text or drop a file",
+  "homeNothingUploaded": "Nothing is uploaded.",
+  "homeSample": "Use a sample paste",
+  "footDevice": "Runs on this device.",
+  "footNothingUploaded": "Nothing is uploaded.",
   "socialPost": {
     "empty": "Paste a social draft to format."
   },

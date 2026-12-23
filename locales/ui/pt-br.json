@@ -52,6 +52,15 @@
     }
   },
   "privacyNav": "Privacidade",
+  "toolsNav": "Ferramentas",
+  "homePaste": "Cole.",
+  "homeLede": "Fica neste dispositivo.",
+  "homePlaceholder": "Texto, uma tabela ou um arquivo",
+  "homePasteLabel": "Cole texto ou solte um arquivo",
+  "homeNothingUploaded": "Nada é enviado.",
+  "homeSample": "Usar um exemplo",
+  "footDevice": "Roda neste dispositivo.",
+  "footNothingUploaded": "Nada é enviado.",
   "relatedTitle": "Ferramentas relacionadas",
   "socialPost": {
     "empty": "Cole um rascunho social para formatar."

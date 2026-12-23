@@ -52,6 +52,15 @@
     }
   },
   "privacyNav": "Confidentialité",
+  "toolsNav": "Outils",
+  "homePaste": "Collez.",
+  "homeLede": "Ça reste sur cet appareil.",
+  "homePlaceholder": "Texte, un tableau ou un fichier",
+  "homePasteLabel": "Collez du texte ou déposez un fichier",
+  "homeNothingUploaded": "Rien n’est envoyé.",
+  "homeSample": "Utiliser un exemple",
+  "footDevice": "S’exécute sur cet appareil.",
+  "footNothingUploaded": "Rien n’est envoyé.",
   "relatedTitle": "Outils connexes",
   "socialPost": {
     "empty": "Collez un brouillon social à formater."

@@ -52,7 +52,16 @@
     }
   },
   "privacyNav": "Datenschutz",
+  "toolsNav": "Werkzeuge",
   "relatedTitle": "Verwandte Tools",
+  "homePaste": "Einfügen.",
+  "homeLede": "Es bleibt auf diesem Gerät.",
+  "homePlaceholder": "Text, eine Tabelle oder eine Datei",
+  "homePasteLabel": "Text einfügen oder Datei ablegen",
+  "homeNothingUploaded": "Es wird nichts hochgeladen.",
+  "homeSample": "Beispiel einfügen",
+  "footDevice": "Läuft auf diesem Gerät.",
+  "footNothingUploaded": "Es wird nichts hochgeladen.",
   "socialPost": {
     "empty": "Social-Draft zum Formatieren einfügen."
   },

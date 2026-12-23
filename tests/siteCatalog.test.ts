@@ -44,6 +44,30 @@ describe("site catalog / origin", () => {
     expect(html).toMatch(/property="og:title"/);
     expect(html).toMatch(/class="lang-switcher"/);
     expect(html).toMatch(/hreflang="de"/);
-    expect(html).toContain("https://tools.example.com/ai-table-csv/");
+    expect(html).toContain("https://localpaste.com/ai-table-csv/");
+  });
+
+  it("uses instrument chrome without the old catalog sidebar", () => {
+    const pages = [
+      "index.html",
+      "ai-output-cleaner/index.html",
+      "privacy/index.html",
+      "de/index.html",
+      "de/ai-table-csv/index.html",
+    ];
+    for (const page of pages) {
+      const html = readFileSync(join(root, page), "utf8");
+      expect(html).toContain('class="site"');
+      expect(html).toContain('class="chrome"');
+      expect(html).toContain('id="tools-sheet"');
+      expect(html).toContain('class="site-foot"');
+      expect(html).not.toContain('class="sidebar"');
+      expect(html).not.toContain('class="mobile-nav"');
+    }
+    const hub = readFileSync(join(root, "index.html"), "utf8");
+    expect(hub).toContain('id="home-paste"');
+    expect(hub).toContain("It stays on this device.");
+    expect(hub).toContain("Nothing is uploaded.");
+    expect(hub).toContain('class="tool-index"');
   });
 });

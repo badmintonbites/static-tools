@@ -3,111 +3,84 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Privacy – Free &amp; Private | Tools</title>
-    <meta name="description" content="How Tools processes paste and files: on-device by default, no upload for these utilities, and how site origin / ads placeholders work." />
-    <link rel="canonical" href="https://tools.example.com/privacy/" />
+    <title>Privacy – Free &amp; Private | LocalPaste</title>
+    <meta name="description" content="How LocalPaste processes paste and files: on-device by default, no upload for these utilities." />
+    <link rel="canonical" href="https://localpaste.com/privacy/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Privacy – Free &amp; Private | Tools" />
+    <meta property="og:title" content="Privacy – Free &amp; Private | LocalPaste" />
     <meta property="og:description" content="Local-first tools privacy: processing stays on your device." />
-    <meta property="og:url" content="https://tools.example.com/privacy/" />
-    <meta property="og:image" content="https://tools.example.com/og-default.png" />
+    <meta property="og:url" content="https://localpaste.com/privacy/" />
+    <meta property="og:image" content="https://localpaste.com/og-default.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://tools.example.com/og-default.png" />
+    <meta name="twitter:image" content="https://localpaste.com/og-default.png" />
   </head>
   <body>
-    <div class="shell">
-      <aside class="sidebar" aria-label="Sidebar">
-        <a class="nav-brand" href="/">Tools</a>
-        <nav class="tool-nav" aria-label="Tools">
-          <a href="/ai-output-cleaner/">AI Output Cleaner</a>
-          <a href="/ai-to-docs-cleaner/">AI-to-Docs Cleaner</a>
-          <a href="/hidden-char-inspector/">Hidden Char Inspector</a>
-          <a href="/token-cost-calculator/">Token Cost Calculator</a>
-          <a href="/ai-json-fixer/">JSON Fixer</a>
-          <a href="/citation-stripper/">Citation Stripper</a>
-          <a href="/social-post-packager/">Post Packager</a>
-          <a href="/ai-table-csv/">Table CSV</a>
-          <a href="/prompt-diff/">Prompt Diff</a>
-          <a href="/meeting-actions/">Action Items</a>
-          <a href="/email-reply-packager/">Email Packager</a>
-          <a href="/pdf-line-break-fixer/">PDF Line-Break Fixer</a>
-          <a href="/csv-sanitizer/">CSV Sanitizer</a>
-          <a href="/image-converter/">Image Converter</a>
-          <a href="/size-compressor/">Size Compressor</a>
-          <a href="/subtitle-formatter/">Subtitle Formatter</a>
-          <a href="/safe-zone-preview/">Safe-Zone Preview</a>
-          <a href="/grid-splitter/">Grid Splitter</a>
-          <a href="/timezone-overlap/">Time-Zone Overlap</a>
-          <a href="/receipt-splitter/">Receipt Splitter</a>
-          <a href="/column-list/">Column List</a>
-          <a href="/dedupe-sort/">Dedupe &amp; Sort</a>
-          <a href="/line-wrap/">Line Wrap</a>
-          <a href="/email-phone-extract/">Email &amp; Phone Extract</a>
-          <a href="/url-extract/">URL Extract</a>
-          <a href="/number-extract/">Number Extract</a>
-          <a href="/privacy/">Privacy</a>
-        </nav>
-      </aside>
+    <div class="site">
+    <header class="chrome">
+      <a class="brand" href="/">LocalPaste</a>
+      <div class="chrome-actions">
+        <nav class="lang-switcher" aria-label="Language"><a href="/" class="lang-switcher__current" aria-current="true" hreflang="en">EN</a><a href="/de/" hreflang="de">DE</a><a href="/ja/" hreflang="ja">JA</a><a href="/es/" hreflang="es">ES</a><a href="/pt-br/" hreflang="pt-BR">PT</a><a href="/fr/" hreflang="fr">FR</a></nav>
+        <a class="ghost" href="/privacy/" aria-current="page">Privacy</a>
+        <button type="button" class="ghost" data-tools aria-expanded="false" aria-controls="tools-sheet">Tools</button>
+      </div>
+    </header>
+    <nav class="tools-sheet" id="tools-sheet" aria-label="Tools">
+      <div class="tool-grid">
+        <p class="tool-group">Text</p>
+        <a href="/ai-output-cleaner/">AI Cleaner</a>
+        <a href="/ai-to-docs-cleaner/">Docs Paste</a>
+        <a href="/hidden-char-inspector/">Hidden</a>
+        <a href="/token-cost-calculator/">Tokens</a>
+        <a href="/ai-json-fixer/">JSON</a>
+        <a href="/citation-stripper/">Citations</a>
+        <a href="/social-post-packager/">Posts</a>
+        <a href="/ai-table-csv/">Tables</a>
+        <a href="/prompt-diff/">Diff</a>
+        <a href="/meeting-actions/">Actions</a>
+        <a href="/email-reply-packager/">Reply</a>
+        <a href="/pdf-line-break-fixer/">PDF Breaks</a>
+        <a href="/csv-sanitizer/">CSV</a>
+        <a href="/column-list/">Cols</a>
+        <a href="/dedupe-sort/">Dedupe</a>
+        <a href="/line-wrap/">Wrap</a>
+        <a href="/email-phone-extract/">Emails</a>
+        <a href="/url-extract/">URLs</a>
+        <a href="/number-extract/">Numbers</a>
+        <p class="tool-group">Media</p>
+        <a href="/image-converter/">Images</a>
+        <a href="/size-compressor/">Size</a>
+        <a href="/subtitle-formatter/">Subs</a>
+        <a href="/safe-zone-preview/">Safe Zone</a>
+        <a href="/grid-splitter/">Grid</a>
+        <p class="tool-group">More</p>
+        <a href="/timezone-overlap/">Zones</a>
+        <a href="/receipt-splitter/">Bill</a>
+        <a href="/privacy/" aria-current="page">Privacy</a>
+      </div>
+    </nav>
       <main>
-        <div class="mobile-nav">
-          <a class="nav-brand" href="/">Tools</a>
-          <details class="mobile-nav-group">
-            <summary>AI paste</summary>
-            <a href="/ai-output-cleaner/">AI Cleaner</a>
-            <a href="/ai-to-docs-cleaner/">Docs Paste</a>
-            <a href="/hidden-char-inspector/">Hidden</a>
-            <a href="/token-cost-calculator/">Tokens</a>
-            <a href="/ai-json-fixer/">JSON</a>
-            <a href="/citation-stripper/">Citations</a>
-            <a href="/social-post-packager/">Posts</a>
-            <a href="/ai-table-csv/">Tables</a>
-            <a href="/prompt-diff/">Diff</a>
-            <a href="/meeting-actions/">Actions</a>
-            <a href="/email-reply-packager/">Reply</a>
-          </details>
-          <details class="mobile-nav-group">
-            <summary>Text &amp; lists</summary>
-            <a href="/pdf-line-break-fixer/">PDF Breaks</a>
-            <a href="/csv-sanitizer/">CSV</a>
-            <a href="/column-list/">Cols</a>
-            <a href="/dedupe-sort/">Dedupe</a>
-            <a href="/line-wrap/">Wrap</a>
-            <a href="/email-phone-extract/">Emails</a>
-            <a href="/url-extract/">URLs</a>
-            <a href="/number-extract/">Numbers</a>
-          </details>
-          <details class="mobile-nav-group">
-            <summary>Media</summary>
-            <a href="/image-converter/">Images</a>
-            <a href="/size-compressor/">Size</a>
-            <a href="/subtitle-formatter/">Subs</a>
-            <a href="/safe-zone-preview/">Safe Zone</a>
-            <a href="/grid-splitter/">Grid</a>
-          </details>
-          <details class="mobile-nav-group">
-            <summary>Utilities</summary>
-            <a href="/timezone-overlap/">Zones</a>
-            <a href="/receipt-splitter/">Bill</a>
-          </details>
-          <a href="/privacy/">Privacy</a>
-        </div>
-        <header class="hero">
-          <p class="hero-brand">Tools</p>
-          <h1 class="hero-title">Privacy</h1>
-          <p class="hero-copy">These utilities are built to run in your browser. Paste and local files are processed on-device for the tools themselves.</p>
-        </header>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <article class="plain" id="main-content">
+          <p class="kicker">Privacy</p>
+          <h1>Your paste stays here.</h1>
+          <p>These utilities run in your browser. Paste and local files are processed on-device for the tools themselves.</p>
+        </article>
         <section class="guide" aria-labelledby="guide-title">
           <h2 id="guide-title">What stays on your device</h2>
           <p>Tool logic (cleaners, extractors, converters, calculators) runs client-side. There is no upload step required to use a tool’s core feature.</p>
           <h3>Ads</h3>
-          <p>Pages may show labeled ad placeholders. A real ad network is not wired in this build. If third-party ads are enabled later, this page will describe what loads.</p>
+          <p>This site does not show ads and does not load ad-network scripts.</p>
           <h3>Site origin</h3>
-          <p>Canonical, Open Graph, and hreflang URLs currently use the configured <code>SITE_ORIGIN</code> (default <code>https://tools.example.com</code>). Replace it in <code>site-origin.json</code> before production.</p>
+          <p>Canonical, Open Graph, and hreflang URLs currently use the configured <code>SITE_ORIGIN</code> (default <code>https://localpaste.com</code>). Replace it in <code>site-origin.json</code> before production.</p>
           <h3>Analytics</h3>
           <p>No analytics script is injected while <code>analytics.json</code> has <code>enabled: false</code> (the default). There is no cookie banner for analytics in that state.</p>
-          <p><a href="/">Back to all tools</a></p>
+          <p><a href="/">Back to paste</a></p>
         </section>
       </main>
+    <footer class="site-foot">
+      <span>Runs on this device.</span>
+      <span>Nothing is uploaded.</span>
+    </footer>
     </div>
     <script type="module" src="/src/hub.ts"></script>
   </body>

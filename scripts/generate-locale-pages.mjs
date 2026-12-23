@@ -198,7 +198,6 @@ function renderTableStage(locale, tool) {
           </div>
           <p class="meta" id="meta" aria-live="polite"></p>
           <div class="output-panel" id="output-panel" hidden><pre id="output"></pre></div>
-          <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
           <p class="trust">${tool.trust}</p>
         </section>`;
 }
@@ -222,7 +221,6 @@ function renderDiffStage(locale, tool) {
           </div>
           <p class="meta" id="meta" aria-live="polite"></p>
           <div class="output-panel" id="output-panel" hidden><pre id="output"></pre></div>
-          <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
           <p class="trust">${tool.trust}</p>
         </section>`;
 }
@@ -245,7 +243,6 @@ function renderEmailStage(locale, tool) {
           </div>
           <p class="meta" id="meta" aria-live="polite"></p>
           <div class="output-panel" id="output-panel" hidden><pre id="output"></pre></div>
-          <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
           <p class="trust">${tool.trust}</p>
         </section>`;
 }
@@ -284,7 +281,6 @@ ${renderJsonLd(locale, slug, tool)}
         <nav class="tool-nav" aria-label="Tools">
 ${renderNav(locale, slug, false)}
         </nav>
-        <div class="ad-slot" aria-hidden="true">Ad slot</div>
       </aside>
 
       <main>
@@ -345,7 +341,6 @@ ${hubHreflang(packs)}
         <nav class="tool-nav" aria-label="Tools">
 ${renderNav(locale, "", false)}
         </nav>
-        <div class="ad-slot" aria-hidden="true">Ad slot</div>
       </aside>
       <main>
         <div class="mobile-nav">
@@ -361,7 +356,6 @@ ${renderNav(locale, "", true)}
         <ul class="hub-list" aria-label="${escapeHtml(locale.hub.h1)}">
 ${cards}
         </ul>
-        <div class="ad-slot ad-slot--banner" aria-hidden="true">Ad slot</div>
       </main>
     </div>
     <script type="module" src="/src/hub.ts"></script>

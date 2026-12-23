@@ -1,8 +1,6 @@
 # static-tools
 
-Local-first browser utilities on Cloudflare Workers Static Assets. Brand TBD.
-
-Set the public site URL in [`site-origin.json`](./site-origin.json) (`SITE_ORIGIN`, default `https://tools.example.com`) before production—canonical, Open Graph, JSON-LD, hreflang, and sitemap use it. Optional Plausible analytics lives in [`analytics.json`](./analytics.json) (`enabled: false` by default); the generator injects the script only when `enabled` is true and `domain` is set. Default Open Graph image: [`public/og-default.png`](./public/og-default.png). Tool list / related links live in [`tools-catalog.json`](./tools-catalog.json). SEO/hub/labels live in [`locales/*.json`](./locales/); runtime status/copy strings live in [`locales/ui/*.json`](./locales/ui/) (imported by `uiMessages`). Run `npm run gen:site` after catalog or locale edits.
+**LocalPaste** — local-first browser utilities on Cloudflare Workers Static Assets. Set the public site URL in [`site-origin.json`](./site-origin.json) (`SITE_ORIGIN`, default `https://localpaste.com`) before production—canonical, Open Graph, JSON-LD, hreflang, and sitemap use it. Optional Plausible analytics lives in [`analytics.json`](./analytics.json) (`enabled: false` by default); the generator injects the script only when `enabled` is true and `domain` is set. Default Open Graph image: [`public/og-default.png`](./public/og-default.png). Tool list / related links live in [`tools-catalog.json`](./tools-catalog.json). SEO/hub/labels live in [`locales/*.json`](./locales/); runtime status/copy strings live in [`locales/ui/*.json`](./locales/ui/) (imported by `uiMessages`). Run `npm run gen:site` after catalog or locale edits.
 
 ## Current tools
 
@@ -18,7 +16,7 @@ Set the public site URL in [`site-origin.json`](./site-origin.json) (`SITE_ORIGI
 - [Extract Action Items from Meeting Notes](./meeting-actions/) — pattern-based checklist / Action: / Next steps extraction
 - [Format AI Drafts for Email Replies](./email-reply-packager/) — strip markdown, join soft breaks, drop reply quotes
 - Localized pages (`/de/`, `/ja/`, `/es/`, `/pt-br/`, `/fr/`) — all tools (interactive UI for Table CSV / Prompt Diff / Email Packager; other locales clone EN UI with localized SEO/chrome). Meeting Actions matchers stay English.
-- [Privacy](./privacy/) — local-first processing notes and `SITE_ORIGIN` / ads-placeholder honesty
+- [Privacy](./privacy/) — local-first processing notes and `SITE_ORIGIN` honesty
 - [PDF Line-Break Fixer](./pdf-line-break-fixer/) — join mid-sentence PDF wraps; keep real paragraphs
 - [CSV/Spreadsheet Sanitizer](./csv-sanitizer/) — fix delimiters, smart quotes, duplicates, and dates locally
 - [Bulk Image Converter](./image-converter/) — HEIC / WebP / AVIF → JPG or PNG, unlimited local batch
