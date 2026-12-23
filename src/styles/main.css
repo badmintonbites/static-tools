@@ -367,6 +367,21 @@ button:focus-visible {
   text-transform: none;
 }
 
+/* Direct children of .tool-stage already get the 16px flex gap.
+   Labels inside plain wrappers do not, so give those the same gap. */
+.dual-pane .field-label,
+.extras-grid .field-label,
+.option-row > .field-label,
+.timeline-wrap > .field-label {
+  margin-bottom: 16px;
+}
+
+.option-row > input + .field-label,
+.option-row > select + .field-label,
+.option-row > textarea + .field-label {
+  margin-top: 16px;
+}
+
 .input-panel,
 .output-panel,
 .inventory-panel,
